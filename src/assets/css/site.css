@@ -1182,3 +1182,5 @@ html:not(.launched) .post-launch { display: none !important; }
 #leaders-strip h2 { margin: 0; font-size: 1.25rem; }
 #leaders-strip .lede-block, #leaders-strip .btns { margin: 0; }
 #leaders-strip .pill { padding-top: .45rem; padding-bottom: .45rem; font-size: .95rem; }
+/* Messages page on phones: just the latest video, so recent messages come up sooner */
+@media (max-width: 899px) { .wr__list { display: none; } .wr__cols { gap: 2rem; } #read { scroll-margin-top: 1rem; } }
