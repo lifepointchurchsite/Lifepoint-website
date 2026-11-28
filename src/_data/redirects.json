@@ -1,4 +1,5 @@
 [
+  { "from": "/last-sunday/", "to": "/watch--listen/", "title": "Messages" },
   { "from": "/nt26/", "to": "/next-steps/", "title": "Next Steps" },
   { "from": "/join-a-team/", "to": "/teams/", "title": "Join a Team" },
   { "from": "/about-us/", "to": "/about/", "title": "About" },

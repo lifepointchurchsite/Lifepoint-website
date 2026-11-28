@@ -1150,3 +1150,34 @@ html:not(.launched) .post-launch { display: none !important; }
 .tr__days dt { font-weight: 700; padding-right: 2rem; white-space: nowrap; }
 .tr__days dd { margin: 0; color: var(--muted); }
 .tr__days dl div:last-child dt, .tr__days dl div:last-child dd { border-bottom: 0; }
+
+/* Messages page (29 Nov 2026): Watch online one side, Recent messages (summaries) the other */
+.wr__cols { display: grid; gap: 2.5rem; max-width: var(--wrap); margin: 0 auto; }
+@media (min-width: 900px) { .wr__cols { grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; } }
+.wr__col { display: grid; gap: .8rem; align-content: start; }
+.wr__label { display: flex; align-items: center; gap: .5rem; margin: 0 0 .3rem; font-size: 1.6rem; }
+.wr__label svg { flex: none; width: 2rem; height: 2rem; padding: .35rem; border-radius: 50%; background: var(--charcoal); color: var(--white); }
+.sec--dark .wr__label svg { background: var(--white); color: var(--charcoal); }
+.wr__now { margin: .2rem 0 0; font: 600 .72rem var(--head); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.wr__title { margin: 0; font: 500 1.2rem/1.3 var(--head); }
+.wr__intro { margin: 0; color: var(--muted); }
+.wr__list { list-style: none; margin: .4rem 0 0; padding: 0; display: grid; gap: .5rem; }
+.wr__list a { display: flex; align-items: center; gap: .9rem; background: var(--white); border-radius: 14px; padding: .5rem; text-decoration: none; color: var(--charcoal); transition: transform .15s, box-shadow .15s; }
+.wr__list a:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,.1); }
+.wr__list img { flex: none; width: 6.4rem; aspect-ratio: 16/9; height: auto; object-fit: cover; border-radius: 10px; display: block; }
+.wr__list span { display: grid; gap: .15rem; min-width: 0; }
+.wr__list strong { font: 500 .98rem/1.25 var(--head); }
+.wr__list small { font-size: .8rem; color: var(--muted); }
+.wr .prows { grid-template-columns: 1fr !important; gap: .5rem; }
+.wr .prow:first-child { flex-direction: column; align-items: stretch; gap: 0; padding: 0; border-radius: var(--radius); overflow: hidden; margin-bottom: .3rem; }
+.wr .prow:first-child .prow__thumb { width: 100%; border-radius: 0; }
+.wr .prow:first-child .prow__text { padding: 1rem 1.2rem 1.2rem; gap: .4rem; }
+.wr .prow:first-child .prow__title { font-size: 1.2rem; }
+.wr .btns { margin-top: .4rem; }
+
+/* Groups page: slim "Leading a group?" bar linking to sermon summaries (29 Nov 2026) */
+#leaders-strip { padding: 1rem 1.25rem; }
+#leaders-strip .centre-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .6rem 1.2rem; margin: 0 auto; }
+#leaders-strip h2 { margin: 0; font-size: 1.25rem; }
+#leaders-strip .lede-block, #leaders-strip .btns { margin: 0; }
+#leaders-strip .pill { padding-top: .45rem; padding-bottom: .45rem; font-size: .95rem; }

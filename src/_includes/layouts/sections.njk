@@ -214,6 +214,39 @@ layout: layouts/base.njk
   {% if s.buttons %}<p class="btns btns--centre">{% for b in s.buttons %}{{ btn(b, "dark") }}{% endfor %}</p>{% endif %}
 </section>
 
+{% elif s.type == "watchread" %}
+{#- Messages page: latest videos on one side, recent sermon summaries on the other -#}
+{%- set sermons = [] -%}
+{%- for p in collections.posts -%}{% if p.data.label == "Sermon" and sermons.length < (s.count or 4) %}{% set sermons = (sermons.push(p), sermons) %}{% endif %}{%- endfor -%}
+<section class="sec{{ bg }} wr"{% if s.id %} id="{{ s.id }}"{% endif %}>
+  {% if s.heading or s.eyebrow %}<div class="centre-head">{{ head(s) }}{% if s.intro %}<p class="lede">{{ s.intro | safe }}</p>{% endif %}</div>{% endif %}
+  <div class="wr__cols">
+    <div class="wr__col" id="watch">
+      <h3 class="wr__label"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Watch online</h3>
+      {% if messages and messages.length %}
+      {%- set v = messages[0] -%}
+      <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/{{ v.id }}?rel=0" title="{{ v.title }}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+      <p class="wr__title">{{ v.title }}</p>
+      {% for p in collections.posts %}{% if p.data.video == v.id %}<a class="arrow-link" href="{{ p.url | url }}">Read the summary and group questions <span aria-hidden="true">→</span></a>{% endif %}{% endfor %}
+      <ul class="wr__list">
+        {% for x in messages %}{% if not loop.first %}
+        <li><a href="https://www.youtube.com/watch?v={{ x.id }}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/{{ x.id }}/mqdefault.jpg" alt="" loading="lazy" width="120" height="68"><span><strong>{{ x.title }}</strong>{% if x.date %}<small>{{ x.date }}</small>{% endif %}</span></a></li>
+        {% endif %}{% endfor %}
+      </ul>
+      {% else %}
+      <div class="embed"><iframe src="{{ s.fallback }}" title="Latest messages" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+      {% endif %}
+      <p class="btns">{{ btn({ label: "All messages on YouTube", url: s.youtube }, "dark") }}</p>
+    </div>
+    <div class="wr__col" id="read">
+      <h3 class="wr__label"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H4z"/><path d="M20 5h-6a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h7z"/></svg>Recent messages</h3>
+      <p class="wr__intro">{{ s.readIntro }}</p>
+      <div class="prows">{% for p in sermons %}{{ m.postRow(p) }}{% endfor %}</div>
+      <p class="btns">{{ btn({ label: "All sermon summaries", url: "/blog/?label=sermon" }, "dark") }}</p>
+    </div>
+  </div>
+</section>
+
 {% elif s.type == "sermons" %}
 {%- set sermons = [] -%}
 {%- for p in collections.posts -%}{% if p.data.label == "Sermon" and sermons.length < (s.count or 3) %}{% set sermons = (sermons.push(p), sermons) %}{% endif %}{%- endfor -%}

@@ -1,45 +1,36 @@
 ---
 layout: layouts/sections.njk
-title: Watch & Listen | Lifepoint Church - Moreton, Queensland
-description: Missed a Sunday? Watch and listen to recent Lifepoint Church messages and browse series and topics on YouTube.
+title: Messages | Lifepoint Church - Moreton, Queensland
+description: Missed a Sunday? Watch Lifepoint Church messages online and catch up on recent messages, with questions for groups and Bible study.
 permalink: /watch--listen/
 heroHeader: true
 sections:
   - type: hero
+    short: true
     img: lp-watch--listen-03
-    title: Watch & listen
-    intro: Missed a Sunday? Curious about faith? Explore messages that help us know Jesus and follow him in everyday life.
-    buttons:
-      - { label: Watch recent messages, url: "#wl-latest" }
-      - { label: Browse topics, url: "#wl-topics", style: ghost }
-  - type: videos
-    id: wl-latest
+    title: Messages
+    intro: Missed a Sunday? Watch online, or catch up on the key points from recent messages with questions for your group.
+  - type: watchread
+    id: latest
     bg: linen
-    eyebrow: Catch up or explore
-    heading: Latest messages.
-    intro: Each Sunday one of our pastors or leaders shares a relevant, helpful talk from the Bible. Here are our four most recent.
+    youtube: "https://www.youtube.com/playlist?list=PLOT8i6mKZu7fcfd9rZGs4fGvQOdApZztZ"
     fallback: "https://www.youtube-nocookie.com/embed/videoseries?list=PLOT8i6mKZu7fcfd9rZGs4fGvQOdApZztZ"
-    buttons:
-      - { label: Open the playlist on YouTube, url: "https://www.youtube.com/playlist?list=PLOT8i6mKZu7fcfd9rZGs4fGvQOdApZztZ" }
-      - { label: Last Sunday's message, url: "/last-sunday/", style: ghost }
-  - type: sermons
-    eyebrow: Read and reflect
-    heading: Sermon summaries
-    intro: The key points from recent messages, with questions for groups and Bible study.
+    readIntro: The key points from each message, with questions for groups and Bible study.
+    count: 4
   - type: split
-    id: wl-topics
+    id: library
     img: lp-watch--listen-01
     eyebrow: Series and topics
     heading: Explore the message library.
     text: ["How do we hear from God? How can I forgive and move on? What does the Bible say about money? Browse our talks and series on YouTube."]
-    bullets: [Hearing from God, Forgiveness, Generosity]
     buttons:
       - { label: Browse talks and series, url: "https://www.youtube.com/c/LifepointChurchRothwell/playlists" }
       - { label: Visit our YouTube channel, url: "https://www.youtube.com/c/LifepointChurchRothwell/videos", style: ghost }
   - type: cta
     eyebrow: We'd love to meet you
-    heading: There's a place for you this Sunday.
-    text: ["Messages are a great place to start. We'd love to meet you in person too. Find a service and see what to expect."]
+    heading: Were you with us on Sunday?
+    text: ["If you're new to Lifepoint, we'd love to know. Or find a service and see what to expect."]
     buttons:
-      - { label: Plan your visit, url: "/sundays/" }
+      - { label: "I'm new", url: "/new/" }
+      - { label: Plan your visit, url: "/sundays/", style: ghost }
 ---

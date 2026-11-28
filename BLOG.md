@@ -115,7 +115,7 @@ A Bible verse:
 - Always have the preacher read the summary before it goes live.
 - Add `ai: true` if AI helped write it.
 - Post the summary early, from the preacher's notes or a transcript, so small groups have it in the week of the message. Don't wait for YouTube: videos often go up a week or more later.
-- Until there's a video, leave `video` out. The post just shows its photo, with no promise of a video. Once the video is uploaded, add the `video:` line: the video appears at the top of the post, and a "Read the summary" link appears under it on Watch & listen.
+- Until there's a video, leave `video` out. The post just shows its photo, with no promise of a video. Once the video is uploaded, add the `video:` line: the video appears at the top of the post, and a "Read the summary" link appears under it on the Watch page.
 - Give sermons a photo like any other post (`img`). YouTube thumbnails aren't used, so the photo doesn't change when the video arrives.
 
 ## 6. Photos

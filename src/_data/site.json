@@ -171,18 +171,8 @@
       ]
     },
     {
-      "label": "Watch",
-      "url": "/watch--listen/",
-      "children": [
-        {
-          "label": "Last Sunday",
-          "url": "/last-sunday/"
-        },
-        {
-          "label": "Past Messages",
-          "url": "/watch--listen/"
-        }
-      ]
+      "label": "Messages",
+      "url": "/watch--listen/"
     },
     {
       "label": "Blog",
@@ -297,7 +287,7 @@
       "heading": "Resources",
       "links": [
         {
-          "label": "Watch & listen",
+          "label": "Messages",
           "url": "/watch--listen/"
         },
         {
