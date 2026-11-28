@@ -179,7 +179,7 @@
       "url": "/blog/"
     },
     {
-      "label": "What's On",
+      "label": "Events",
       "url": "/events/"
     },
     {
@@ -220,7 +220,7 @@
           "url": "/youngadults/"
         },
         {
-          "label": "What's on",
+          "label": "Events",
           "url": "/events/"
         }
       ]
