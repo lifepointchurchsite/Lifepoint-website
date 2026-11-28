@@ -31,8 +31,12 @@ module.exports = function (eleventyConfig) {
 
   eleventyConfig.addFilter("withBg", (sections = []) => {
     let prevDark = false;
+    let prevFade = false;
     return sections.map((s) => {
       let bg = s.bg || "";
+      // A photo header that fades (fade: true) always melts into charcoal, so the block below it is charcoal too
+      if (prevFade) bg = "dark";
+      prevFade = s.type === "hero" && !!s.fade;
       const cardType = ["cards", "csgroups", "csevents"].includes(s.type);
       if (cardType && bg !== "nextgen" && !s.light) bg = prevDark ? "" : "dark";
       prevDark = bg === "dark";

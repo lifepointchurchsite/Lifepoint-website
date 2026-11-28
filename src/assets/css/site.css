@@ -308,6 +308,7 @@ blockquote { margin: 0 0 1.4rem; font-family: Georgia, "Times New Roman", serif;
 .split-head--text > div:last-child p:first-child { margin-top: 0; }
 .lede-block { max-width: 40rem; margin: 1rem auto 0; color: var(--muted); font-size: var(--text); }
 .lede-block .btns, .lede-block .links { justify-content: center; }
+.sec--dark .lede-block { color: rgba(255,255,255,.85); }
 .links { gap: 1.4rem; }
 .plan--flip > :first-child { order: 2; }
 .gcards { display: grid; gap: 1rem; }
@@ -1004,3 +1005,46 @@ html:not(.launched) .post-launch { display: none !important; }
 .sec--photo::before { content: ""; position: absolute; inset: 0; background: rgba(20, 20, 20, .68); z-index: 1; }
 .sec--photo > *:not(.sec__bg) { position: relative; z-index: 2; }
 .sec--photo .lede { color: rgba(255, 255, 255, .9); }
+
+/* Give page hero: one clear online action + compact bank card */
+.ghero { background: var(--charcoal); color: var(--white); }
+.ghero__banner { position: relative; min-height: min(78svh, 680px); display: flex; align-items: flex-end; overflow: hidden; }
+.ghero__img { position: absolute; inset: 0; width: 100%; height: calc(100% - 3px); object-fit: cover; object-position: var(--pos, center 35%); }
+.ghero__banner::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.4) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 45%, rgba(0,0,0,.6) 72%, var(--charcoal) 97%); }
+.ghero__head { position: relative; z-index: 1; width: 100%; text-align: center; max-width: 42rem; margin: 0 auto; padding: 0 1.25rem 1.5rem; }
+.ghero__title { font-weight: 700; text-transform: uppercase; font-size: clamp(2rem, 7vw, 3.75rem); line-height: 1; margin: 0 0 1rem; text-shadow: 0 2px 18px rgba(0,0,0,.35); }
+.ghero__intro { margin: 0; font-size: var(--text); opacity: .95; }
+.ghero__inner { max-width: var(--wrap); margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
+.ghero__ways { display: grid; gap: 1rem; max-width: 56rem; margin: 0 auto; }
+@media (min-width: 820px) { .ghero__ways { grid-template-columns: 1.15fr 1fr; gap: 1.25rem; align-items: start; } .ghero__inner { padding: 2rem 2rem 4rem; } .ghero__head { padding-bottom: 2rem; } }
+.gway { border-radius: 20px; padding: 1.6rem 1.5rem; }
+@media (min-width: 820px) { .gway { padding: 2rem 2rem 1.8rem; } }
+.gway--online { background: var(--white); color: var(--charcoal); }
+.gway--bank { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.22); }
+.gway__label { font: 600 .72rem var(--head); letter-spacing: .14em; text-transform: uppercase; margin: 0 0 .5rem; opacity: .7; }
+.gway__title { font-size: clamp(1.4rem, 3vw, 1.75rem); line-height: 1.15; margin: 0 0 .6rem; }
+.gway__text { margin: 0 0 1.3rem; }
+.gway--bank .gway__text { opacity: .88; margin-bottom: 1rem; }
+.gway .btns { margin: 0; }
+.gway__small { font-size: .9rem; margin: 1rem 0 0; opacity: .8; }
+.gway__acct { font: 600 1rem var(--head); margin: .3rem 0 0; }
+.gway--bank .bank__rows { margin: .5rem 0 0; }
+.gway--bank .bank__rows > div { border-top-color: rgba(255,255,255,.2); }
+.gway__more { margin-top: 1.1rem; border-top: 1px solid rgba(255,255,255,.2); padding-top: .9rem; }
+.gway__more summary { cursor: pointer; font: 500 .95rem var(--head); list-style: none; display: flex; justify-content: space-between; align-items: center; }
+.gway__more summary::-webkit-details-marker { display: none; }
+.gway__more summary::after { content: "+"; font-size: 1.3rem; line-height: 1; }
+.gway__more[open] summary::after { content: "–"; }
+.gway__fund { margin-top: 1.1rem; }
+.gway__fund .arrow-link { display: inline-block; margin-top: .7rem; color: var(--white); font-size: .92rem; }
+.ghero__note { text-align: center; margin: 1.8rem auto 0; max-width: 36rem; font-size: .95rem; opacity: .85; }
+
+/* Page header with the photo fading into charcoal (add "fade: true" to a hero; the next section turns charcoal automatically) */
+.hero--fade { min-height: min(80svh, 720px); align-items: flex-end; background: var(--charcoal); }
+.hero--fade .hero__img { object-position: var(--pos, center 40%); height: calc(100% - 3px); }
+.hero--fade::after { background: linear-gradient(180deg, rgba(0,0,0,.4) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 45%, rgba(0,0,0,.6) 72%, var(--charcoal) 97%); }
+.hero--fade .hero__inner { padding-bottom: 1.5rem; }
+.hero--fade .hero__title { text-shadow: 0 2px 18px rgba(0,0,0,.35); margin-bottom: 1rem; }
+.hero--fade .hero__intro { max-width: 36rem; margin: 0 auto; opacity: .95; }
+.hero--fade + .sec { padding-top: 2.5rem; }
+@media (min-width: 768px) { .hero--fade .hero__inner { padding-bottom: 2rem; } .hero--fade + .sec { padding-top: 3rem; } }

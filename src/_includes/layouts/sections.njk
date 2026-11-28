@@ -13,6 +13,12 @@ layout: layouts/base.njk
   {% if s.eyebrow %}{{ m.eyebrow(s.eyebrow) }}{% endif %}
   {% if s.heading %}<h2>{{ s.heading | safe }}</h2>{% endif %}
 {% endmacro %}
+{% macro acct(a) %}
+  <dl class="bank__rows">
+    <div><dt>BSB</dt><dd><span>{{ a.bsb }}</span><button type="button" class="copy" data-copy="{{ a.bsb | replace(' ', '') }}" aria-label="Copy {{ a.name }} BSB">Copy</button></dd></div>
+    <div><dt>Account</dt><dd><span>{{ a.acc }}</span><button type="button" class="copy" data-copy="{{ a.acc | replace(' ', '') }}" aria-label="Copy {{ a.name }} account number">Copy</button></dd></div>
+  </dl>
+{% endmacro %}
 {% macro body(s) %}
   {% for p in s.text %}<p>{{ p | safe }}</p>{% endfor %}
   {% if s.bullets %}<ul class="stars">{% for b in s.bullets %}<li>{{ b | safe }}</li>{% endfor %}</ul>{% endif %}
@@ -24,7 +30,7 @@ layout: layouts/base.njk
 {% set bg = s._bg %}
 
 {% if s.type == "hero" %}
-<section class="hero{% if s.big %}{% if s.short %} hero--short{% endif %}{% else %} hero--simple{% endif %}">
+<section class="hero{% if s.big %}{% if s.short %} hero--short{% endif %}{% else %} hero--simple{% endif %}{% if s.fade %} hero--fade{% endif %}"{% if s.fade and s.imgPos %} style="--pos: {{ s.imgPos }}"{% endif %}>
   {% if s.video %}<video class="hero__img hero__video" autoplay muted loop playsinline preload="metadata" poster="{{ ('/assets/img/' + images[s.img].file) | url }}"><source src="{{ s.video }}" type="video/mp4"></video>
   <button class="hero__pause" type="button" aria-label="Pause video" data-video-toggle>❚❚</button>
   {% else %}{{ m.photo(s.img, "hero__img", true) }}{% endif %}
@@ -41,6 +47,47 @@ layout: layouts/base.njk
     </div>
     {% if s.chips %}<ul class="hero__chips">{% for c in s.chips %}<li>{% if c.url %}<a href="{{ c.url | url }}">{{ c.label }}</a>{% else %}{{ c }}{% endif %}</li>{% endfor %}</ul>{% endif %}
     {% if s.note %}<p class="hero__note">{{ s.note | safe }}</p>{% endif %}
+  </div>
+</section>
+
+{% elif s.type == "givehero" %}
+<section class="ghero" id="{{ s.id or 'give' }}">
+  <div class="ghero__banner"{% if s.imgPos %} style="--pos: {{ s.imgPos }}"{% endif %}>
+    {{ m.photo(s.img, "ghero__img", true) }}
+    <div class="ghero__head">
+      <h1 class="ghero__title">{{ s.title | safe }}</h1>
+      {% if s.intro %}<p class="ghero__intro">{{ s.intro | safe }}</p>{% endif %}
+    </div>
+  </div>
+  <div class="ghero__inner">
+    <div class="ghero__ways">
+      <article class="gway gway--online">
+        <p class="gway__label">{{ s.online.label }}</p>
+        <h2 class="gway__title">{{ s.online.heading }}</h2>
+        <p class="gway__text">{{ s.online.text | safe }}</p>
+        <p class="btns">{{ btn(s.online.button, "dark") }}</p>
+        {% if s.online.small %}<p class="gway__small">{{ s.online.small | safe }}</p>{% endif %}
+      </article>
+      <article class="gway gway--bank" id="bank">
+        <p class="gway__label">{{ s.bank.label }}</p>
+        <h2 class="gway__title">{{ s.bank.heading }}</h2>
+        {% if s.bank.text %}<p class="gway__text">{{ s.bank.text | safe }}</p>{% endif %}
+        {% set main = s.bank.accounts[0] %}
+        <p class="gway__acct">{{ main.name }}</p>
+        {{ acct(main) }}
+        <details class="gway__more">
+          <summary>{{ s.bank.moreLabel }}</summary>
+          {% for a in s.bank.accounts %}{% if not loop.first %}
+          <div class="gway__fund">
+            <p class="gway__acct">{{ a.name }}</p>
+            {{ acct(a) }}
+            {% if a.link %}<a class="arrow-link" href="{{ a.link.url | url }}">{{ a.link.label }} <span aria-hidden="true">→</span></a>{% endif %}
+          </div>
+          {% endif %}{% endfor %}
+        </details>
+      </article>
+    </div>
+    {% if s.note %}<p class="ghero__note">{{ s.note | safe }}</p>{% endif %}
   </div>
 </section>
 
