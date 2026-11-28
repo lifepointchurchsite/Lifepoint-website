@@ -139,6 +139,24 @@ layout: layouts/base.njk
   {% if s.buttons %}<p class="btns btns--centre">{% for b in s.buttons %}{{ btn(b, "dark") }}{% endfor %}</p>{% endif %}
 </section>
 
+{% elif s.type == "values" %}
+<section class="sec{{ bg }}" {% if s.id %}id="{{ s.id }}"{% endif %}>
+  <div class="centre-head">{{ head(s) }}<p class="lede">{{ values.intro }}</p></div>
+  <div class="gcards gcards--3">
+    {% for v in values.pillars %}
+    <article class="gcard gcard--img gcard--value">
+      <div class="gcard__media">{{ m.photo(v.img, "gcard__img") }}</div>
+      <div class="gcard__body">
+        <h3>{{ v.name }}</h3>
+        <p class="gcard__meta">{{ v.line }}</p>
+        <blockquote class="gcard__verse"><p>"{{ v.verse.text }}"</p><cite>{{ v.verse.ref }}</cite></blockquote>
+        {% for w in v.words %}<p>We are <strong>{{ w[0] }}</strong>. {{ w[1] }}</p>{% endfor %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
 {% elif s.type == "gallery" %}
 <section class="sec{{ bg }}">
   <div class="livegallery__grid livegallery__grid--even">{% for i in s.imgs %}{{ m.photo(i, "") }}{% endfor %}</div>

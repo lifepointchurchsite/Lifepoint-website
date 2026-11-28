@@ -1,0 +1,39 @@
+{
+  "_note": "Lifepoint's official values (agreed 29 Nov 2026). The About page and the Vision 2030 page both read from this file, so edit the wording here only. Verses are NIV.",
+  "intro": "Our church culture is shaped by three value pillars.",
+  "pillars": [
+    {
+      "name": "An Inviting Family",
+      "line": "A place you feel accepted and can't wait to invite others into",
+      "img": "lp-events-01",
+      "verse": { "text": "Accept one another, then, just as Christ accepted you, in order to bring praise to God.", "ref": "Romans 15:7" },
+      "words": [
+        ["Authentic", "We're down to earth, honest and real. We don't pretend to be better than we are, and we don't feel the need to fake anything."],
+        ["Open", "Anyone can belong and feel safe and welcomed. People who are new or not used to church are expected and accepted."],
+        ["Vibrant", "There's a tangible sense of relaxed fun, energy and life in our family."]
+      ]
+    },
+    {
+      "name": "A House of Prayer",
+      "line": "A place where God is central, praised and needed",
+      "img": "p-stage-prayer",
+      "verse": { "text": "For my house will be called a house of prayer for all nations.", "ref": "Isaiah 56:7" },
+      "words": [
+        ["Dependent", "We prioritise our relationship with God above all else. We can't make it through a day without him. We come to him to receive all we need, and rely on the Holy Spirit in all we do."],
+        ["Confident", "We pray with bold, simple faith, knowing our God is listening and is for us. We trust God even when his plans don't make sense yet."],
+        ["Worshippers", "We're overwhelmed by the greatness and love of God, and live in humble thanksgiving in response to his grace."]
+      ]
+    },
+    {
+      "name": "A Light to the World",
+      "line": "People who live to love others and point them to Jesus",
+      "img": "lp-give-04",
+      "verse": { "text": "You are the light of the world. A town built on a hill cannot be hidden.", "ref": "Matthew 5:14" },
+      "words": [
+        ["Generous", "We give joyfully and abundantly of our time and resources, holding our finances and possessions lightly in response to God's goodness."],
+        ["Inviters", "We know that encountering Jesus is the best thing in the world, so we never stop finding ways to invite others to discover him."],
+        ["Equippers", "The church is the people of God everywhere they go. We equip people to be a light in their own context."]
+      ]
+    }
+  ]
+}

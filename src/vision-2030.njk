@@ -97,25 +97,6 @@ attendance:
   - { name: Campus 3, num: 100 }
   - { name: Campus 4, num: 100 }
 rocks: [Incorporation, Charity Care Arm with Branding, "Stage 2, Rothwell", Pathways Designed and Processed, Planting / Revitalisations, "Leadership Development, Capacity Building"]
-values:
-  - name: An Inviting Family
-    line: "A place you feel accepted and can't wait to invite others into."
-    words:
-      - [Open, "Anyone can belong and feel safe and thought of."]
-      - [Vibrant, "There is a tangible sense of relaxed, joyful energy and real life in our family."]
-      - [Authentic, "We are down to earth, honest and real. We don't change depending on who we are around."]
-  - name: A House of Prayer
-    line: "A place where God is central, praised and needed."
-    words:
-      - [Dependent, "We prioritise our relationship with God. We know we can only give out what we have received."]
-      - [Thankful, "We are ridiculously thankful people who know all we have is because of God's grace, so we live in overflowing gratitude and worship."]
-      - [Prayerful, "We pray first, and always. We believe God loves our prayer as it changes us and genuinely changes our world. We live a lifestyle of prayer."]
-  - name: A Light to the World
-    line: "A people who live to love others and point them to Jesus."
-    words:
-      - [Generous, "We give freely and abundantly of our time and resources without restraint or judgement, as it's all God's anyway."]
-      - [Investors, "We invest and serve wherever God has called us in our community, and we intentionally invest in the few to reach the many."]
-      - [Inviters, "We all love to invite people to discover Jesus and experience his love and his community."]
 ---
 {% import "macros.njk" as m with context %}
 
@@ -222,13 +203,14 @@ values:
 </section>
 
 <section class="sec sec--dark v" id="values">
-  <div class="vcol"><h2>Our values</h2><p>We are...</p></div>
+  <div class="vcol"><h2>Our values</h2></div>
   <div class="vgoals">
-    {% for v in values %}
+    {% for v in values.pillars %}
     <div class="vgoal">
       <h3>{{ v.name }}</h3>
-      <p>{{ v.line }}</p>
-      <dl class="vwords">{% for w in v.words %}<dt>{{ w[0] }}</dt><dd>{{ w[1] }}</dd>{% endfor %}</dl>
+      <p>{{ v.line }}.</p>
+      <p class="vvalverse">"{{ v.verse.text }}" <cite>{{ v.verse.ref }}</cite></p>
+      <dl class="vwords">{% for w in v.words %}<dt class="vwords__we">We are <strong>{{ w[0] }}</strong></dt><dd>{{ w[1] }}</dd>{% endfor %}</dl>
     </div>
     {% endfor %}
   </div>

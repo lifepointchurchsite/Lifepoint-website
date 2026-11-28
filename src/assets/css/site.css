@@ -1101,3 +1101,12 @@ html:not(.launched) .post-launch { display: none !important; }
   .locfind__photo::after { background: linear-gradient(90deg, var(--charcoal) 0%, rgba(51,51,51,.75) 22%, rgba(51,51,51,.2) 55%, rgba(51,51,51,0) 100%); }
   .locfind .locwhere { max-width: var(--wrap); margin-inline: auto; }
 }
+
+/* Values (shared from src/_data/values.json) */
+.gcard__verse { margin: .4rem 0 .9rem; padding: .1rem 0 .1rem .9rem; border-left: 2px solid currentColor; }
+.gcard__verse p { margin: 0 0 .25rem !important; font-family: var(--body) !important; font-size: 1rem !important; line-height: 1.55 !important; font-style: italic; }
+.gcard__verse cite { font-style: normal; font-family: var(--head); font-size: .85rem; letter-spacing: .04em; opacity: .8; }
+.vvalverse { font-style: italic; opacity: .85; }
+.vvalverse cite { font-style: normal; font-size: .85em; margin-left: .3rem; }
+.vwords dt.vwords__we { font-weight: 400; }
+.vwords dt.vwords__we strong { font-weight: 700; }
