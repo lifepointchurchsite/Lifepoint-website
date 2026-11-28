@@ -1048,3 +1048,17 @@ html:not(.launched) .post-launch { display: none !important; }
 .hero--fade .hero__intro { max-width: 36rem; margin: 0 auto; opacity: .95; }
 .hero--fade + .sec { padding-top: 2.5rem; }
 @media (min-width: 768px) { .hero--fade .hero__inner { padding-bottom: 2rem; } .hero--fade + .sec { padding-top: 3rem; } }
+
+/* Sundays "Find us": venue photo filling the block, fading left to right into charcoal behind the text */
+.locfind { position: relative; overflow: hidden; }
+.locfind__photo { position: absolute; inset: 0; }
+.locfind__img { width: 100%; height: 100%; object-fit: cover; display: block; object-position: 70% center; }
+.locfind__photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(51,51,51,.95) 0%, rgba(51,51,51,.85) 45%, rgba(51,51,51,.35) 80%, rgba(51,51,51,.15) 100%); }
+.locfind .locwhere { position: relative; z-index: 1; }
+@media (min-width: 768px) {
+  .locfind { padding-top: 5.5rem; padding-bottom: 5.5rem; }
+  .locfind__photo { left: auto; width: 65%; }
+  .locfind__img { object-position: center; }
+  .locfind__photo::after { background: linear-gradient(90deg, var(--charcoal) 0%, rgba(51,51,51,.75) 22%, rgba(51,51,51,.2) 55%, rgba(51,51,51,0) 100%); }
+  .locfind .locwhere { max-width: var(--wrap); margin-inline: auto; }
+}

@@ -1042,5 +1042,13 @@
     "alt": "A fire burning on the shore beside the water at first light",
     "credit": "Delphine Ducaruge",
     "creditUrl": "https://unsplash.com/photos/bonfire-on-shore-near-body-of-water-HtsyEpWwJt8"
+  },
+  "venue-rothwell": {
+    "file": "venue-rothwell.jpg",
+    "alt": "The Grace Lutheran College chapel in Rothwell, where Lifepoint meets"
+  },
+  "venue-caboolture-west": {
+    "file": "venue-caboolture-west.jpg",
+    "alt": "The Grace Lutheran College Caboolture campus building, where Lifepoint Caboolture West meets"
   }
 }

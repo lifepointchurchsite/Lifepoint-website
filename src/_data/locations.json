@@ -111,7 +111,8 @@
    }
   ],
   "kidsFaq": "At the 8.30am and 10am services we run Tots, Kids Crew Jnr and Kids Crew during school terms. In school holidays kids join their families in the service.",
-  "planImg": "sundays-plan-visit"
+  "planImg": "sundays-plan-visit",
+  "venueImg": "venue-rothwell"
  },
  {
   "slug": "caboolture-west",
@@ -209,6 +210,7 @@
    }
   ],
   "kidsFaq": "Lifepoint Kids runs during the 9.30am service.",
-  "planImg": "cw-plan"
+  "planImg": "cw-plan",
+  "venueImg": "venue-caboolture-west"
  }
 ]
