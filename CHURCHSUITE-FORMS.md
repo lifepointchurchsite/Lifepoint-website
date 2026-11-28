@@ -6,33 +6,36 @@ These are the forms the new site still borrows from somewhere else. Build each i
 
 These live on The Church Co and stop working the day that account closes.
 
-1. **I'm new** (the welcome form that starts the connection pathway)
-   Replaces the old "Let us know you're coming" form (lifepoint.org.au/form/visit) and the old connect card. Until it's built, the site borrows the old visit form.
-   Used on: the new /new/ page ("Say hello" button). Every "I'm new" and "Let us know you're coming" button on the site leads to /new/, so this one link is the only thing to swap (in src/pages/new.njk).
-   Fields: first and last name, email, mobile, campus (Rothwell / Caboolture West / Online), "Have you been to a Sunday yet?" (Not yet / Yes), and an optional "Anything you'd like help with?".
-   Keep it short. Ask about faith, baptism, groups and teams later in the flow, not on this form.
-   In ChurchSuite: add each submission to the welcome flow (automatically if ChurchSuite allows, otherwise someone checks weekly), notify the welcome team for that campus, and record where it came from (website, QR code on Sunday).
-   The /new/ page promises: a text from the welcome team within a few days, a handful of short emails over the first month, then help to find a group, team or next step. The flow needs to deliver exactly that.
+1. **I'm visiting** (currently lifepoint.org.au/form/visit)
+   For people planning their first Sunday. Used on: the /new/ page ("Let us know you're coming") and the Rothwell and Caboolture West pages (site.json `planVisit`).
+   Fields: first and last name, email, mobile (optional), campus and service, which Sunday (optional), who's coming (just me / with adults / family with kids), kids' ages, anything we should know.
+   In ChurchSuite: notify that campus's welcome team before the Sunday, and send a "see you Sunday" email with what to expect.
 
-2. **Contact us / leave a message** (currently lifepoint.org.au/form/contact)
+2. **Connect card** (the online version of the printed connect card; old version on lifepoint.org.au/connect)
+   For people who've been on a Sunday, and for regulars taking a next step. Used on: the /new/ page ("Fill in a connect card") and the QR code on the printed card. The welcome team also uses it to type in paper cards from the Giving Box, so the online form must match the printed card exactly: same fields, same order, same wording.
+   Fields (in card order): first name, last name, mobile, email, campus and service (Rothwell 8.30am / 10am / 5pm, Caboolture West 9.30am), "I'm new to Lifepoint" tick box, then next steps (tick any): I want to be baptised, I am exploring Christianity, I would like to join a small group, I would like to join a serving team. Optional: prayer request or anything else.
+   In ChurchSuite: "I'm new" ticked starts the welcome flow (a text from the welcome team within a few days, a few short emails over the first month, then help to find a group, team or next step: the /new/ page promises exactly this). Each next-step tick notifies the right leader. Everyone goes on the weekly email list.
+   Changes suggested for the printed card so it matches: add the "I'm new to Lifepoint" tick box, swap AM/PM for campus and service, change "Tick one" to "Tick any", reframe the front from "Join our list" to something like "New here? Let's get to know you", and say what happens next. Point the card's QR code straight at the online form.
+
+3. **Contact us / leave a message** (currently lifepoint.org.au/form/contact)
    Used on: Contact us (/connect/). Also the follow-up form for life coaching and financial mentoring on the Care page, and "Ask a question" on Give.
    Fields on the old form: full name, email, mobile, message.
 
-3. **Weekly email sign-up** (the form built into lifepoint.org.au/connect)
+4. **Weekly email sign-up**
    Used on: Contact us ("Join the email list"). This is for people already coming, so it should not start the welcome flow.
    Fields: name, email, campus.
 
-4. **Join the prayer list** (currently lifepoint.org.au/form/prayer-request-form)
+5. **Join the prayer list** (currently lifepoint.org.au/form/prayer-request-form)
    Used on: Prayer.
 
 ## Worth moving into ChurchSuite (they won't break)
 
 These run on Google Forms or ClickUp, so they keep working. Moving them would put everything in one place.
 
-5. **Caboolture West launch team** (Google Form). Used on: Caboolture West.
-6. **Building Fund / Community Hub pledge** (Google Form). Used on: Community Hub and Give.
-7. **Public prayer request** (ClickUp form). Used on: Prayer and Care.
-8. **Carols volunteer form** (ClickUp), if it's needed again next Christmas.
+6. **Caboolture West launch team** (Google Form). Used on: Caboolture West.
+7. **Building Fund / Community Hub pledge** (Google Form). Used on: Community Hub and Give.
+8. **Public prayer request** (ClickUp form). Used on: Prayer and Care.
+9. **Carols volunteer form** (ClickUp), if it's needed again next Christmas.
 
 The leaders page ClickUp forms (care request, reimbursement, announcements, sermon submission and the rest) are internal and can stay as they are.
 

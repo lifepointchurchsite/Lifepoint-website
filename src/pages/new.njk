@@ -11,16 +11,21 @@ sections:
     img: lp-care-01
     title: "I'm new"
     intro: Welcome! We'd love to get to know you and help you find your way at Lifepoint.
-  - type: text
-    centre: true
+  - type: cards
+    id: say-hello
     bg: dark
+    cols: 2
     eyebrow: Say hello
     heading: Tell us a little about you.
-    text:
-      - "Whether you're planning your first Sunday or you've just been with us, leave your details and we'll take it from there. It takes about a minute."
-    buttons:
-      # TODO: swap to the ChurchSuite "I'm new" form once it's built (see CHURCHSUITE-FORMS.md).
-      - { label: Say hello, url: "https://www.lifepoint.org.au/form/visit", style: light }
+    intro: "It takes about a minute. Pick the one that fits."
+    cards:
+      # TODO: swap both links to the ChurchSuite forms once they're built (see CHURCHSUITE-FORMS.md).
+      - title: Planning to visit?
+        text: ["Let us know you're coming and our welcome team will look out for you on Sunday, help you find your way and get your kids settled."]
+        links: [{ label: "Let us know you're coming", url: "https://www.lifepoint.org.au/form/visit" }]
+      - title: Been with us?
+        text: ["Fill in a connect card so we can get to know you, keep you in the loop and help with any next step you'd like to take."]
+        links: [{ label: Fill in a connect card, url: "https://www.lifepoint.org.au/connect" }]
   - type: steps
     bg: linen
     eyebrow: What happens next
@@ -28,7 +33,7 @@ sections:
     intro: No pressure and no spam. Just a few friendly ways to help you settle in.
     steps:
       - title: "We'll be in touch."
-        text: ["Someone from our welcome team will send you a quick text in the next few days to say hello and answer any questions."]
+        text: ["Someone from our welcome team will send you a quick text to say hello and answer any questions."]
       - title: A few short emails.
         text: ["Over your first month we'll send a handful of short emails about who we are, what we believe and how people find their place here."]
       - title: Your next step.

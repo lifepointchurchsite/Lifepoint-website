@@ -44,11 +44,14 @@ p { margin: 0 0 1em; }
 /* Pills */
 .pill { display: inline-flex; align-items: center; gap: .9rem; font-family: var(--head); font-weight: 500; text-decoration: none; padding: .7rem .75rem .7rem 1.5rem; border-radius: 999px; font-size: 1.02rem; transition: transform .15s; }
 .pill:hover { transform: translateY(-2px); }
-.pill__arrow { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; font-size: .95rem; }
+.pill__arrow { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; font-size: .95rem; transition: transform .2s ease; }
+.pill:hover .pill__arrow, .gcard--link:hover .pill__arrow, .step--link:hover .pill__arrow { transform: translateX(3px); }
 .pill--light { background: var(--white); color: var(--charcoal); }
 .pill--light .pill__arrow { background: var(--charcoal); color: var(--white); }
 .pill--dark { background: var(--charcoal); color: var(--white); }
 .pill--dark .pill__arrow { background: var(--white); color: var(--charcoal); }
+.pill--dark:hover { background: #4a4a4a; }
+.pill--light:hover { background: #efebe2; }
 .arrow-link { font-family: var(--head); font-weight: 500; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 2px; }
 
 /* Placeholder for photos not yet added */
@@ -377,6 +380,27 @@ blockquote { margin: 0 0 1.4rem; font-family: Georgia, "Times New Roman", serif;
 .sec--nextgen .card p, .sec--nextgen .gcard__body p, .sec--nextgen .gcard__eyebrow { color: var(--charcoal) !important; }
 .sec--nextgen .card a, .sec--nextgen .gcard a { color: var(--charcoal); }
 .gcard .badge { background: var(--charcoal); color: var(--white); }
+
+/* Card rule (29 Nov 2026): a card with one link is clickable all over and shows a button;
+   a card with several links shows small buttons. Buttons contrast with the card colour. */
+.gcard__acts, .step__acts { margin: auto 0 0; padding-top: .6rem; display: flex; flex-wrap: wrap; gap: .5rem; }
+.gcard--link, .step--link { position: relative; cursor: pointer; }
+.gcard__go::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.gcard__go, .gcard__go:hover { transform: none !important; }
+.gcard--link .gcard__body p a:not(.pill) { position: relative; z-index: 2; }
+.gcard .gcard__go, .gcard a.pill--sm { background: var(--white); color: var(--charcoal); }
+.gcard .gcard__go .pill__arrow { background: var(--charcoal); color: var(--white); }
+.sec--dark .gcard .gcard__go, .sec--nextgen .gcard .gcard__go, .step .gcard__go { background: var(--charcoal); color: var(--white); }
+.sec--dark .gcard .gcard__go .pill__arrow, .sec--nextgen .gcard .gcard__go .pill__arrow, .step .gcard__go .pill__arrow { background: var(--white); color: var(--charcoal); }
+.sec--dark .step .gcard__go { background: var(--white); color: var(--charcoal); }
+.sec--dark .step .gcard__go .pill__arrow { background: var(--charcoal); color: var(--white); }
+.gcard--link:hover .gcard__go { background: #efebe2; }
+.sec--dark .gcard--link:hover .gcard__go, .sec--nextgen .gcard--link:hover .gcard__go, .step--link:hover .gcard__go { background: #4a4a4a; }
+.sec--dark .step--link:hover .gcard__go { background: #efebe2; }
+.pill--sm { padding: .4rem 1rem !important; font-size: .9rem; }
+.gcard a.pill--sm:hover { background: #efebe2; }
+.sec--dark .gcard a.pill--sm, .sec--nextgen .gcard a.pill--sm { background: var(--charcoal); color: var(--white); }
+.sec--dark .gcard a.pill--sm:hover, .sec--nextgen .gcard a.pill--sm:hover { background: #4a4a4a; }
 
 /* Home page, laid out like the current lifepoint.org.au home (Nov 2026) */
 .hhero { position: relative; min-height: 100svh; display: flex; align-items: flex-end; color: var(--white); background: var(--charcoal); overflow: hidden; }
@@ -726,8 +750,8 @@ blockquote { margin: 0 0 1.4rem; font-family: Georgia, "Times New Roman", serif;
   ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .35s; }
   .rv { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
   .rv--in { opacity: 1; transform: none; }
-  .gcard, .pill, .htile img, .gcard__img { transition: transform .35s ease, box-shadow .35s ease, opacity .7s ease; }
-  a.gcard:hover, .gcard:has(a.arrow-link:hover) { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(0,0,0,.18); }
+  .gcard, .pill, .htile img, .gcard__img { transition: transform .35s ease, box-shadow .35s ease, opacity .7s ease, background-color .2s ease; }
+  a.gcard:hover, .gcard--link:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(0,0,0,.18); }
   .gcard__media { overflow: hidden; }
   .gcard:hover .gcard__img { transform: scale(1.04); }
 }

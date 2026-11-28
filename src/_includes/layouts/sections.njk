@@ -117,7 +117,12 @@ layout: layouts/base.njk
   {% if s.heading or s.eyebrow %}<div class="centre-head">{{ head(s) }}{% if s.intro %}<p class="lede">{{ s.intro | safe }}</p>{% endif %}</div>{% endif %}
   <div class="gcards gcards--{{ s.cols or 3 }}{% if s.portraits %} gcards--portraits{% endif %}{% if s.logos %} gcards--logos{% endif %}">
     {% for c in s.cards %}
-    <article class="gcard{% if c.img %} gcard--img{% endif %}">
+    {#- Card rule: one link = the whole card is clickable, with a button. Two or more links = small buttons. -#}
+    {%- set acts = [] -%}
+    {%- if c.url %}{% set acts = acts.concat([{ label: c.link or "Find out more", url: c.url }]) %}{% endif -%}
+    {%- if c.links %}{% set acts = acts.concat(c.links) %}{% endif -%}
+    {%- set one = acts.length == 1 and not c.video -%}
+    <article class="gcard{% if c.img %} gcard--img{% endif %}{% if one %} gcard--link{% endif %}">
       {% if c.video %}<div class="embed embed--card"><iframe src="https://www.youtube-nocookie.com/embed/{{ c.video }}" title="{{ c.title }}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>{% endif %}
       {% if c.img %}<div class="gcard__media">{{ m.photo(c.img, "gcard__img") }}{% if c.badge %}<p class="badge">{{ c.badge }}</p>{% endif %}</div>{% endif %}
       <div class="gcard__body">
@@ -126,8 +131,7 @@ layout: layouts/base.njk
         {% if c.meta %}<p class="gcard__meta">{{ c.meta | safe }}</p>{% endif %}
         {% for p in c.text %}<p>{{ p | safe }}</p>{% endfor %}
         {% if c.bullets %}<ul class="stars">{% for b in c.bullets %}<li>{{ b | safe }}</li>{% endfor %}</ul>{% endif %}
-        {% if c.url %}<a class="arrow-link" href="{{ c.url | url }}">{{ c.link or "Find out more" }} <span aria-hidden="true">→</span></a>{% endif %}
-        {% for l in c.links %}<a class="arrow-link" href="{{ l.url | url }}">{{ l.label }} <span aria-hidden="true">→</span></a> {% endfor %}
+        {% if acts.length %}<p class="gcard__acts">{% for l in acts %}{% if one %}<a class="pill gcard__go" href="{{ l.url | url }}">{{ l.label }} <span class="pill__arrow" aria-hidden="true">→</span></a>{% else %}<a class="pill pill--sm" href="{{ l.url | url }}">{{ l.label }}</a>{% endif %}{% endfor %}</p>{% endif %}
       </div>
     </article>
     {% endfor %}
@@ -145,11 +149,11 @@ layout: layouts/base.njk
   <div class="centre-head">{{ head(s) }}{% if s.intro %}<p class="lede">{{ s.intro | safe }}</p>{% endif %}</div>
   <ol class="steps">
     {% for st in s.steps %}
-    <li class="step">
+    <li class="step{% if st.url %} step--link{% endif %}">
       {% if st.img %}<div class="step__media">{{ m.photo(st.img, "step__img") }}<span class="step__num">0{{ loop.index }}</span></div>{% else %}<span class="room__num">0{{ loop.index }}</span>{% endif %}
       <h3>{{ st.title }}</h3>
       {% for p in st.text %}<p>{{ p | safe }}</p>{% endfor %}
-      {% if st.url %}<a class="arrow-link" href="{{ st.url | url }}">{{ st.link or "Find out more" }} <span aria-hidden="true">→</span></a>{% endif %}
+      {% if st.url %}<p class="step__acts"><a class="pill gcard__go" href="{{ st.url | url }}">{{ st.link or "Find out more" }} <span class="pill__arrow" aria-hidden="true">→</span></a></p>{% endif %}
     </li>
     {% endfor %}
   </ol>
