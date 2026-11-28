@@ -131,7 +131,11 @@ function card(e, categoryName) {
   if (link) actions.push(action(link, "MORE INFO", ICONS.info, "More info about " + e.name));
   if (mapQuery) {
     const u = new URL("https://www.google.com/maps/dir/"); u.searchParams.set("api", "1"); u.searchParams.set("destination", mapQuery);
-    actions.push(action(u.href, "DIRECTIONS", ICONS.map, "Directions to " + (place || e.name)));
+    // Our own venues always use the agreed Google Maps links (the plain address doesn't find them reliably)
+    const where = (place || "") + " " + (address || "");
+    const mapHref = /mckillop|community hub|lifepoint hub/i.test(where) ? "https://maps.app.goo.gl/MssAgTr8RoqYu8UZ8"
+      : /grace lutheran|mewes|chapel/i.test(where) ? "https://maps.app.goo.gl/BCB6YVrnieY2uH3FA" : u.href;
+    actions.push(action(mapHref, "DIRECTIONS", ICONS.map, "Directions to " + (place || e.name)));
   }
   if (e.starts_at) {
     const file = "lifepoint-" + String(e.identifier || e.id || "event").replace(/[^a-z0-9_-]/gi, "") + ".ics";
