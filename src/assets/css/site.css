@@ -742,6 +742,10 @@ blockquote { margin: 0 0 1.4rem; font-family: Georgia, "Times New Roman", serif;
 .copy { border: 1px solid currentColor; background: transparent; color: inherit; border-radius: 999px; padding: .2rem .7rem; font-size: .78rem; cursor: pointer; }
 .bank__after { margin-top: 2rem; }
 .hero__chips a { color: inherit; text-decoration: none; }
+/* Descriptive chips (no link) read as plain info, not buttons: no outline, no fill, regular weight, dot separators */
+.hero__chips li:not(:has(a)) { border: 0; background: none; padding: .2rem .1rem; font-family: var(--body); font-weight: 400; font-size: 1rem; }
+.hero__chips:not(:has(a)) { gap: .25rem .9rem; }
+.hero__chips li:not(:has(a)) + li:not(:has(a))::before { content: "·"; margin-right: .9rem; opacity: .7; }
 .hero__chips li:has(a):hover { background: var(--white); color: var(--charcoal); }
 
 /* Motion (Nov 2026): fade between pages and gentle fade-up on scroll. Off for reduced motion. */
