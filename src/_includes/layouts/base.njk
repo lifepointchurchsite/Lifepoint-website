@@ -35,6 +35,7 @@
     <nav class="hdr__quick" aria-label="Quick links">
       {% for l in site.quickNav %}<a href="{{ l.url | url }}">{{ l.label }}</a>{% endfor %}
     </nav>
+    <a class="hdr__new" href="{{ '/new/' | url }}">I'm new</a>
     <button class="hdr__burger" aria-expanded="false" aria-controls="menu" aria-label="Open navigation menu"><span></span><span></span></button>
   </header>
 
@@ -106,6 +107,7 @@
     <div class="help__panel" id="help" hidden>
       <h3>Hello!</h3>
       <p>How can we help?</p>
+      <a href="{{ '/new/' | url }}">I'm New</a>
       <a href="{{ '/sundays/' | url }}">Sundays</a>
       <a href="{{ '/watch--listen/' | url }}">Watch Messages</a>
       <a href="{{ '/our-team/' | url }}">Email a Pastor</a>

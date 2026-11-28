@@ -6,17 +6,21 @@ These are the forms the new site still borrows from somewhere else. Build each i
 
 These live on The Church Co and stop working the day that account closes.
 
-1. **Let us know you're coming** (currently lifepoint.org.au/form/visit)
-   Used on: the Rothwell and Caboolture West pages (the "Let us know you're coming" buttons in the Plan your visit section and at the bottom of the page). The "Plan your visit" buttons elsewhere lead to the Sundays information, not this form.
-   Suggested: one form per location so each welcome team gets its own notifications. Fields: first and last name, email, mobile (optional), which service, which Sunday (optional), who's coming (just me / with adults / family with kids), kids' ages, anything we should know.
+1. **I'm new** (the welcome form that starts the connection pathway)
+   Replaces the old "Let us know you're coming" form (lifepoint.org.au/form/visit) and the old connect card. Until it's built, the site borrows the old visit form.
+   Used on: the new /new/ page ("Say hello" button). Every "I'm new" and "Let us know you're coming" button on the site leads to /new/, so this one link is the only thing to swap (in src/pages/new.njk).
+   Fields: first and last name, email, mobile, campus (Rothwell / Caboolture West / Online), "Have you been to a Sunday yet?" (Not yet / Yes), and an optional "Anything you'd like help with?".
+   Keep it short. Ask about faith, baptism, groups and teams later in the flow, not on this form.
+   In ChurchSuite: add each submission to the welcome flow (automatically if ChurchSuite allows, otherwise someone checks weekly), notify the welcome team for that campus, and record where it came from (website, QR code on Sunday).
+   The /new/ page promises: a text from the welcome team within a few days, a handful of short emails over the first month, then help to find a group, team or next step. The flow needs to deliver exactly that.
 
 2. **Contact us / leave a message** (currently lifepoint.org.au/form/contact)
-   Used on: Connect. Also the follow-up form for life coaching and financial mentoring on the Care page, and "Ask a question" on Give.
+   Used on: Contact us (/connect/). Also the follow-up form for life coaching and financial mentoring on the Care page, and "Ask a question" on Give.
    Fields on the old form: full name, email, mobile, message.
 
-3. **Connect card and weekly email sign-up** (the form built into lifepoint.org.au/connect)
-   Used on: Connect ("Join the email list").
-   Fields on the old form: full name, email, mobile, which service you attend (8.30am Rothwell, 9.30am Caboolture West, 10am Rothwell, 5pm Rothwell, Lifepoint Online), and tick boxes for: find out more about faith, a leader to contact me, exploring Christianity, want to be baptised, join a small group, join a serving team.
+3. **Weekly email sign-up** (the form built into lifepoint.org.au/connect)
+   Used on: Contact us ("Join the email list"). This is for people already coming, so it should not start the welcome flow.
+   Fields: name, email, campus.
 
 4. **Join the prayer list** (currently lifepoint.org.au/form/prayer-request-form)
    Used on: Prayer.
@@ -34,7 +38,6 @@ The leaders page ClickUp forms (care request, reimbursement, announcements, serm
 
 ## Files to rehost
 
-These two files sit on The Church Co's file storage and will disappear with it. Upload them to Drive (or send them to Claude to put in the site) and Claude will relink them.
+These files sit on The Church Co's file storage and will disappear with it. Upload them to Drive (or send them to Claude to put in the site) and Claude will relink them.
 
-- NT26 bookmark PDF (NT26 page, "Download the plan")
 - "Telling Your Money Where To Go" audio message (Give page FAQ)
