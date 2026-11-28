@@ -1,153 +1,150 @@
 ---
-layout: layouts/sections.njk
+layout: layouts/base.njk
 title: Team Resources | Lifepoint Church
 description: Forms, guides and practical info for the Lifepoint team.
 permalink: /leaders/
 noindex: true
+bodyClass: tr-page
 heroHeader: true
-sections:
-  - type: hero
-    short: true
-    img: p-host
-    eyebrow: Lifepoint Church · Team resources
-    title: Team resources
-    intro: The forms, guides and practical info you need as you help make Jesus known. Thanks for being part of the team.
-    buttons:
-      - { label: Our 2030 vision, url: "/vision-2030/" }
-      - { label: Find a form, url: "#care", style: ghost }
-  - type: split
-    bg: dark
-    img: v2030-hero
-    eyebrow: For our leaders
-    heading: Lifepoint 2030.
-    text:
-      - "Where we're heading together over the next five years: our mission, values, the six markers and how we are a pathways church, moving people through connection, discovery, growth and leadership."
-    buttons:
-      - { label: Read the 2030 vision, url: "/vision-2030/" }
-  - type: cards
+# Internal page for the team. Hidden from Google (noindex, not in the sitemap).
+# To add a form or guide, add a line under the right group. kind is Form, Guide or Page.
+groups:
+  - name: Welcome and connection
+    id: welcome
+    items:
+      # TODO: swap both to the ChurchSuite forms once they're built (see CHURCHSUITE-FORMS.md)
+      - { title: Connect card, text: "Fill in or type up a connect card, including paper cards from the Giving Box.", kind: Form, url: "https://www.lifepoint.org.au/connect" }
+      - { title: "I'm visiting form", text: "For someone planning their first Sunday, so the welcome team can look out for them.", kind: Form, url: "https://www.lifepoint.org.au/form/visit" }
+  - name: Care and prayer
     id: care
-    bg: linen
-    cols: 3
-    eyebrow: Help us care for our church family
-    heading: Care and prayer.
-    cards:
-      - img: p-stage-prayer
-        title: Prayer request
-        text: ["Share a prayer need with our team."]
-        links: [{ label: Open form, url: "https://forms.clickup.com/6929249/f/6kev1-4856/2K7RIY4YJ3DUOB5VH8" }]
-      - img: lp-care-05
-        title: Care request
-        text: ["Let the Care Team know someone needs support."]
-        links: [{ label: Open form, url: "https://forms.clickup.com/6929249/f/6kev1-4716/4PLWN7GMBT3HNJIU3E" }]
-      - img: lp-teams-02
-        title: Join the Care Team
-        text: ["Take your next step in caring for others."]
-        links: [{ label: Open form, url: "https://lifepointchurchrothwell.churchsuite.com/-/forms/ifooouuh" }]
-  - type: cards
-    cols: 3
-    eyebrow: Get the right information to the right people
-    heading: Sundays and communication.
-    cards:
-      - img: p-host
-        title: Sunday announcement request
-        text: ["Submit something to be shared on a Sunday."]
-        links: [{ label: Open form, url: "https://forms.clickup.com/6929249/f/6kev1-2562/Q82X6VMSCLJ5R2ZTII" }]
-      - img: lp-watch--listen-01
-        title: Digital asset request
-        text: ["Request creative assets for your ministry."]
-        links: [{ label: Open form, url: "https://forms.clickup.com/6929249/f/6kev1-2542/J3GF6X70J1J1KATIKW" }]
-      - img: lp-events-01
-        title: Community notice board request
-        text: ["Submit a notice for our community."]
-        links: [{ label: Open form, url: "https://forms.clickup.com/6929249/f/6kev1-4916/61ETUV5SIETVSIWDZM" }]
-      - img: dan-preaching
-        title: Sermon submission
-        text: ["Send through your sermon information."]
-        links: [{ label: Open form, url: "https://forms.clickup.com/f/6kev1-1982/45RMHL3R0G5GZI5VMC" }]
-      - img: lp-watch--listen-03
-        title: Sunday notes
-        text: ["Submit notes from a Sunday service."]
-        links: [{ label: Open form, url: "https://forms.clickup.com/6929249/f/6kev1-7516/AJWKOMJYN1A05WWEHC" }]
-  - type: cards
-    bg: linen
-    cols: 3
-    eyebrow: The practical things that keep ministry moving
-    heading: Bookings and admin.
-    cards:
-      - img: home-hub
-        title: Hub booking request
-        text: ["Request a booking at the Lifepoint Church Community Hub."]
-        links: [{ label: Open form, url: "https://lifepointchurchrothwell.churchsuite.com/-/enquiries/jxpr3iwy/1" }]
-      - img: p-hub
-        title: Report a Hub issue
-        text: ["Let us know about an issue at the Hub."]
-        links: [{ label: Open form, url: "https://forms.clickup.com/6929249/f/6kev1-8096/6CG6IA05BHJZQI7HRQ" }]
-      - img: step-coffee
-        title: Reimbursement request
-        text: ["Submit a ministry expense for reimbursement."]
-        links: [{ label: Open form, url: "https://forms.clickup.com/6929249/f/6kev1-3042/1J5IJ6YHPBKVVANCSX" }]
-  - type: cards
-    cols: 4
-    eyebrow: Walk alongside people in their next step with Jesus
-    heading: Faith and next steps.
-    cards:
-      - img: v2030-pathway
-        title: Baptism interest
-        text: ["Help someone take their next step towards baptism."]
-        links: [{ label: Open form, url: "https://lifepointchurchrothwell.churchsuite.com/-/forms/tuiczf0b" }]
-      - img: lp-our-beliefs-01
-        title: Baptism mentor guide
-        text: ["A resource for those supporting someone towards baptism."]
-        links: [{ label: Open guide, url: "https://drive.google.com/file/d/14k0x09N0b4iFyTObvMF0OmzwxAAxZJy8/view" }]
-      - img: age-babies
-        title: Child dedication
-        text: ["Make an enquiry about dedicating a child."]
-        links: [{ label: Open form, url: "https://forms.clickup.com/6929249/f/6kev1-5296/LUL5Q7UGWAUTYXJGKI" }]
-      - img: lp-about-09
-        title: Wedding request
-        text: ["Enquire about a wedding at Lifepoint."]
-        links: [{ label: Open form, url: "https://forms.clickup.com/6929249/f/6kev1-6336/OD5NPVNTWOWIKRTQ1K" }]
-  - type: cards
-    bg: linen
-    cols: 2
-    eyebrow: Help people step into serving and leadership
-    heading: Leadership and teams.
-    cards:
-      - img: home-team
-        title: Step In Leadership (adults)
-        text: ["The adults leadership form."]
-        links: [{ label: Open form, url: "https://lifepointchurchrothwell.churchsuite.com/-/forms/ycrcpe7k" }]
-      - img: lp-kids-06
-        title: Step In Leadership (kids)
-        text: ["The kids leadership form."]
-        links: [{ label: Open form, url: "https://lifepointchurchrothwell.churchsuite.com/-/forms/wcjkutld" }]
-  - type: cards
-    cols: 4
-    eyebrow: Your guide to hosting a Lifepoint service
-    heading: Host guides.
-    cards:
-      - img: step-arrive
-        title: Guest host (AM)
-        text: ["For our morning services."]
-        links: [{ label: Open guide, url: "https://docs.google.com/document/d/1WtV_1GTG-uF2u9JxLXLLyakCmp-bYubbaNZGCBR52tg/edit" }]
-      - img: lp-youngadults-07
-        title: Guest host (PM)
-        text: ["For our evening service."]
-        links: [{ label: Open guide, url: "https://docs.google.com/document/d/1yFEvJQLQds5UfLxi21Fx-8CD83x1_-wYPz6GNnFyTg0/edit" }]
-      - img: lp-teams-01
-        title: Room host (AM)
-        text: ["For our morning services."]
-        links: [{ label: Open guide, url: "https://docs.google.com/document/d/1gcQnKnR51ol3KQ6pwn1pWyxHCLY8khc4vpAx6mFj5i4/edit" }]
-      - img: lp-youngadults-05
-        title: Room host (PM)
-        text: ["For our evening service."]
-        links: [{ label: Open guide, url: "https://docs.google.com/document/d/1gcQnKnR51ol3KQ6pwn1pWyxHCLY8khc4vpAx6mFj5i4/edit" }]
-  - type: text
-    bg: linen
-    centre: true
-    eyebrow: Planning to get in touch?
-    heading: "Our team's days off."
-    text:
-      - Here's when our pastoral staff are usually off. Please keep these in mind when getting in touch.
-      - "<strong>Dan Sweetman</strong>: Fridays<br><strong>Jason Coleman</strong>: Fridays<br><strong>Greg Peirce</strong>: Wednesdays<br><strong>Zac Sweetman</strong>: Tuesdays and Fridays<br><strong>Steph Sweetman</strong>: Thursdays and Fridays"
+    items:
+      - { title: Prayer request, text: Share a prayer need with our team., kind: Form, url: "https://forms.clickup.com/6929249/f/6kev1-4856/2K7RIY4YJ3DUOB5VH8" }
+      - { title: Care request, text: Let the Care Team know someone needs support., kind: Form, url: "https://forms.clickup.com/6929249/f/6kev1-4716/4PLWN7GMBT3HNJIU3E" }
+      - { title: Join the Care Team, text: Take your next step in caring for others., kind: Form, url: "https://lifepointchurchrothwell.churchsuite.com/-/forms/ifooouuh" }
+  - name: Sundays and communication
+    id: sundays
+    items:
+      - { title: Sunday announcement request, text: Submit something to be shared on a Sunday., kind: Form, url: "https://forms.clickup.com/6929249/f/6kev1-2562/Q82X6VMSCLJ5R2ZTII" }
+      - { title: Digital asset request, text: Request creative assets for your ministry., kind: Form, url: "https://forms.clickup.com/6929249/f/6kev1-2542/J3GF6X70J1J1KATIKW" }
+      - { title: Community notice board request, text: Submit a notice for our community., kind: Form, url: "https://forms.clickup.com/6929249/f/6kev1-4916/61ETUV5SIETVSIWDZM" }
+      - { title: Sermon submission, text: Send through your sermon information., kind: Form, url: "https://forms.clickup.com/f/6kev1-1982/45RMHL3R0G5GZI5VMC" }
+      - { title: Sunday notes, text: Submit notes from a Sunday service., kind: Form, url: "https://forms.clickup.com/6929249/f/6kev1-7516/AJWKOMJYN1A05WWEHC" }
+  - name: Bookings and admin
+    id: admin
+    items:
+      - { title: Hub booking request, text: Request a booking at the Lifepoint Church Community Hub., kind: Form, url: "https://lifepointchurchrothwell.churchsuite.com/-/enquiries/jxpr3iwy/1" }
+      - { title: Report a Hub issue, text: Let us know about an issue at the Hub., kind: Form, url: "https://forms.clickup.com/6929249/f/6kev1-8096/6CG6IA05BHJZQI7HRQ" }
+      - { title: Reimbursement request, text: Submit a ministry expense for reimbursement., kind: Form, url: "https://forms.clickup.com/6929249/f/6kev1-3042/1J5IJ6YHPBKVVANCSX" }
+  - name: Faith and next steps
+    id: faith
+    items:
+      - { title: Baptism interest, text: Help someone take their next step towards baptism., kind: Form, url: "https://lifepointchurchrothwell.churchsuite.com/-/forms/tuiczf0b" }
+      - { title: Baptism mentor guide, text: For those supporting someone towards baptism., kind: Guide, url: "https://drive.google.com/file/d/14k0x09N0b4iFyTObvMF0OmzwxAAxZJy8/view" }
+      - { title: Child dedication, text: Make an enquiry about dedicating a child., kind: Form, url: "https://forms.clickup.com/6929249/f/6kev1-5296/LUL5Q7UGWAUTYXJGKI" }
+      - { title: Wedding request, text: Enquire about a wedding at Lifepoint., kind: Form, url: "https://forms.clickup.com/6929249/f/6kev1-6336/OD5NPVNTWOWIKRTQ1K" }
+  - name: Leadership and teams
+    id: leadership
+    items:
+      - { title: Step In Leadership (adults), text: The adults leadership form., kind: Form, url: "https://lifepointchurchrothwell.churchsuite.com/-/forms/ycrcpe7k" }
+      - { title: Step In Leadership (kids), text: The kids leadership form., kind: Form, url: "https://lifepointchurchrothwell.churchsuite.com/-/forms/wcjkutld" }
+  - name: Playbooks
+    id: playbooks
+    items:
+      - { title: Sunday guidelines, text: How we run our Sunday gatherings., kind: Guide, url: "https://docs.google.com/document/d/1nsJyZk3HFBbc-yfKL0JP1RvNU8CujP1nI1Hy9QHjC2A/edit" }
+      - { title: Prayer Team manual, text: For prayer ministry at Lifepoint events and spaces., kind: Guide, url: "https://docs.google.com/document/d/1uUrQIXxGogivVLW30tGGycQ0U9p7AMgYgHyXkX5GaJU/edit" }
+      - { title: Guest host (AM), text: Hosting our morning services., kind: Guide, url: "https://docs.google.com/document/d/1WtV_1GTG-uF2u9JxLXLLyakCmp-bYubbaNZGCBR52tg/edit" }
+      - { title: Guest host (PM), text: Hosting our evening service., kind: Guide, url: "https://docs.google.com/document/d/1yFEvJQLQds5UfLxi21Fx-8CD83x1_-wYPz6GNnFyTg0/edit" }
+      - { title: Room host (AM), text: Room hosting at our morning services., kind: Guide, url: "https://docs.google.com/document/d/1gcQnKnR51ol3KQ6pwn1pWyxHCLY8khc4vpAx6mFj5i4/edit" }
+      - { title: Room host (PM), text: Room hosting at our evening service., kind: Guide, url: "https://docs.google.com/document/d/1gcQnKnR51ol3KQ6pwn1pWyxHCLY8khc4vpAx6mFj5i4/edit" }
+  - name: Vision
+    id: vision
+    items:
+      - { title: Lifepoint 2030 vision, text: "Our mission, values, six markers and pathways.", kind: Page, url: "/vision-2030/" }
+      - { title: The Lifepoint pathways, text: "How we help people take their next step: Connection, Discovery, Growth and Leadership.", kind: Page, url: "/vision-2030/#pathway" }
+daysOff:
+  - [Dan Sweetman, Fridays]
+  - [Jason Coleman, Fridays]
+  - [Greg Peirce, Wednesdays]
+  - [Zac Sweetman, Tuesdays and Fridays]
+  - [Steph Sweetman, Thursdays and Fridays]
 ---
+{% import "macros.njk" as m with context %}
+<section class="hero hero--simple">
+  {{ m.photo("p-host", "hero__img", true) }}
+  <div class="hero__inner">
+    <h1 class="hero__title">Team resources</h1>
+    <div class="hero__foot">
+      <p class="hero__intro">The forms, guides and practical info you need as you help make Jesus known. Thanks for being part of the team.</p>
+      <div class="hero__actions"><div class="btns">{{ m.pill("Our 2030 vision", "/vision-2030/", "light") }}</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="tr">
+  <header class="tr__top">
+    <label class="tr__search">
+      <span class="sr-only">Search forms and guides</span>
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="trq" type="search" placeholder="Search, e.g. connect card, booking, host" autocomplete="off">
+    </label>
+    <div class="tr__chips" role="group" aria-label="Filter by category">
+      <button type="button" class="tr__chip is-on" data-cat="all" aria-pressed="true">All</button>
+      {% for g in groups %}<button type="button" class="tr__chip" data-cat="{{ g.id }}" aria-pressed="false">{{ g.name }} <span>{{ g.items.length }}</span></button>{% endfor %}
+    </div>
+  </header>
+
+  <div class="tr__list">
+    {% for g in groups %}
+    <section class="tr__group" data-cat="{{ g.id }}" id="{{ g.id }}">
+      <h2>{{ g.name }}</h2>
+      <div class="tr__grid">
+        {% for i in g.items %}
+        <a class="tr__item" href="{{ i.url | url }}"{% if i.url.startsWith("http") %} target="_blank" rel="noopener"{% endif %} data-search="{{ (i.title + ' ' + i.text + ' ' + i.kind) | lower }}">
+          <span class="tr__kind tr__kind--{{ i.kind | lower }}">{{ i.kind }}</span>
+          <strong>{{ i.title }}</strong>
+          <span class="tr__text">{{ i.text }}</span>
+          <span class="tr__go" aria-hidden="true">{% if i.url.startsWith("http") %}↗{% else %}→{% endif %}</span>
+        </a>
+        {% endfor %}
+      </div>
+    </section>
+    {% endfor %}
+    <p class="tr__none" hidden>Nothing matches that search. Try another word, or <a href="mailto:{{ site.email }}">email the office</a>.</p>
+
+    <section class="tr__group tr__days" data-cat="always">
+      <h2>Team days off</h2>
+      <p class="tr__text">When our pastoral staff are usually off. Please keep these in mind when getting in touch.</p>
+      <dl>{% for d in daysOff %}<div><dt>{{ d[0] }}</dt><dd>{{ d[1] }}</dd></div>{% endfor %}</dl>
+    </section>
+  </div>
+</div>
+
+<script>
+(function () {
+  var q = document.getElementById('trq'), chips = document.querySelectorAll('.tr__chip'),
+      groups = document.querySelectorAll('.tr__group:not(.tr__days)'), none = document.querySelector('.tr__none'), cat = 'all';
+  function apply() {
+    var term = q.value.trim().toLowerCase(), any = false;
+    groups.forEach(function (g) {
+      var shown = 0, inCat = cat === 'all' || g.dataset.cat === cat;
+      g.querySelectorAll('.tr__item').forEach(function (a) {
+        var ok = inCat && (!term || term.split(/\s+/).every(function (w) { return a.dataset.search.indexOf(w) > -1; }));
+        a.hidden = !ok; if (ok) shown++;
+      });
+      g.hidden = !shown; if (shown) any = true;
+    });
+    none.hidden = any;
+  }
+  q.addEventListener('input', apply);
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      cat = c.dataset.cat;
+      chips.forEach(function (o) { var on = o === c; o.classList.toggle('is-on', on); o.setAttribute('aria-pressed', on); });
+      apply();
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === '/' && document.activeElement !== q) { e.preventDefault(); q.focus(); }
+  });
+})();
+</script>
