@@ -789,6 +789,10 @@ blockquote { margin: 0 0 1.4rem; font-family: Georgia, "Times New Roman", serif;
 .ftr__times { display: grid; gap: 1rem; padding: 1.6rem 0; border-bottom: var(--ftr-line); }
 .ftr__times p { margin: 0; display: grid; gap: .15rem; }
 .ftr__times strong { font-family: var(--head); font-weight: 500; font-size: 1.1rem; }
+.ftr__dir { justify-self: start; align-self: center; display: inline-flex; align-items: center; gap: .35rem; margin-top: .35rem; padding: .25rem .8rem; border: 1px solid rgba(255,255,255,.55); border-radius: 999px; font-family: var(--head); font-weight: 500; font-size: .82rem; color: var(--white) !important; text-decoration: none; transition: background .15s; }
+.ftr__dir span { transition: transform .2s ease; }
+.ftr__dir:hover { background: rgba(255,255,255,.15); }
+.ftr__dir:hover span { transform: translateX(2px); }
 .ftr__times span, .ftr__contact span, .ftr__social p, .ftr__copy { color: var(--white); }
 .ftr__main { display: grid; }
 .ftr__nav { order: -1; }

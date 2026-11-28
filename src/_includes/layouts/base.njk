@@ -69,12 +69,12 @@
       <a class="ftr__cta" href="{{ '/sundays/' | url }}">Plan your visit</a>
     </div>
     <div class="ftr__times">
-      {% for l in locations %}<p><strong>{{ l.name }} · Sundays {{ l.timesText }}</strong><span>{{ l.venue }} · {{ l.address }}{% if l.note %}<span class="pre-launch"> · from 7 February 2027</span>{% endif %}</span></p>{% endfor %}
+      {% for l in locations %}<p><strong>{{ l.name }} · Sundays {{ l.timesText }}</strong><span>{{ l.venue }} · {{ l.address }}{% if l.note %}<span class="pre-launch"> · from 7 February 2027</span>{% endif %}</span><a class="ftr__dir" href="{{ l.maps }}" aria-label="Directions to {{ l.venue }}, {{ l.name }}">Directions <span aria-hidden="true">→</span></a></p>{% endfor %}
     </div>
     <div class="ftr__main">
       <div class="ftr__contact">
         <p><strong>Get in touch</strong><a href="mailto:{{ site.email }}">{{ site.email }}</a><a href="tel:{{ site.phoneLink }}">{{ site.phone }}</a></p>
-        <p><strong>{{ site.office.label }}</strong>{% for line in site.office.lines %}<span>{{ line }}</span>{% endfor %}<a href="{{ site.office.map }}">Get directions</a></p>
+        <p><strong>{{ site.office.label }}</strong>{% for line in site.office.lines %}<span>{{ line }}</span>{% endfor %}<a class="ftr__dir" href="{{ site.office.map }}" aria-label="Directions to the Lifepoint Community Hub">Directions <span aria-hidden="true">→</span></a></p>
       </div>
       <nav class="ftr__nav" aria-label="Footer navigation">
         {% for col in site.footer %}

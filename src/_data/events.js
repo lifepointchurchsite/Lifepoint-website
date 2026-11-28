@@ -133,7 +133,8 @@ function card(e, categoryName) {
     const u = new URL("https://www.google.com/maps/dir/"); u.searchParams.set("api", "1"); u.searchParams.set("destination", mapQuery);
     // Our own venues always use the agreed Google Maps links (the plain address doesn't find them reliably)
     const where = (place || "") + " " + (address || "");
-    const mapHref = /mckillop|community hub|lifepoint hub/i.test(where) ? "https://maps.app.goo.gl/MssAgTr8RoqYu8UZ8"
+    const mapHref = /toohey|caboolture/i.test(where) ? "https://maps.app.goo.gl/sMAMdPTRXzPBfbmV6"
+      : /mckillop|community hub|lifepoint hub/i.test(where) ? "https://maps.app.goo.gl/MssAgTr8RoqYu8UZ8"
       : /grace lutheran|mewes|chapel/i.test(where) ? "https://maps.app.goo.gl/BCB6YVrnieY2uH3FA" : u.href;
     actions.push(action(mapHref, "DIRECTIONS", ICONS.map, "Directions to " + (place || e.name)));
   }

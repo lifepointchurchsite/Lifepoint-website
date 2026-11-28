@@ -418,7 +418,8 @@
       const directions = actionLink('DIRECTIONS', 'M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0');
       // Our own venues always use the agreed Google Maps links (the plain address doesn't find them reliably)
       const where = (location || '') + ' ' + mapQuery;
-      directions.href = /mckillop|community hub|lifepoint hub/i.test(where) ? 'https://maps.app.goo.gl/MssAgTr8RoqYu8UZ8'
+      directions.href = /toohey|caboolture/i.test(where) ? 'https://maps.app.goo.gl/sMAMdPTRXzPBfbmV6'
+        : /mckillop|community hub|lifepoint hub/i.test(where) ? 'https://maps.app.goo.gl/MssAgTr8RoqYu8UZ8'
         : /grace lutheran|mewes|chapel/i.test(where) ? 'https://maps.app.goo.gl/BCB6YVrnieY2uH3FA' : mapUrl.href;
       directions.setAttribute('aria-label', 'Directions to ' + (location || item.name));
       actions.append(directions);
