@@ -1184,3 +1184,10 @@ html:not(.launched) .post-launch { display: none !important; }
 #leaders-strip .pill { padding-top: .45rem; padding-bottom: .45rem; font-size: .95rem; }
 /* Messages page on phones: just the latest video, so recent messages come up sooner */
 @media (max-width: 899px) { .wr__list { display: none; } .wr__cols { gap: 2rem; } #read { scroll-margin-top: 1rem; } }
+
+.privacy-policy { max-width: 72ch; margin: auto; padding: 8rem 1.4rem 5rem; color: #303030; line-height: 1.65; overflow-wrap: anywhere; }
+.privacy-policy h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+.privacy-policy h2 { margin: 2em 0 .6em; font-size: clamp(1.35rem, 3vw, 1.8rem); line-height: 1.2; }
+.privacy-policy p, .privacy-policy ul { margin: 0 0 1em; }
+.privacy-policy ul { padding-left: 1.5em; list-style: disc; }
+.privacy-policy a, .ftr__copy a { color: inherit; text-decoration: underline; }

@@ -18,6 +18,7 @@ module.exports = function (eleventyConfig) {
       ("/" + rest).startsWith(prefix + "/") ? m : `${attr}="${prefix}/${rest}"`);
   });
 
+  eleventyConfig.addGlobalData("brisbaneYear", () => new Date().toLocaleDateString("en-AU", { year: "numeric", timeZone: "Australia/Brisbane" }));
   eleventyConfig.addGlobalData("buildId", () => Date.now().toString(36));
 
   // Works out each section's background. Card sections go charcoal, unless the
