@@ -163,7 +163,7 @@ layout: layouts/base.njk
 </section>
 
 {% elif s.type == "steps" %}
-<section class="sec{{ bg }}">
+<section class="sec{{ bg }}"{% if s.id %} id="{{ s.id }}"{% endif %}>
   <div class="centre-head">{{ head(s) }}{% if s.intro %}<p class="lede">{{ s.intro | safe }}</p>{% endif %}</div>
   <ol class="steps">
     {% for st in s.steps %}
@@ -178,7 +178,7 @@ layout: layouts/base.njk
 </section>
 
 {% elif s.type == "faq" %}
-<section class="sec{{ bg or ' sec--linen' }} faq">
+<section class="sec{{ bg or ' sec--linen' }} faq"{% if s.id %} id="{{ s.id }}"{% endif %}>
   <div class="faq__head">{{ head(s) }}{% for p in s.text %}<p>{{ p | safe }}</p>{% endfor %}</div>
   <div class="faq__list">{% for f in s.faqs %}<details><summary>{{ f.q }}</summary>{% for p in f.a %}<p>{{ p | safe }}</p>{% endfor %}</details>{% endfor %}</div>
 </section>
