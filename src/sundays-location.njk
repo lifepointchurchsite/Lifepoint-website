@@ -132,7 +132,7 @@ beyond:
       <li>Help getting your kids settled</li>
       <li>{% if loc.slug == "rothwell" %}A free barista coffee on us{% else %}A coffee and a friendly face{% endif %}</li>
     </ul>
-    {{ m.pill("Let us know you're coming", site.planVisit, "dark") }}
+    {{ m.pill("Let us know you're coming", site.planVisit, "dark", "visit") }}
   </div>
 </section>
 
@@ -195,6 +195,6 @@ beyond:
 <section class="sec closing">
   {{ m.eyebrow("See you Sunday") }}
   <h2>Your seat<br><span class="script">is saved.</span></h2>
-  {{ m.pill("Let us know you're coming", site.planVisit, "dark") }}
+  {{ m.pill("Let us know you're coming", site.planVisit, "dark", "visit") }}
   <p class="closing__line">{{ loc.venue }}, {{ loc.address }} · Sundays {{ loc.timesText }}</p>
 </section>

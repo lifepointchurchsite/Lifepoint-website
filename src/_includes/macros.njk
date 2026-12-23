@@ -9,8 +9,8 @@
 {% endmacro %}
 
 {# Pill button with the round arrow badge #}
-{% macro pill(label, href, style="light") %}
-<a class="pill pill--{{ style }}" href="{{ href | url }}">{{ label }} <span class="pill__arrow" aria-hidden="true">→</span></a>
+{% macro pill(label, href, style="light", action="") %}
+<a class="pill pill--{{ style }}"{% if action %} data-action="{{ action }}"{% endif %} href="{{ href | url }}">{{ label }} <span class="pill__arrow" aria-hidden="true">→</span></a>
 {% endmacro %}
 
 {# Eyebrow line #}

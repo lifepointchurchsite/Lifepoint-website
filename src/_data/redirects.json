@@ -8,5 +8,12 @@
   { "from": "/channel/cd424263-224a-4408-bfa3-cd3d630f2352/", "to": "/watch--listen/", "title": "Watch & listen" },
   { "from": "/event/04dc40a7-630b-4ee4-992a-02cd7f4d35b1/", "to": "/events/", "title": "Events" },
   { "from": "/event/2dde22c7-e2a2-4d2e-b7d7-24848c6eb1d3/", "to": "/events/", "title": "Events" },
-  { "from": "/event/44f08438-1e85-4be8-9310-0d4fa4bda3fa/", "to": "/events/", "title": "Events" }
+  { "from": "/event/44f08438-1e85-4be8-9310-0d4fa4bda3fa/", "to": "/events/", "title": "Events" },
+  { "from": "/calendar/", "to": "/events/", "title": "Events" },
+  { "from": "/programs/", "to": "/ministries/", "title": "Ministries" },
+  { "from": "/groups/", "to": "/small-groups/", "title": "Small groups" },
+  { "from": "/lifepoint-media/", "to": "/watch--listen/", "title": "Messages" },
+  { "from": "/new-here/", "to": "/new/", "title": "New to Lifepoint" },
+  { "from": "/our-leadership-team/", "to": "/our-team/", "title": "Our team" },
+  { "from": "/events/66be88b4da1e1600367776f7-15-8-2024-lifepoint-community-basketball-classic/", "to": "/events/", "title": "Events" }
 ]

@@ -131,7 +131,7 @@ layout: layouts/base.njk
         {% if c.meta %}<p class="gcard__meta">{{ c.meta | safe }}</p>{% endif %}
         {% for p in c.text %}<p>{{ p | safe }}</p>{% endfor %}
         {% if c.bullets %}<ul class="stars">{% for b in c.bullets %}<li>{{ b | safe }}</li>{% endfor %}</ul>{% endif %}
-        {% if acts.length %}<p class="gcard__acts">{% for l in acts %}{% if one %}<a class="pill gcard__go" href="{{ l.url | url }}">{{ l.label }} <span class="pill__arrow" aria-hidden="true">→</span></a>{% else %}<a class="pill pill--sm" href="{{ l.url | url }}">{{ l.label }}</a>{% endif %}{% endfor %}</p>{% endif %}
+        {% if acts.length %}<p class="gcard__acts">{% for l in acts %}{% if one %}<a class="pill gcard__go"{% if l.action %} data-action="{{ l.action }}"{% endif %} href="{{ l.url | url }}">{{ l.label }} <span class="pill__arrow" aria-hidden="true">→</span></a>{% else %}<a class="pill pill--sm" href="{{ l.url | url }}">{{ l.label }}</a>{% endif %}{% endfor %}</p>{% endif %}
       </div>
     </article>
     {% endfor %}
