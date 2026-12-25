@@ -56,27 +56,34 @@ The gifts of God are good, but the gifts of God are not God. What is the "nardoo
 
 ## Going deeper
 
-Bible study questions on the key passages from this message.
+Read each passage aloud. Choose one or two of the connections below to explore together.
 
 ### John 6:25–35 · Food that endures
 
-1. What were the crowd really looking for when they followed Jesus across the lake (vv24–26)?
-2. What do you think Jesus means by "food that spoils" and "food that endures" (v27)?
-3. In verse 35 Jesus promises those who come to him "will never go hungry". What kind of hunger is he talking about?
+In Exodus 16:14–21, Israel gathers fresh manna each morning. In John 6:32, Jesus shifts the conversation from what Moses gave their ancestors to what his Father gives them now.
+
+1. What does the crowd ask for in verse 34? How does Jesus surprise them in verse 35?
+2. Compare the crowd’s question about work in verse 28 with Jesus’ answer. What does it mean to receive bread by trusting a person?
 
 ### John 6:47–58 · Eat my flesh, drink my blood
 
-1. Why would these words have been so shocking to a Jewish audience? (See Leviticus 17:11.)
-2. How do these verses point ahead to Jesus' death on the cross, and to communion?
+Leviticus 17:10–14 forbids drinking blood because life belongs to God. The same passage says God gives blood on the altar to make atonement for sin.
+
+1. With that background, why might Jesus’ words have sounded so shocking? What does he say he will give for the life of the world in verse 51?
+2. Read 1 Corinthians 11:23–26. How might Jesus’ words in John 6 shape what we remember when we share communion?
 
 ### 2 Samuel 23:13–17 · The water from Bethlehem
 
-1. Why did David pour the water out instead of drinking it?
-2. How does this story help us understand what Jesus offers in John 6?
+David calls the water the blood of the men who risked their lives to bring it. He pours it out to the Lord. Compare his words with Deuteronomy 12:23–24, where blood represents life.
+
+1. How does David’s response show what he thinks the water cost?
+2. Where does the comparison with John 6:51–54 break down? What does Jesus willingly give and ask us to receive?
 
 ### John 6:60–69 · To whom shall we go?
 
-1. Why did "many of his disciples" turn back (v66)? What teachings of Jesus do people find hard to accept today?
-2. What does Peter's answer in verses 68–69 show about what he had come to believe?
+Peter says Jesus has the words of eternal life. Earlier, Jesus said that whoever hears his word and believes the Father has already crossed from death to life (John 5:24).
+
+1. How does John 5:24 help you understand what Jesus means when he says his words are Spirit and life in John 6:63?
+2. What is Peter sure of in verses 68–69, even though he never says he understands everything Jesus has taught?
 
 </div>

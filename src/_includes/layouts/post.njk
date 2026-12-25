@@ -3,6 +3,7 @@ layout: layouts/base.njk
 ---
 {% import "macros.njk" as m with context %}
 {%- set a = authors[author] -%}
+{%- set hasQuestions = label == "Sermon" and '<div class="questions">' in content -%}
 <article class="post">
   <header class="post__head">
     <a class="post__back" href="{{ '/blog/' | url }}"><span aria-hidden="true">←</span> All posts</a>
@@ -11,6 +12,9 @@ layout: layouts/base.njk
     {% if series %}<p class="post__series">{{ series }}{% if passage %} · {{ passage }}{% endif %}</p>{% endif %}
     {% if a %}
     <p class="post__author">{{ m.photo(a.img, "post__avatar") }}<span><strong>{{ a.name }}</strong>{{ a.role }}</span></p>
+    {% endif %}
+    {% if hasQuestions %}
+    <div class="post__jump"><a class="pill pill--dark pill--sm" href="#group-questions">Jump to group questions <span aria-hidden="true">↓</span></a></div>
     {% endif %}
   </header>
 
@@ -21,7 +25,11 @@ layout: layouts/base.njk
   {% endif %}
 
   <div class="post__body">
+    {% if hasQuestions %}
+    {{ content | replace('<div class="questions">', '<div class="questions" id="group-questions" tabindex="-1">', 1) | safe }}
+    {% else %}
     {{ content | safe }}
+    {% endif %}
     {% if ai %}<p class="post__ai">This sermon summary was prepared with the help of AI.</p>{% endif %}
     {% if img and images[img] and images[img].credit %}<p class="post__credit">Photo: <a href="{{ images[img].creditUrl }}">{{ images[img].credit }}</a> on Unsplash</p>{% endif %}
   </div>

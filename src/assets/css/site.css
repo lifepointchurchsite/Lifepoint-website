@@ -890,6 +890,9 @@ blockquote { margin: 0 0 1.4rem; font-family: Georgia, "Times New Roman", serif;
 
 .post { padding: 3.5rem 1.25rem 3rem; }
 .post > * { max-width: 44rem; margin-left: auto; margin-right: auto; }
+.post__jump { margin-top: 1.25rem; }
+.post__jump .pill { min-height: 44px; }
+#group-questions { scroll-margin-top: 6rem; }
 .post__head { text-align: center; margin-bottom: 2.2rem; }
 .post__meta { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: .6rem; margin: 0 0 1rem; font: 600 .8rem var(--head); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
 .post__label { color: var(--charcoal); text-decoration: none; border: 1.5px solid var(--charcoal); border-radius: 999px; padding: .2rem .8rem; letter-spacing: .06em; }

@@ -165,26 +165,34 @@ Jesus, thank you for coming to be with us. I want to be with you. I want you to 
 
 ## Going deeper
 
-Bible study questions on the key passages from this message.
+Read each passage aloud. Choose one or two of the connections below to explore together.
 
 ### Luke 1:26–38
 
-- What does Gabriel's greeting tell us about God's favour and his presence?
-- How does Mary respond to God's invitation?
+Gabriel promises Mary that her son will sit on David’s throne. In 2 Samuel 7:12–16, God promised David a descendant whose kingdom would last forever.
+
+1. What would we miss about Jesus if we skipped straight from Mary’s fear in verse 30 to her trust in verse 38?
+2. How might the promise of a king whose reign will never end help Mary face a future she can’t predict?
 
 ### Matthew 1:18–25
 
-- What might obedience to God have cost Joseph? What gives him courage?
-- What does the name Immanuel reveal about God's desire for us?
+Matthew opens his Gospel with Immanuel, “God with us” (Matthew 1:23). In the very last verse, the risen Jesus promises to be with his disciples always (Matthew 28:20).
+
+1. Read Matthew 1:21–23 together. How do the two names, Jesus and Immanuel, help us understand what God has come to do?
+2. What difficult thing does Joseph do after hearing this promise? What are the disciples asked to do in Matthew 28:18–20?
 
 ### Luke 2:8–14
 
-- Why are the shepherds terrified, and why is the angel's announcement good news?
-- How is biblical hope different from optimism about our circumstances?
+The angel calls Bethlehem the town of David. In 1 Samuel 16:1–13, David was out looking after sheep when God sent Samuel to Bethlehem to anoint a king.
+
+1. What do you notice about the choice of shepherds to hear the news of David’s promised heir?
+2. Compare the titles in Luke 2:11 with the sign in verse 12. What does the contrast tell us about how this King comes to us?
 
 ### Revelation 21:1–5
 
-- How does God's promise to dwell with his people bring the Christmas story to its ultimate conclusion?
-- What does knowing this future mean for the way we live today?
+In Exodus 40:34–35, God’s glory fills the tent where he meets his people. John 1:14 describes the Word becoming flesh and dwelling among us. Now read where God makes his home in Revelation 21:3.
+
+1. Who comes to whom in verses 2–3? How does that deepen your understanding of Christmas?
+2. Which part of verse 4 would you most want someone who is anxious or grieving to hear? How could you share that hope without rushing past their pain?
 
 </div>

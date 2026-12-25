@@ -94,9 +94,11 @@ Going deeper (Bible study questions for sermon summaries, after the group questi
 
 ## Going deeper
 
-Bible study questions on the key passages from this message.
+Read each passage aloud. Choose one or two of the connections below to explore together.
 
 ### Book 1:1–10 · Short heading
+
+Add a brief observation connecting the passage to another Bible text. Include the reference and explain why it matters in plain language.
 
 1. First question
 2. Second question

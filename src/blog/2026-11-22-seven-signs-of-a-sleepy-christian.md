@@ -51,28 +51,34 @@ We can't wake ourselves up by trying harder. Like a Driver Reviver on a long hig
 
 ## Going deeper
 
-Bible study questions on the key passages from this message.
+Read each passage aloud. Choose one or two of the connections below to explore together.
 
 ### 1 Thessalonians 5:1–11 · Awake and sober
 
-1. Paul contrasts "night" and "day", "darkness" and "light". What do these pictures say about who a follower of Jesus is, not just what they do?
-2. Verse 8 describes faith, love and hope as armour. Why do you think Paul links staying awake with putting something on?
-3. Verse 11 ends with "encourage one another". How does staying awake depend on other people?
+In Isaiah 59:15–17, God puts on a breastplate and a helmet to bring salvation. Paul draws on that picture and invites the whole church to put on armour.
+
+1. Compare 1 Thessalonians 1:3 with 5:8. What does each piece of armour look like in everyday life?
+2. How do verses 9–11 help us see why Paul ends a warning about judgement with a call to encourage each other?
 
 ### 1 Thessalonians 1:2–10 · A faith that rings out
 
-1. What do verses 3 and 9 say the Thessalonians' faith actually looked like day to day?
-2. They "turned to God from idols" (v9). What are the idols that compete for our hopes and dreams today?
-3. How did their faith become "known everywhere" (v8) without them being loud or judgemental?
+Paul describes two parts of turning to God. The Thessalonians serve the living God and wait for his Son (verses 9–10). In Titus 2:11–14, waiting for Jesus also changes how people live now.
+
+1. What do the people in neighbouring towns actually hear about this church? Look at verses 7–10.
+2. What might the way we spend our time reveal about what we’re waiting for?
 
 ### 1 Thessalonians 4:1–12 · More and more
 
-1. Paul twice urges them to grow "more and more" (vv1, 10). Why might people who are already doing well need to hear this?
-2. Verse 8 connects how we live with the Holy Spirit God gives us. How does that change the way we think about spiritual growth?
+God promises in Ezekiel 36:25–27 to give his people a new heart and put his Spirit within them. Paul brings up that same gift of the Spirit in the middle of a very practical discussion about holiness.
+
+1. Read verses 3–8. How does Paul connect honouring God with the way we treat another person?
+2. How can the quiet life Paul describes in verses 9–12 produce the widely known faith of 1 Thessalonians 1:8?
 
 ### 1 Thessalonians 5:16–24 · God is faithful
 
-1. Which of the commands in verses 16–22 comes most naturally to you, and which is hardest?
-2. Verse 24 says "The one who calls you is faithful, and he will do it." How does this promise change the way you read the commands before it?
+In 1 Thessalonians 3:12–13 Paul prays for God to grow their love and strengthen their hearts. He returns to prayer in 5:23–24, immediately after a long list of instructions.
+
+1. What does Paul ask God to do that he has also asked the church to do? Compare 3:12 with 4:9–10.
+2. Which instruction in 5:16–22 would you like to turn into a prayer for one another this week?
 
 </div>

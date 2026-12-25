@@ -68,26 +68,34 @@ Wherever you are, Jesus wants to meet you at the place of your failure. You don'
 
 ## Going deeper
 
-Bible study questions on the key passages from this message.
+Read each passage aloud. Choose one or two of the connections below to explore together.
 
 ### John 13:36–38 and 18:15–27 · Peter's denial
 
-1. Compare Peter's promise in 13:37 with what he says in 18:17. What changed between the two?
-2. Jesus says "I am he" (18:5) while Peter says "I am not" (18:17). What is John showing us by putting these side by side?
+In Luke 22:31–34, Jesus predicts Peter’s denial. In the same conversation he tells Peter to strengthen the others when he returns.
+
+1. Compare Peter’s promise in John 13:37 with Jesus’ prayer in Luke 22:32. Whose faithfulness does Peter’s future depend on?
+2. Read John 18:4–9 alongside verses 15–18. What does Jesus do to protect his disciples while Peter is trying to protect himself?
 
 ### John 21:1–19 · Breakfast on the beach
 
-1. What details in verses 1 to 9 echo Peter's first call by the lake (Luke 5:1–11) and the night of his denial?
-2. Why do you think Jesus asks Peter the same question three times? Why is Peter hurt (v17)?
-3. Each answer is followed by a task. What does this tell us about how Jesus restores people?
+John mentions a charcoal fire in both the courtyard (John 18:18) and the breakfast scene (John 21:9). At the first fire Peter faces three questions about being a disciple. At the second Jesus asks three times about his love.
+
+1. What does Jesus do for Peter before asking him a single question? Why might that order matter?
+2. In John 10:11–15 Jesus calls himself the good shepherd. What does it mean for him to entrust his sheep to Peter?
 
 ### Psalm 32:1–5 · Keeping silent
 
-1. What happened to David while he kept silent? What changed when he confessed?
+Notice who does the covering in Psalm 32. In verse 5 David stops covering up his sin. In verse 1 he celebrates the blessing of having his sin covered. Paul quotes these words in Romans 4:4–8.
+
+1. What is the difference between hiding a wrong and having it forgiven?
+2. Why might Paul use David’s words to explain the difference between a gift and a wage?
 
 ### Isaiah 6:1–8 · Forgiven, then sent
 
-1. Trace the order of events: vision, confession, cleansing, calling. Why does the order matter?
-2. Where do you see the same pattern in Peter's story?
+Isaiah names his unclean lips in verse 5. A coal touches those very lips, and God then sends him to speak (Isaiah 6:6–9). Peter later stands up in public to speak about Jesus (Acts 2:14, 22–24).
+
+1. How does each man’s calling take him back to the place where he felt least able to serve?
+2. How might serving because you’ve been forgiven look different from serving to make up for the past?
 
 </div>
