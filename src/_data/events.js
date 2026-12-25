@@ -13,7 +13,6 @@ const fmt = (opts) => new Intl.DateTimeFormat("en-AU", { ...opts, timeZone: TZ }
 const homeDate = fmt({ weekday: "short", day: "numeric", month: "short" });
 const homeTime = fmt({ hour: "numeric", minute: "2-digit", hour12: true });
 const listDate = fmt({ weekday: "short", day: "numeric", month: "short", year: "numeric" });
-const dayKey = new Intl.DateTimeFormat("en-CA", { year: "numeric", month: "2-digit", day: "2-digit", timeZone: TZ });
 const dayParts = fmt({ year: "numeric", month: "numeric", day: "numeric" });
 
 function safeUrl(value, check) {
@@ -38,13 +37,34 @@ function plainText(value) {
     .replace(/[ \t]+\n/g, "\n").replace(/\n{3,}/g, "\n\n").trim();
 }
 
-const upcoming = (e, now) => {
-  if (!e.starts_at || !e.name?.trim() || /^(cancelled|canceled)$/i.test(e.status || "")) return false;
-  const start = new Date(e.starts_at), end = new Date(e.ends_at);
-  if (!Number.isFinite(+start)) return false;
-  if (e.all_day) return e.ends_at && end > start ? end >= now : dayKey.format(start) >= dayKey.format(now);
-  return (e.ends_at && end > start ? end : start) >= now;
-};
+// Also embedded in both live refresh scripts. Keep this function self-contained.
+function upcomingEvents(events, categories, now) {
+  const day = new Intl.DateTimeFormat("en-CA", {
+    year: "numeric", month: "2-digit", day: "2-digit", timeZone: "Australia/Brisbane"
+  });
+  const upcoming = events.filter(e => {
+    if (!e.starts_at || !e.name?.trim() || /^cancell?ed$/i.test(e.status || "")) return false;
+    const start = new Date(e.starts_at), end = new Date(e.ends_at);
+    if (!Number.isFinite(+start)) return false;
+    if (e.ends_at && end > start) return end >= now;
+    return e.all_day ? day.format(start) >= day.format(now) : start >= now;
+  }).sort((a, b) => Date.parse(a.starts_at) - Date.parse(b.starts_at));
+
+  const series = e => /^Sunday Series\s*:/i.test(e.name.trim());
+  // Good Friday is also in Sunday Services. Check the Brisbane weekday.
+  const weekday = new Intl.DateTimeFormat("en-AU", { weekday: "short", timeZone: "Australia/Brisbane" });
+  const nextSunday = upcoming.find(e =>
+    (series(e) || categories.get(String(e.category_id))?.trim().toLowerCase() === "sunday services") &&
+    weekday.format(new Date(e.starts_at)) === "Sun"
+  );
+  // ChurchSuite uses the launch event's ID for the whole series.
+  const visible = upcoming.filter(e => e === nextSunday || !series(e) ||
+    e.sequence_id == null || String(e.id) === String(e.sequence_id));
+  const home = visible.slice(0, 5);
+  // Keep a place for Sunday even during a busy week.
+  if (nextSunday && !home.includes(nextSunday)) home[4] = nextSunday;
+  return { visible, home };
+}
 
 // ---------- Home page "Coming up" (matches renderEvent in home-events.html) ----------
 function homeItem(e, i, allEvents) {
@@ -146,20 +166,9 @@ function card(e, categoryName) {
   return html + `</div></article>`;
 }
 
-// Show only the next two Sunday services, as the events page script does.
-function limitSundayServices(entries, now) {
-  const isSunday = (x) => x.categoryName?.trim().toLowerCase() === "sunday services";
-  const next = new Set(entries.filter((x) => {
-    if (!isSunday(x)) return false;
-    const s = Date.parse(x.item.starts_at), en = Date.parse(x.item.ends_at);
-    return !/^cancell?ed$/i.test(x.item.status || "") && Number.isFinite(s) && (en > s ? en : s) >= now;
-  }).sort((a, b) => Date.parse(a.item.starts_at) - Date.parse(b.item.starts_at)).slice(0, 2));
-  return entries.filter((x) => !isSunday(x) || next.has(x));
-}
-
 // ---------- Event structured data for Google ----------
 function schema(items) {
-  const data = items.filter((e) => e.starts_at && e.name).slice(0, 20).map((e) => {
+  const data = items.filter((e) => e.starts_at && e.name).map((e) => {
     const out = { "@type": "Event", name: e.name.trim(), startDate: e.starts_at,
       eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode", eventStatus: "https://schema.org/EventScheduled",
       organizer: { "@type": "Organization", name: "Lifepoint Church", url: "https://www.lifepoint.org.au/" } };
@@ -177,7 +186,8 @@ function schema(items) {
 }
 
 module.exports = async function () {
-  const empty = { ok: false, homeHtml: "", homeSchema: "", listHtml: "", listSchema: "", count: 0 };
+  const selectionScript = upcomingEvents.toString();
+  const empty = { selectionScript, ok: false, homeHtml: "", homeSchema: "", listHtml: "", listSchema: "", count: 0 };
   try {
     const events = [], categories = new Map();
     let page = 1;
@@ -192,11 +202,10 @@ module.exports = async function () {
       const next = Number(data.pagination?.next_page);
       page = Number.isSafeInteger(next) && next > page ? next : 0;
     }
-    const now = new Date();
-    const home = events.filter((e) => upcoming(e, now)).sort((a, b) => new Date(a.starts_at) - new Date(b.starts_at)).slice(0, 5);
-    const listed = limitSundayServices(events.map((item) => ({ item, categoryName: categories.get(String(item.category_id)) })), now);
+    const { visible, home } = upcomingEvents(events, categories, new Date());
+    const listed = visible.map(item => ({ item, categoryName: categories.get(String(item.category_id)) }));
     return {
-      ok: true,
+      selectionScript, ok: true,
       homeHtml: home.map((e, i) => homeItem(e, i, "/events/")).join(""),
       homeSchema: schema(home),
       listHtml: listed.map(({ item, categoryName }) => card(item, categoryName)).join(""),

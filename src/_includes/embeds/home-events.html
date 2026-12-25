@@ -154,10 +154,6 @@
   const timeFormat = new Intl.DateTimeFormat('en-AU', {
     hour: 'numeric', minute: '2-digit', hour12: true, timeZone
   });
-  const dayFormat = new Intl.DateTimeFormat('en-CA', {
-    year: 'numeric', month: '2-digit', day: '2-digit', timeZone
-  });
-
   function element(tag, className, text) {
     const node = document.createElement(tag);
     if (className) node.className = className;
@@ -175,19 +171,7 @@
     }
   }
 
-  function nextEvents(events, now) {
-    return events.filter(event => {
-      if (!event.starts_at || !event.name?.trim() || /^(cancelled|canceled)$/i.test(event.status || '')) return false;
-      const start = new Date(event.starts_at);
-      const end = new Date(event.ends_at);
-      if (!Number.isFinite(+start)) return false;
-      if (event.all_day) {
-        if (event.ends_at && end > start) return end >= now;
-        return dayFormat.format(start) >= dayFormat.format(now);
-      }
-      return (event.ends_at && end > start ? end : start) >= now;
-    }).sort((a, b) => new Date(a.starts_at) - new Date(b.starts_at)).slice(0, 5);
-  }
+  {{ events.selectionScript | safe }}
 
   function renderEvent(event, index) {
     const featured = index === 0;
@@ -247,7 +231,7 @@
   }
 
   async function load() {
-    const events = [];
+    const events = [], categories = new Map();
     let page = 1;
     while (page) {
       const url = new URL(feed);
@@ -257,12 +241,13 @@
       const data = await response.json();
       if (!Array.isArray(data.events)) throw new Error('Invalid events feed');
 
+      for (const c of data.categories || []) categories.set(String(c.id), c.name);
       for (const event of data.events) events.push(event);
       const next = Number(data.pagination?.next_page);
       page = Number.isSafeInteger(next) && next > page ? next : 0;
     }
 
-    const upcoming = nextEvents(events, new Date());
+    const upcoming = upcomingEvents(events, categories, new Date()).home;
     list.replaceChildren(...upcoming.map(renderEvent));
     status.classList.remove('lhe-sr');
     if (upcoming.length) { status.hidden = true; addEventSchema(upcoming); }
