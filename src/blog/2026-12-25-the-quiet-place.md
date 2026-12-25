@@ -1,5 +1,5 @@
 ---
-title: "The Quiet Place: how will you start 2027?"
+title: Make 2027 Quieter
 date: 2026-12-25
 author: dan
 label: From the team
