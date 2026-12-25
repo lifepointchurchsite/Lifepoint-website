@@ -1054,5 +1054,11 @@
   "venue-caboolture-west": {
     "file": "venue-caboolture-west.jpg",
     "alt": "The Grace Lutheran College Caboolture campus building, where Lifepoint Caboolture West meets"
+  },
+  "blog-christmas-night-sky": {
+    "file": "blog/christmas-night-sky.jpg",
+    "alt": "A star-filled night sky above dark mountain silhouettes",
+    "credit": "Pietro De Grandi",
+    "creditUrl": "https://unsplash.com/photos/mountain-silhouette-under-stars-at-nighttime-c-dHUYyVauM"
   }
 }
