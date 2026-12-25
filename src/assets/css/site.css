@@ -1061,7 +1061,9 @@ html:not(.launched) .post-launch { display: none !important; }
 @media (min-width: 820px) { .gway { padding: 2rem 2rem 1.8rem; } }
 .gway--online { background: var(--white); color: var(--charcoal); }
 .gway--bank { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.22); }
-.gway__label { font: 600 .72rem var(--head); letter-spacing: .14em; text-transform: uppercase; margin: 0 0 .5rem; opacity: .7; }
+.gway__lead { font: 600 1.125rem/1.35 var(--head); margin: 0 0 .4rem; }
+.ghero ~ .sec .eyebrow { font-size: clamp(1rem, 1.5vw, 1.2rem); font-weight: 700; letter-spacing: .09em; line-height: 1.35; color: inherit; opacity: 1; }
+.ghero ~ .sec .eyebrow::before { height: 3px; width: 1.6em; margin-right: .65em; }
 .gway__title { font-size: clamp(1.4rem, 3vw, 1.75rem); line-height: 1.15; margin: 0 0 .6rem; }
 .gway__text { margin: 0 0 1.3rem; }
 .gway--bank .gway__text { opacity: .88; margin-bottom: 1rem; }

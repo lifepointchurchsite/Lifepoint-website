@@ -53,7 +53,7 @@ layout: layouts/base.njk
 {% elif s.type == "givehero" %}
 <section class="ghero" id="{{ s.id or 'give' }}">
   <div class="ghero__banner"{% if s.imgPos %} style="--pos: {{ s.imgPos }}"{% endif %}>
-    {{ m.photo(s.img, "ghero__img", true) }}
+    {{ m.photo(s.img, "ghero__img") }}
     <div class="ghero__head">
       <h1 class="ghero__title">{{ s.title | safe }}</h1>
       {% if s.intro %}<p class="ghero__intro">{{ s.intro | safe }}</p>{% endif %}
@@ -62,15 +62,15 @@ layout: layouts/base.njk
   <div class="ghero__inner">
     <div class="ghero__ways">
       <article class="gway gway--online">
-        <p class="gway__label">{{ s.online.label }}</p>
-        <h2 class="gway__title">{{ s.online.heading }}</h2>
+        <h2 class="gway__title">{{ s.online.label }}</h2>
+        <p class="gway__lead">{{ s.online.heading }}</p>
         <p class="gway__text">{{ s.online.text | safe }}</p>
         <p class="btns">{{ btn(s.online.button, "dark") }}</p>
         {% if s.online.small %}<p class="gway__small">{{ s.online.small | safe }}</p>{% endif %}
       </article>
       <article class="gway gway--bank" id="bank">
-        <p class="gway__label">{{ s.bank.label }}</p>
-        <h2 class="gway__title">{{ s.bank.heading }}</h2>
+        <h2 class="gway__title">{{ s.bank.label }}</h2>
+        <p class="gway__lead">{{ s.bank.heading }}</p>
         {% if s.bank.text %}<p class="gway__text">{{ s.bank.text | safe }}</p>{% endif %}
         {% set main = s.bank.accounts[0] %}
         <p class="gway__acct">{{ main.name }}</p>
