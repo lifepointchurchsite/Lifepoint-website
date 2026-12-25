@@ -40,6 +40,24 @@ steps:
   </div>
 </section>
 
+{% if collections.posts.length %}
+<section class="latest" id="latest" aria-labelledby="latest-title">
+  <div class="latest-inner">
+    <div class="latest-head">
+      <h2 id="latest-title">The Latest</h2>
+      <a href="{{ '/blog/' | url }}">All posts <span aria-hidden="true">→</span></a>
+    </div>
+    {% for p in collections.posts.slice(0, 3) %}
+    <a class="latest-item" href="{{ p.url | url }}">
+      {% if p.data.img %}<span aria-hidden="true">{{ m.photo(p.data.img, "latest-photo", false, p.data.imgPos) }}</span>{% endif %}
+      <small>{{ p.data.label }}</small>
+      <span>{{ p.data.title }}</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
 <section class="sec sec--linen" id="first-sunday">
   <div class="centre-head">
     {{ m.eyebrow("Your first Sunday") }}
@@ -135,14 +153,6 @@ steps:
     </article>
     {% endfor %}
   </div>
-</section>
-
-<section class="sec hblog">
-  <div class="sermons__head">
-    <div>{{ m.eyebrow("From the blog") }}<h2>Latest from Lifepoint</h2></div>
-    <a class="sermons__all" href="{{ '/blog/' | url }}">All posts <span aria-hidden="true">→</span></a>
-  </div>
-  <div class="prows">{% for p in collections.posts.slice(0, 3) %}{{ m.postRow(p) }}{% endfor %}</div>
 </section>
 
 {% include "embeds/home-events.html" %}
