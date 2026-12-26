@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
-title: Home | Lifepoint Church - Moreton, Queensland
-description: Lifepoint Church in Moreton Bay. Sundays at Rothwell (8.30am, 10am and 5pm) and Caboolture West (9.30am). Your place to belong.
+title: Lifepoint Church | Christian Church in Moreton Bay
+description: A welcoming Christian church in Moreton Bay, Queensland. Find service times, kids programs, Alpha and directions for Lifepoint Rothwell and Caboolture West.
 permalink: /
 heroHeader: true
 firstSunday:
@@ -40,14 +40,16 @@ steps:
   </div>
 </section>
 
-{% if collections.posts.length %}
+{% set latestNews = [] %}
+{% for p in collections.posts %}{% if not p.data.evergreen and latestNews.length < 3 %}{% set latestNews = (latestNews.push(p), latestNews) %}{% endif %}{% endfor %}
+{% if latestNews.length %}
 <section class="latest" id="latest" aria-labelledby="latest-title">
   <div class="latest-inner">
     <div class="latest-head">
       <h2 id="latest-title">The Latest</h2>
       <a href="{{ '/blog/' | url }}">All posts <span aria-hidden="true">→</span></a>
     </div>
-    {% for p in collections.posts.slice(0, 3) %}
+    {% for p in latestNews %}
     <a class="latest-item" href="{{ p.url | url }}">
       {% if p.data.img %}<span aria-hidden="true">{{ m.photo(p.data.img, "latest-photo", false, p.data.imgPos, "(max-width: 760px) 95vw, 30vw") }}</span>{% endif %}
       <small>{{ p.data.label }}</small>
@@ -62,7 +64,7 @@ steps:
   <div class="centre-head">
     {{ m.eyebrow("Your first Sunday") }}
     <h2>Here's what to expect.</h2>
-    <p class="lede">No church experience required. Come as you are and we'll help you find your way.</p>
+    <p class="lede">No church experience required. Come as you are and we'll help you find your way. <a href="{{ '/blog/' | url }}?label=questions-about-faith">Explore your questions about faith.</a></p>
   </div>
   <ol class="steps steps--compact">
     {% for s in firstSunday %}
