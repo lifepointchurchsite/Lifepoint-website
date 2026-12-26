@@ -1,6 +1,9 @@
 ---
 title: "Does God exist? Where can I begin looking?"
-date: 2026-12-27
+date: 2026-12-01
+publishedDate: "2026-12-27"
+modifiedDate: "2026-12-27"
+seriesDay: 1
 author: dan
 label: Questions about faith
 img: blog-morning-walk
@@ -18,6 +21,14 @@ There isn't a single experiment which settles the question for every person. Chr
 Sometimes this gets framed as a choice between science and faith. I'm not sure that's a particularly helpful way to put it. Science investigates the natural world and how it works. The question of whether there is a Creator also asks why there is a universe at all and what, if anything, gives it meaning.
 
 The beginning of [John's Gospel](https://www.bible.com/bible/111/JHN.1.NIV) presents a remarkable Christian claim: the one through whom the world was made entered the world as a human being. God isn't simply somewhere beyond the galaxies. Christians believe he has made himself known in Jesus.
+
+## What kind of world are we living in?
+
+Imagine two people standing on the beach at Redcliffe watching the sun come up over the bay. One sees an extraordinary series of physical processes. The other sees those exact same processes and also sees a gift. They don't necessarily disagree about the science. They disagree about what sort of reality the science is describing.
+
+There's a similar question around justice. When we say exploitation is wrong, are we describing a preference, a social agreement, or something that would be true even if an entire society decided otherwise? Christianity offers an account of why human beings have dignity that doesn't depend on productivity, popularity or power: we're made in God's image (Genesis 1:26–27). There are serious alternative accounts of morality, of course. But it's worth asking which account best explains the convictions we actually live by.
+
+The Christian invitation isn't to switch off your brain. It's to consider whether the world you already inhabit makes more sense if the God revealed in Jesus is real. If that possibility is true, it is far more than a philosophical curiosity.
 
 ## Try taking one honest step
 

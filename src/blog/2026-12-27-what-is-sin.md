@@ -1,6 +1,9 @@
 ---
 title: "What is sin in the Bible?"
-date: 2026-12-27
+date: 2026-12-05
+publishedDate: "2026-12-27"
+modifiedDate: "2026-12-27"
+seriesDay: 5
 author: dan
 label: Questions about faith
 img: blog-fire-on-the-shore
@@ -20,6 +23,16 @@ Jesus says in [Mark 7:14–23](https://www.bible.com/bible/111/MRK.7.NIV) that t
 That applies to the religious person as much as anybody else. I can be polite and generous in public and still harbour bitterness, pride or envy. We all need God's grace.
 
 Sin also has consequences beyond ourselves. Lies damage trust. Greed hurts people. Refusing to admit wrongdoing can make relationships incredibly difficult.
+
+## Why the problem is bigger than bad choices
+
+One of the most revealing things in Genesis 3 is what happens after the humans distrust God. They hide from him, hide from each other and start blaming each other. The fractured relationships are as important as the forbidden fruit.
+
+You can see a similar dynamic in ordinary life. We want to be known, but fear being exposed. We crave approval, but resent a colleague's success. We tell ourselves we would be content with a little more, then quietly move the goalposts again. Jesus identifies the heart as the source of actions that damage others (Mark 7:20–23).
+
+The language of sin is uncomfortable because it challenges a story many of us tell ourselves: that the problem is primarily out there, with bad systems, difficult people or our upbringing. Those things absolutely matter, but they don't exhaust the problem. Something in us needs healing too.
+
+The Christian claim is surprisingly hopeful. If sin were simply who you are, there would be little reason to expect change. Scripture insists that you were made in God's image and that Jesus came to rescue and restore, not simply to expose.
 
 ## Does God just want us to feel guilty?
 

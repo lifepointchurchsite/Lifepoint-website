@@ -1,9 +1,12 @@
 ---
 title: "What is church, and why do Christians go?"
-date: 2026-12-27
+date: 2026-12-16
+publishedDate: "2026-12-27"
+modifiedDate: "2026-12-27"
+seriesDay: 16
 author: dan
 label: Questions about faith
-img: home-see-you-sunday
+img: v2030-healthy
 excerpt: "Church is more than a Sunday service or a building. Discover why Christians gather, what community means and how to find a place to belong."
 evergreen: true
 ai: true
@@ -20,6 +23,16 @@ In the New Testament, the church is the community of people who belong to Jesus.
 The details of how churches gather have changed over the centuries, but the need for those practices hasn't. Following Jesus is deeply personal, but it's never meant to be entirely private.
 
 A Sunday gathering gives us space to remember who God is and who we are, with other people. During the week, faith continues in our homes, workplaces, neighbourhoods and relationships.
+
+## The difference between attending and belonging
+
+A lot of our lives are organised around consuming experiences: choose the service that suits us, rate it, and replace it when a better option arrives. You can approach church that way too, but you'll miss a significant part of what Jesus intended.
+
+In Acts 2:42–47, the early church devoted itself to teaching, shared meals, prayer and generous care for one another. They didn't just listen to the apostles and go home to separate lives. The Spirit was forming a community across differences in background and wealth.
+
+Paul describes the church as a body in 1 Corinthians 12. A body needs all its members, including those who aren't prominent. The picture challenges both spectatorship and celebrity. A church isn't primarily a stage or a platform; it's people learning to serve Jesus and one another.
+
+We aren't suggesting churches always live up to that calling. They don't. But the ideal is still worth pursuing. In an increasingly isolated culture, the invitation to belong to a community where you're known and where your contribution matters is genuinely countercultural.
 
 ## What if church hasn't been a good experience?
 

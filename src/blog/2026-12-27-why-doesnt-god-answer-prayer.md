@@ -1,9 +1,12 @@
 ---
 title: "Why doesn't God answer my prayers?"
-date: 2026-12-27
+date: 2026-12-13
+publishedDate: "2026-12-27"
+modifiedDate: "2026-12-27"
+seriesDay: 13
 author: dan
 label: Questions about faith
-img: blog-morning-walk
+img: p-stage-prayer
 excerpt: "What does it mean when we pray and nothing seems to change? An honest biblical reflection on waiting, disappointment and trusting God."
 evergreen: true
 ai: true
@@ -18,6 +21,16 @@ The Bible makes room for people who love God and don't understand his timing. Ch
 In [Matthew 26:36–46](https://www.bible.com/bible/111/MAT.26.NIV), on the night before his crucifixion, Jesus asks his Father if the suffering ahead can be taken away. Yet he entrusts himself to his Father's will. His prayer is full of anguish and trust at the same time.
 
 Paul describes asking repeatedly for a painful struggle to be removed in 2 Corinthians 12:7–10. Instead of the removal he wanted, he receives a promise of grace in weakness. That doesn't give us a formula for explaining somebody else's experience. It tells us that a faithful person can pray earnestly and still live with unanswered questions.
+
+## What do we mean when we say a prayer wasn't answered?
+
+Sometimes we really mean that God didn't do the particular thing we asked him to do. And sometimes that thing was desperately important: a loved one's healing, the restoration of a marriage or the provision of a home. We shouldn't trivialise those experiences with a neat formula about God's timing.
+
+Paul describes asking three times for his affliction to be removed in 2 Corinthians 12:7–10. The answer he receives doesn't remove the affliction; it promises grace in weakness. That is a particular account, not permission to explain every unanswered prayer in exactly the same way.
+
+Psalm 13 is a helpful companion in seasons when God seems absent. The psalmist asks how long he must endure, and the prayer moves between grief, petition and trust. It's part of Scripture. There is room in the life of faith for that sort of honesty.
+
+Keep asking for what is good. Invite someone trustworthy to pray alongside you. Seek the practical help you need as well. And don't interpret the absence of the answer you wanted as evidence that you've failed as a Christian. Jesus' own suffering makes that conclusion impossible.
 
 ## Bring the disappointment into the conversation
 

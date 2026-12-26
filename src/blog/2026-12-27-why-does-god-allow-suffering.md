@@ -1,9 +1,12 @@
 ---
 title: "Why does God allow suffering and evil?"
-date: 2026-12-27
+date: 2026-12-09
+publishedDate: "2026-12-27"
+modifiedDate: "2026-12-27"
+seriesDay: 9
 author: dan
 label: Questions about faith
-img: blog-christmas-night-sky
+img: pg-care-02
 excerpt: "Why would a loving God allow pain? Explore the Bible's honest response to suffering, Jesus' presence and the Christian hope of restoration."
 evergreen: true
 ai: true
@@ -20,6 +23,16 @@ Have a read of [John 11](https://www.bible.com/bible/111/JHN.11.NIV). Jesus come
 At the cross, Jesus himself experiences rejection, injustice and suffering. Christians believe that he bears our sin and enters the depths of human pain. The resurrection tells us that evil and death don't have the final word.
 
 That isn't a complete explanation of why each terrible thing happens. It is a reason to believe God is not indifferent.
+
+## Christianity doesn't offer a tidy explanation for every tragedy
+
+The book of Job is unsettling precisely because Job's friends have an answer to everything. They are convinced that suffering must be explained by something Job did. At the end of the book God rebukes those friends (Job 42:7). We should be very careful about claiming to know why someone else's tragedy occurred.
+
+Scripture speaks about human freedom and the damage we do to one another, but also about a creation that is itself not yet healed (Romans 8:18–25). These are important distinctions. They do not explain away the death of someone you love.
+
+John Stott asks in [The Cross of Christ](https://www.ivpress.com/the-cross-of-christ): “In the real world of pain, how could one worship a God who was immune to it?”
+
+The Christian response to evil is ultimately a person. In Jesus, God enters the world's suffering, bears its injustice and rises. Christians await the day when death itself will be defeated. Until then, our calling is not to defend God with careless explanations; it is to weep with people, resist evil, pray and offer practical help. Hope in the resurrection doesn't require you to minimise today's pain.
 
 ## What can I do when I can't understand?
 

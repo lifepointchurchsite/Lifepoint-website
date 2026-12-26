@@ -1,9 +1,12 @@
 ---
 title: "How do I become a Christian?"
-date: 2026-12-27
+date: 2026-12-11
+publishedDate: "2026-12-27"
+modifiedDate: "2026-12-27"
+seriesDay: 11
 author: dan
 label: Questions about faith
-img: home-faith-steps
+img: v2030-multiplying
 excerpt: "What does becoming a Christian actually involve? Learn about faith, repentance, forgiveness, following Jesus and taking your first steps."
 evergreen: true
 ai: true
@@ -20,6 +23,16 @@ That's exactly why we need grace. In [Luke 15](https://www.bible.com/bible/111/L
 Jesus told that story in response to religious people complaining about the company he kept. The point isn't that our choices don't matter. It's that God delights in welcoming people who turn back to him.
 
 You don't clean yourself up in order to earn that welcome. You come honestly.
+
+## What are you actually saying yes to?
+
+In Mark 1, Jesus calls Simon and Andrew to follow him. They don't yet possess a sophisticated theological framework. In the following chapters we watch the disciples misunderstand things, make mistakes, ask questions and learn. The call starts a journey rather than marking the completion of one.
+
+A Christian is someone who entrusts themselves to Jesus as Saviour and Lord. That word Lord is important. Our culture trains us to see independence as the ultimate good: nobody gets to tell us how to live. Jesus invites us to surrender the illusion that we are our own ultimate authority, and to discover life under his good leadership.
+
+This isn't an invitation to be manipulated by a church leader or to ignore your conscience. Jesus treats people with dignity. Following him means taking his teaching seriously, learning to love the people you would rather avoid and allowing his grace to change the habits that have shaped you.
+
+There is no need to make promises about how perfect your faith will be. Start with Jesus and the next honest step.
 
 ## What can I say to God?
 

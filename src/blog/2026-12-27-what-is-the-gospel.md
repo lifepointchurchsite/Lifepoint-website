@@ -1,9 +1,12 @@
 ---
 title: "What is the gospel? The good news of Jesus explained"
-date: 2026-12-27
+date: 2026-12-04
+publishedDate: "2026-12-27"
+modifiedDate: "2026-12-27"
+seriesDay: 4
 author: dan
 label: Questions about faith
-img: blog-sourdough-loaf
+img: pg-baptism-04
 excerpt: "Understand the Christian gospel in plain English: God's love, our brokenness, Jesus' death and resurrection, and the invitation to new life."
 evergreen: true
 ai: true
@@ -24,6 +27,16 @@ Left to ourselves, we can't repair that relationship by collecting enough impres
 Have a look at [1 Corinthians 15:1–8](https://www.bible.com/bible/111/1CO.15.NIV). Paul describes Jesus dying for our sins, being buried and rising again. Jesus takes our sin upon himself at the cross, and his resurrection announces that death has been defeated.
 
 This is why Christians talk about grace. In Ephesians 2:8–10, Paul explains that we're saved through faith by God's gift, not because we've earned it. Good works become the fruit of God's love rather than our attempt to buy it.
+
+## News, not just advice
+
+There's a difference between a doctor handing you a list of lifestyle changes and a rescuer coming to get you out of a sinking car. Advice tells you what to do. News announces something that has happened.
+
+In Mark 1:14–15, Jesus announces the arrival of God's kingdom. Paul gives the gospel a concrete centre in 1 Corinthians 15:3–8: Jesus died, was buried, rose and appeared to witnesses. These aren't instructions for achieving spiritual success. They're claims about God acting in history.
+
+And notice where the story is headed. God is not simply getting individuals out of a bad world. The risen Jesus is the beginning of God's renewal of this world. Our relationships, work, bodies and the way we treat our neighbours matter.
+
+This changes the motivation behind a Christian life. You aren't trying to construct a record impressive enough for God to accept. You're learning to live in the freedom of his welcome and under the good reign of Jesus. Grace doesn't make obedience irrelevant. It changes why we obey.
 
 ## How do I respond?
 
