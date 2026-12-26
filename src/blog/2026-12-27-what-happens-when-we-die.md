@@ -1,9 +1,12 @@
 ---
 title: "What happens when we die? The Christian hope after death"
-date: 2026-12-27
+date: 2026-12-10
+publishedDate: "2026-12-27"
+modifiedDate: "2026-12-27"
+seriesDay: 10
 author: dan
 label: Questions about faith
-img: blog-morning-walk
+img: pg-waraba-05
 excerpt: "What do Christians believe about death, heaven and resurrection? Explore the hope Jesus offers in the face of loss and uncertainty."
 evergreen: true
 ai: true
@@ -20,6 +23,16 @@ Our popular pictures of heaven don't always capture the Bible's promise. In [1 C
 Revelation 21 describes God dwelling with his people in a renewed creation where death, grief and pain are no more. It's a picture of the restoration of what has been broken, with God himself at the centre.
 
 There are details about the timing and experience of life after death which Christians interpret differently. We shouldn't pretend that Scripture answers every speculative question. But its central hope is extraordinarily clear.
+
+## Resurrection changes what hope means
+
+Much of our popular imagery about the afterlife is more indebted to cartoons than to Scripture. Paul calls death an enemy in 1 Corinthians 15:26, not a friend that liberates us from being human. Jesus also weeps at Lazarus' tomb (John 11:35). Death is a profound rupture.
+
+The New Testament does speak of being with Christ after death (Philippians 1:21–23). But it also points beyond that to bodily resurrection and a renewed creation. N.T. Wright explores this distinction in [Resurrection and the Renewal of Creation](https://ntwrightonline.org/wp-content/uploads/2020/03/Resurrection-eBook-Updated.pdf#page=13). The final vision is God's home among humanity, not humanity abandoning the earth forever.
+
+That means God cares about your whole life. The body that gets older, the garden you tend, the work you do, the people you love: creation is important to him. And the promise is not that these things can never be lost in the present. It's that death will not finally have the last word.
+
+In [Hope in Times of Fear](https://www.thegospelcoalition.org/article/20-quotes-keller-hope/), Tim Keller observes that “Belief or nonbelief in the resurrection is never merely an intellectual process.” It addresses our deepest fears as well as our questions. Christians place their confidence in what happened to Jesus. His resurrection is the foundation of their hope, not simply a comforting idea about what might happen next.
 
 ## Hope doesn't mean we stop grieving
 

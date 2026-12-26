@@ -1,9 +1,12 @@
 ---
 title: "Can I be a Christian and still have doubts?"
-date: 2026-12-27
+date: 2026-12-08
+publishedDate: "2026-12-27"
+modifiedDate: "2026-12-27"
+seriesDay: 8
 author: dan
 label: Questions about faith
-img: blog-coffee-mugs
+img: pg-alpha-08
 excerpt: "Can faith and doubt coexist? Explore how Jesus treats honest questions and how to keep seeking him without pretending."
 evergreen: true
 ai: true
@@ -20,6 +23,16 @@ One of my favourite details about the Gospel of John is how it handles Thomas. I
 Thomas ends up making a remarkable confession about who Jesus is. The Gospel doesn't erase his earlier uncertainty to make his story look more impressive.
 
 Another man, in Mark 9, asks Jesus to help his unbelief while also expressing belief. That's a wonderfully honest prayer.
+
+## Be as honest about doubt as you are about belief
+
+Tim Keller makes a useful observation in [Five Ways to Doubt Your Doubts](https://www.thegospelcoalition.org/article/5-ways-to-doubt-your-doubts/): “Even skeptical doubt always contains an element of belief.”
+
+Take the question of suffering. If you can't reconcile a loving God with what has happened to someone you love, there is a conviction underneath that question: that suffering is genuinely wrong and that the world ought to be better. That conviction deserves to be examined as seriously as the religious belief you're questioning.
+
+The point isn't to turn doubt into a clever argument. It's to recognise that we're all approaching reality with assumptions, and all of us could benefit from asking where those assumptions come from.
+
+And intellectual questions are not always the whole story. Someone who was hurt by a church may need a safe person to listen long before they need a book recommendation. The way Christians respond to honest questions matters. Jesus restored Peter after failure; he didn't treat him as disposable. We need communities where truth matters and people are treated with that same patience.
 
 ## What should I do with my doubts?
 

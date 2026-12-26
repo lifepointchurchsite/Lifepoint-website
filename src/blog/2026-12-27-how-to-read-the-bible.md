@@ -1,9 +1,12 @@
 ---
 title: "How do I start reading the Bible?"
-date: 2026-12-27
+date: 2026-12-07
+publishedDate: "2026-12-27"
+modifiedDate: "2026-12-27"
+seriesDay: 7
 author: dan
 label: Questions about faith
-img: blog-coffee-mugs
+img: blog-open-bible
 excerpt: "Where should a beginner start reading the Bible? An approachable guide to the Gospels, biblical context and a simple daily reading rhythm."
 evergreen: true
 ai: true
@@ -20,6 +23,16 @@ I'd suggest starting with one of the four Gospels: Matthew, Mark, Luke or John. 
 The Psalms are helpful if you're looking for words to pray. After you've read a Gospel, Acts tells the story of the early church. Genesis helps place the whole story in context.
 
 A translation such as the NIV uses accessible modern English. There are other good translations too. Try one you can understand rather than getting stuck choosing the perfect version.
+
+## Read a story, not a jar of motivational quotes
+
+It's easy to open the Bible at random and hope for a sentence that will make Tuesday go better. There is a place for memorising individual verses, but the Bible becomes far more compelling when you begin to see how those verses fit into the whole story.
+
+Take David and Goliath. If the lesson is simply to be brave in the face of your problems, we've missed a good deal of what's going on. Israel needs a representative king to fight a battle the people cannot win themselves. That begins to give us language for thinking about Jesus.
+
+Try reading an entire chapter of Luke, slowly, before looking up commentaries. Notice who is in the room, who is uncomfortable and what Jesus says about God's kingdom. Luke 15, for example, makes much more sense when you notice the criticism about Jesus welcoming sinners at the beginning.
+
+The aim is not to finish a reading plan so you can feel spiritual. The aim is to encounter God and allow his story to reshape yours. I've written more on [what the whole Bible is about](/blog/what-is-the-bible-all-about/) if you'd like the bigger picture.
 
 ## Three questions to ask as you read
 

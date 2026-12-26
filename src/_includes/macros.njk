@@ -22,7 +22,7 @@
 {%- set a = authors[p.data.author] -%}
 <a class="bcard" href="{{ p.url | url }}" data-label="{{ p.data.label | slugify }}">
   <div class="bcard__body">
-    <p class="bcard__meta"><span class="bcard__label">{{ p.data.label }}</span><time datetime="{{ p.date | isoDate }}">{{ p.date | readableDate }}</time></p>
+    <p class="bcard__meta"><span class="bcard__label">{{ p.data.label }}</span><time datetime="{{ p.date | isoDate }}">{% if p.data.seriesDay %}Series · {% endif %}{{ p.date | readableDate }}</time></p>
     <h3>{{ p.data.title }}</h3>
     <p class="bcard__excerpt">{{ p.data.excerpt }}</p>
     {% if a %}<p class="bcard__by">{{ photo(a.img, "bcard__avatar") }}<span>{{ a.name }}</span></p>{% endif %}
@@ -38,7 +38,7 @@
 <a class="prow" href="{{ p.url | url }}">
   <span class="prow__thumb">{%- if p.data.img %}{{ photo(p.data.img, "prow__img", false, p.data.imgPos) }}{% endif -%}</span>
   <span class="prow__text">
-    <span class="prow__meta">{{ p.data.label }} · <time datetime="{{ p.date | isoDate }}">{{ p.date | readableDate }}</time></span>
+    <span class="prow__meta">{{ p.data.label }} · <time datetime="{{ p.date | isoDate }}">{% if p.data.seriesDay %}Series · {% endif %}{{ p.date | readableDate }}</time></span>
     <span class="prow__title">{{ p.data.title }}</span>
   </span>
 </a>
@@ -46,3 +46,4 @@
 
 {# Caboolture West launch wording: "before" until 7 February 2027 (Brisbane time), then "after" #}
 {% macro launch(before, after) %}{% if launch.done %}{{ after | safe }}{% else %}<span class="pre-launch">{{ before | safe }}</span>{% if after %}<span class="post-launch">{{ after | safe }}</span>{% endif %}{% endif %}{% endmacro %}
+

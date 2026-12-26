@@ -1,9 +1,12 @@
 ---
 title: "What is baptism and why do Christians get baptised?"
-date: 2026-12-27
+date: 2026-12-20
+publishedDate: "2026-12-27"
+modifiedDate: "2026-12-27"
+seriesDay: 20
 author: dan
 label: Questions about faith
-img: pg-baptism-01
+img: pg-baptism-02
 excerpt: "Explore the meaning of Christian baptism, why Lifepoint baptises believers by immersion and how to take this step of faith."
 evergreen: true
 ai: true
@@ -24,6 +27,18 @@ Jesus himself was baptised, and at the end of Matthew's Gospel he tells his foll
 No. We believe we're saved by God's grace through faith in Jesus. Baptism isn't a way of purchasing forgiveness or proving we're better than anyone else. It's an act of obedience and an expression of faith.
 
 Different Christian traditions understand baptism differently, and there are thoughtful Christians on different sides of those conversations. As a Queensland Baptists church, we practise believer's baptism because we see it connected to a personal response to Jesus.
+
+## Why does a physical act matter?
+
+We live in a time when commitments can be quite abstract. We can identify with causes online without being particularly involved in them. Baptism is wonderfully concrete: your whole body goes into the water, and you come out of it before other people.
+
+Paul explains the symbolism in Romans 6:3–4. Baptism points to being united with Christ in his death and resurrection. It says something about the old life of independence from God and the new life of following Jesus.
+
+In Acts 8, Philip explains the good news about Jesus to an Ethiopian official who then asks about being baptised. The response is not about qualifying through years of religious achievement. It's a response of faith.
+
+At Lifepoint, our Baptist understanding is that baptism follows a person's own profession of faith. Other Christian traditions approach infant baptism differently, and we want to speak about those differences with respect.
+
+If you're nervous about being in front of people, that's understandable. The focus is not how eloquently you tell your story or whether you're a particularly confident person. It's what Jesus has done for you and your desire to follow him.
 
 ## When am I ready?
 

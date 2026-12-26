@@ -1,9 +1,12 @@
 ---
 title: "How do I forgive someone who has hurt me?"
-date: 2026-12-27
+date: 2026-12-15
+publishedDate: "2026-12-27"
+modifiedDate: "2026-12-27"
+seriesDay: 15
 author: dan
 label: Questions about faith
-img: blog-fire-on-the-shore
+img: lp-care-02
 excerpt: "A Christian perspective on forgiveness, what it is and isn't, and taking an honest step when you've been hurt."
 evergreen: true
 ai: true
@@ -20,6 +23,18 @@ In [Matthew 18:21–35](https://www.bible.com/bible/111/MAT.18.NIV), Peter asks 
 Jesus connects our willingness to extend mercy to the grace we've received. That doesn't turn forgiveness into a quick emotional achievement. It puts God's extraordinary mercy at the centre of the conversation.
 
 Sometimes forgiving is a decision we have to come back to as the hurt resurfaces. Healing may take time, and wisdom may require boundaries.
+
+## Forgiveness is not saying the damage doesn't matter
+
+If someone has taken something precious from you, forgiveness can sound like you're being asked to absorb the damage and let them get away with it. But the biblical idea of forgiveness takes evil seriously. You don't forgive someone for something that didn't matter.
+
+Tim Keller writes in [Forgive](https://www.thegospelcoalition.org/article/20-quotes-tim-keller-forgiveness/): “In forgiving, rather than retaliating, you make a choice to bear the cost.”
+
+Think about Jesus on the cross. Forgiveness isn't achieved by pretending that injustice never happened. There is an extraordinary cost to God's mercy. This gives Christians a reason to resist the cycle in which one person's sin becomes the justification for another person's revenge.
+
+Forgiveness and reconciliation aren't identical. Rebuilding trust may take time and requires appropriate accountability, genuine change and safety. Romans 12:18 recognises that living at peace with someone is not always entirely within your control. If you've experienced violence or abuse, involve appropriate support and don't feel obliged to meet the person responsible or place yourself at risk.
+
+Sometimes forgiveness starts simply by asking God to help you stop organising your whole future around what someone did to you.
 
 ## Where do I start?
 

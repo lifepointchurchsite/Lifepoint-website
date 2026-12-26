@@ -1,6 +1,9 @@
 ---
 title: "What happens at church? A guide for first-time visitors"
-date: 2026-12-27
+date: 2026-12-17
+publishedDate: "2026-12-27"
+modifiedDate: "2026-12-27"
+seriesDay: 17
 author: dan
 label: Questions about faith
 img: sundays-step-arrive
@@ -18,6 +21,16 @@ If you've never been to church, you're very welcome at Lifepoint. You don't need
 At our Rothwell gatherings, we normally sing together, pray and hear a message from the Bible. The service typically lasts about 65 minutes. You're welcome to join in or simply listen. We explain what's happening, and nobody expects visitors to know all the songs.
 
 Wear whatever you'd normally feel comfortable wearing. Arriving about ten minutes beforehand gives you time to find your way and say hello. If you've got kids, our team can help with check-in and show you where to collect them afterwards. We also love a chat over coffee.
+
+## What if I don't know the rules?
+
+There's something uniquely uncomfortable about walking into a room where it feels like everybody else knows when to stand up, what to sing and who to talk to. If you're new to church, you may also be wondering whether people will notice that you don't know your way around a Bible.
+
+You can simply watch and listen. If you don't know a song, that's fine. If you're not sure what you think about something that's said, that's fine too. You don't have to pretend to believe anything in order to visit.
+
+One of the things worth noticing when you visit a church is whether what happens at the front matches what happens in the room. Do the people make space for someone who's new? Is there a sense that children, older people and people from different backgrounds belong? Is the message centred on Jesus?
+
+Paul encourages the Corinthian church to think about visitors and whether its gathering is understandable to them (1 Corinthians 14). That seems like a good principle for churches today. Being new should not make you feel like an outsider who needs to earn their place.
 
 ## Do I have to give money or sign up?
 

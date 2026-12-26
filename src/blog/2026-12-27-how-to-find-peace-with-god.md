@@ -1,9 +1,12 @@
 ---
 title: "How can I find peace with God in a noisy world?"
-date: 2026-12-27
+date: 2026-12-14
+publishedDate: "2026-12-27"
+modifiedDate: "2026-12-27"
+seriesDay: 14
 author: dan
 label: Questions about faith
-img: blog-quiet-place
+img: home-connect
 excerpt: "Explore the difference between Christian peace and perfect circumstances, with a simple practice of prayer and stillness."
 evergreen: true
 ai: true
@@ -18,6 +21,16 @@ Jesus offers a peace which isn't simply the absence of problems. At its deepest 
 In [John 14:25–31](https://www.bible.com/bible/111/JHN.14.NIV), Jesus promises his disciples peace. The striking thing is where in his story this happens. He's preparing them for his departure and the events surrounding his crucifixion. He's not promising a life free from disturbing circumstances.
 
 The peace he offers is connected to his presence and the Holy Spirit. It doesn't mean a Christian will always feel calm, or that difficult feelings are a sign of insufficient faith.
+
+## Peace is deeper than feeling calm
+
+We've become quite skilled at managing the symptoms of a restless life. We can turn down notifications, go for a walk and get a bit more sleep. All of those can be wise things to do. But they don't necessarily answer the underlying question: am I at peace with the God who made me?
+
+Romans 5:1–5 describes peace with God as the result of being justified through faith in Jesus. This peace is not primarily a mood. It's a restored relationship. Paul goes on to talk about suffering, perseverance and hope, which suggests that peace with God and difficult circumstances can coexist.
+
+In Philippians 4:4–9, Paul then connects prayer, gratitude, thought and practice with the experience of God's peace. He writes as someone familiar with hardship, not as someone advertising an escape from reality.
+
+You might still need support with anxiety, counselling, or help with the pressures you're facing. Faith isn't a replacement for appropriate care. But receiving God's welcome means you don't have to wait until you feel calm, successful or completely in control before you can come to him.
 
 ## Give yourself five minutes
 

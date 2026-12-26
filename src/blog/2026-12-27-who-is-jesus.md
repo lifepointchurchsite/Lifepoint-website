@@ -1,6 +1,9 @@
 ---
 title: "Who is Jesus and why does he matter?"
-date: 2026-12-27
+date: 2026-12-03
+publishedDate: "2026-12-27"
+modifiedDate: "2026-12-27"
+seriesDay: 3
 author: dan
 label: Questions about faith
 img: blog-christmas-night-sky
@@ -20,6 +23,16 @@ Read the opening of [Mark's Gospel](https://www.bible.com/bible/111/MRK.1.NIV). 
 Throughout the Gospels, he forgives sins, welcomes outsiders and challenges religious hypocrisy. He talks about loving our enemies. And he doesn't just teach those things. At the cross, he gives his life for the very people who reject him.
 
 Christians believe that on the third day God raised Jesus from the dead. His death and resurrection are at the centre of our hope: forgiveness is possible, and death doesn't have the last word.
+
+## The question behind the question
+
+It's tempting to keep Jesus in a comfortable category: a moral teacher whose best ideas we can borrow without letting him interfere with our lives. But read Mark 2. Jesus forgives a paralysed man's sins and provokes a debate about an authority that belongs to God. In John 11, standing in the middle of a grieving family, he doesn't only offer advice about death; he identifies himself as the resurrection and the life.
+
+C.S. Lewis puts the purpose of the incarnation remarkably clearly in [Mere Christianity](https://www.cslewisinstitute.org/resources/reflections-december-2015/): “The Son of God became a man to enable men to become sons of God.”
+
+The claim is not merely that Jesus knows more about God than we do. It's that God came to us in Jesus. That matters in a culture where so many of us are trying to manufacture our own meaning and identity. If Jesus is who he says he is, you are invited into a relationship with the Creator, not just a better set of personal values.
+
+That is a claim worth investigating, even if you're not sure you believe it yet.
 
 ## Where can I start?
 

@@ -1,9 +1,12 @@
 ---
 title: "What is the meaning of life? A Christian perspective"
-date: 2026-12-27
+date: 2026-12-02
+publishedDate: "2026-12-27"
+modifiedDate: "2026-12-27"
+seriesDay: 2
 author: dan
 label: Questions about faith
-img: blog-morning-walk
+img: pg-waraba-08
 excerpt: "Explore what Christianity says about purpose, identity and the kind of life that is worth living."
 evergreen: true
 ai: true
@@ -20,6 +23,18 @@ I reckon we sometimes put enormous pressure on ourselves to discover one grand t
 Jesus offers something more enduring. In [Matthew 22:34–40](https://www.bible.com/bible/111/MAT.22.NIV), he sums up the law and prophets in loving God and loving our neighbour. This doesn't make ordinary work, relationships and creativity unimportant. It gives them a new centre.
 
 A teacher, a parent, a retiree, a tradie and someone unable to work can all live a meaningful life of love. Your worth isn't measured by productivity.
+
+## The limits of a life built around yourself
+
+We've never had more ways to reinvent ourselves. We can change careers, curate our online identity, move cities, optimise our routines. Yet there's a strange pressure in being told that you alone are responsible for finding something sufficiently meaningful to justify your existence.
+
+What happens when your body no longer lets you do what you love? When the career you worked so hard for disappears? When your kids leave home? A purpose tied entirely to circumstances will always be fragile.
+
+In [Ecclesiastes 2–3](https://www.bible.com/bible/111/ECC.2.NIV), the biblical writer tests pleasure, achievement and wisdom, and discovers that none can bear the weight of ultimate meaning. He doesn't conclude that work or pleasure is worthless. Rather, ordinary things become gifts when they're received in relationship with their Creator. Jesus takes that further in Matthew 22:37–40: love God and love your neighbour.
+
+Augustine gave this restlessness a name in his [Confessions, Book I](https://www.newadvent.org/fathers/110101.htm): “our hearts are restless until they rest in You.” That observation is as relevant in the age of the smartphone as it was in his own time.
+
+Imagine measuring a year not by how impressive your life looked, but by how deeply you loved, how faithfully you served and how much of yourself you entrusted to God. That's a different kind of freedom.
 
 ## What if purpose is a relationship?
 
