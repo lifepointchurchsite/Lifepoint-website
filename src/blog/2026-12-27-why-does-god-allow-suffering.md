@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 seriesDay: 9
 author: dan
 label: Questions about faith
-img: pg-care-02
+img: blog-storm-clouds
 excerpt: "Why does a loving God allow suffering? Explore human freedom, a broken creation, the cross of Jesus and the Christian hope of resurrection."
 evergreen: true
 related:

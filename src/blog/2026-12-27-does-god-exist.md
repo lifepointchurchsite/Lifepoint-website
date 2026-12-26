@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 seriesDay: 1
 author: dan
 label: Questions about faith
-img: blog-morning-walk
+img: blog-milky-way
 excerpt: "Explore the evidence for God’s existence, the relationship between science and faith, and why Christians believe Jesus reveals the Creator."
 evergreen: true
 related:

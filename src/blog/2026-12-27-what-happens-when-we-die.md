@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 seriesDay: 10
 author: dan
 label: Questions about faith
-img: pg-waraba-05
+img: blog-woodland-sunrise
 excerpt: "Christians hope to be with Christ after death and ultimately to experience bodily resurrection in God’s renewed creation. Explore the biblical basis."
 evergreen: true
 related:

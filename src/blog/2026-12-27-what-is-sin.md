@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 seriesDay: 5
 author: dan
 label: Questions about faith
-img: blog-fire-on-the-shore
+img: blog-salt-flat
 excerpt: "In the Bible, sin is turning away from God and his good purposes. It damages our relationship with God, other people and creation."
 evergreen: true
 related:

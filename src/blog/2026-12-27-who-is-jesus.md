@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 seriesDay: 3
 author: dan
 label: Questions about faith
-img: blog-christmas-night-sky
+img: blog-hillside-cross
 excerpt: "Who is Jesus? Christians believe Jesus Christ is the Son of God, fully human and fully divine, whose death and resurrection reconcile us to God."
 evergreen: true
 related:
