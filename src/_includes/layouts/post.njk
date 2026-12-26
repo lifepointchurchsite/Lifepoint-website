@@ -7,7 +7,7 @@ layout: layouts/base.njk
 <article class="post">
   <header class="post__head">
     <a class="post__back" href="{{ '/blog/' | url }}"><span aria-hidden="true">←</span> All posts</a>
-    <p class="post__meta"><a class="post__label" href="{{ '/blog/' | url }}?label={{ label | slugify }}">{{ label }}</a><span aria-hidden="true">·</span><time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time></p>
+    <p class="post__meta"><a class="post__label" href="{{ '/blog/' | url }}?label={{ label | slugify }}">{{ label }}</a><span aria-hidden="true">·</span>{% if seriesDay %}<span>Day {{ seriesDay }} · Series date</span>{% endif %}<time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time></p>
     <h1>{{ title }}</h1>
     {% if series %}<p class="post__series">{{ series }}{% if passage %} · {{ passage }}{% endif %}</p>{% endif %}
     {% if a %}
@@ -30,6 +30,7 @@ layout: layouts/base.njk
     {% else %}
     {{ content | safe }}
     {% endif %}
+    {% if publishedDate %}<p class="post__credit">Published {{ publishedDate | readableDate }}{% if modifiedDate and modifiedDate != publishedDate %} · Updated {{ modifiedDate | readableDate }}{% endif %}.</p>{% endif %}
     {% if ai %}<p class="post__ai">{% if label == "Sermon" %}This sermon summary was prepared with the help of AI.{% else %}This article was prepared with AI assistance on behalf of the author.{% endif %}</p>{% endif %}
     {% if img and images[img] and images[img].credit %}<p class="post__credit">Photo: <a href="{{ images[img].creditUrl }}">{{ images[img].credit }}</a> on Unsplash</p>{% endif %}
   </div>
@@ -47,3 +48,4 @@ layout: layouts/base.njk
   <div class="bgrid">{% for p in more %}{{ m.postCard(p) }}{% endfor %}</div>
 </section>
 {% endif %}
+
