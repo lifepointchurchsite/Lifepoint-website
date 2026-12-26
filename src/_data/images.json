@@ -1064,5 +1064,17 @@
     "alt": "A star-filled night sky above dark mountain silhouettes",
     "credit": "Pietro De Grandi",
     "creditUrl": "https://unsplash.com/photos/mountain-silhouette-under-stars-at-nighttime-c-dHUYyVauM"
+  },
+  "blog-garden-path": {
+    "file": "blog/garden-path.jpg",
+    "alt": "A path through lush tropical gardens in Beerwah, Queensland",
+    "credit": "Previn Samuel",
+    "creditUrl": "https://unsplash.com/photos/a-paved-path-winds-through-a-lush-tropical-garden-skKskB369P4"
+  },
+  "blog-open-bible": {
+    "file": "blog/open-bible.jpg",
+    "alt": "An open Bible displaying the New Testament title page",
+    "credit": "Tim Wildsmith",
+    "creditUrl": "https://unsplash.com/photos/an-open-bible-on-a-wooden-table-EuazUcDVpN8"
   }
 }
