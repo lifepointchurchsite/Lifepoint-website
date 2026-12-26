@@ -2,9 +2,11 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Church",
+  "@type": "Organization",
   "@id": "{{ base }}/#church",
   "name": "Lifepoint Church",
+  "alternateName": "Lifepoint Church Moreton Bay",
+  "description": "A Queensland Baptists Christian church in the City of Moreton Bay, with Sunday gatherings in Rothwell and Caboolture West from February 2027.",
   "slogan": "{{ site.slogan }}",
   "url": "{{ base }}/",
   "logo": "{{ base }}/assets/logo/lifepoint-badge-grey.svg",
@@ -20,6 +22,8 @@
       "@id": "{{ base }}/sundays/rothwell/#church",
       "name": "Lifepoint Church Rothwell",
       "url": "{{ base }}/sundays/rothwell/",
+      "hasMap": "{{ locations[0].maps }}",
+      "telephone": "{{ site.phoneLink }}",
       "address": { "@type": "PostalAddress", "streetAddress": "Grace Lutheran College Chapel, Cnr Mewes Rd & Anzac Ave", "addressLocality": "Rothwell", "addressRegion": "QLD", "postalCode": "4022", "addressCountry": "AU" },
       "event": [{% for t in [["08:30","8.30am"],["10:00","10am"],["17:00","5pm"]] %}
         { "@type": "Event", "name": "Sunday service {{ t[1] }}, Lifepoint Rothwell", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "isAccessibleForFree": true,
@@ -32,6 +36,8 @@
       "@id": "{{ base }}/sundays/caboolture-west/#church",
       "name": "Lifepoint Church Caboolture West",
       "url": "{{ base }}/sundays/caboolture-west/",
+      "hasMap": "{{ locations[1].maps }}",
+      "telephone": "{{ site.phoneLink }}",
       "address": { "@type": "PostalAddress", "streetAddress": "Grace Lutheran College, Caboolture Campus, 129 Toohey St", "addressLocality": "Caboolture", "addressRegion": "QLD", "postalCode": "4510", "addressCountry": "AU" },
       "event": [
         { "@type": "Event", "name": "Sunday service 9.30am, Lifepoint Caboolture West", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "isAccessibleForFree": true,
@@ -42,3 +48,40 @@
   ]
 }
 </script>
+
+{% if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "{{ base }}/#website",
+  "url": "{{ base }}/",
+  "name": "Lifepoint Church",
+  "alternateName": "Lifepoint Church Moreton Bay",
+  "publisher": {"@id": "{{ base }}/#church"},
+  "inLanguage": "en-AU"
+}
+</script>
+{% endif %}
+{% if page.url.startsWith("/blog/") and page.url != "/blog/" %}
+{%- set writer = authors[author] -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "{{ base }}{{ page.url }}#article",
+  "mainEntityOfPage": "{{ base }}{{ page.url }}",
+  "headline": {{ title | dump | safe }},
+  "description": {{ excerpt | dump | safe }},
+  "datePublished": "{{ page.date | isoDate }}",
+  "inLanguage": "en-AU",
+  {% if writer %}
+  "author": {"@type":"Person","name":{{ writer.name | dump | safe }},"jobTitle":{{ writer.role | dump | safe }},"url":"{{ base }}/our-team/"},
+  {% endif %}
+  "publisher": {"@id":"{{ base }}/#church"},
+  {% if img and images[img] %}"image": "{{ base }}/assets/img/{{ images[img].file }}",{% endif %}
+  "articleSection": {{ label | dump | safe }},
+  "url": "{{ base }}{{ page.url }}"
+}
+</script>
+{% endif %}
