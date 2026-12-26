@@ -6,7 +6,7 @@
   {% if not launch.done %}<script>if(Date.now()>={{ launch.ts }})document.documentElement.classList.add("launched")</script>{% endif %}
   <title>{{ title }}{% if page.url.startsWith("/blog/") and page.url != "/blog/" %} | Lifepoint Church{% endif %}</title>
   {% if description %}<meta name="description" content="{{ description | replace("&amp;", "&") }}">{% endif %}
-  {% if noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
+  {% if noindex %}<meta name="robots" content="noindex, nofollow">{% elif page.url.startsWith("/blog/") and page.url != "/blog/" %}<meta name="robots" content="max-image-preview:large">{% endif %}
   {%- set shareTitle = title | replace(" | Lifepoint Church - Moreton, Queensland", "") -%}
   {%- set ogKey = ogImage or (sections[0].img if sections and sections[0].img) -%}
   {%- set shareImg = site.url + "/assets/img/" + ((images[ogKey].file if ogKey and images[ogKey] and images[ogKey].file) or site.shareImg) -%}
@@ -18,6 +18,11 @@
   {% if description %}<meta property="og:description" content="{{ description | replace("&amp;", "&") }}">{% endif %}
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
   <meta property="og:image" content="{{ shareImg }}">
+  {% if page.url.startsWith("/blog/") and page.url != "/blog/" %}
+  <meta property="article:published_time" content="{% if publishedDate %}{{ publishedDate }}{% else %}{{ page.date | isoDate }}{% endif %}">
+  {% if modifiedDate %}<meta property="article:modified_time" content="{{ modifiedDate }}">{% endif %}
+  <meta property="article:section" content="{{ label }}">
+  {% endif %}
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#333333">
   {% if not noindex %}{% include "schema.njk" %}{% endif %}
@@ -123,3 +128,4 @@
   <script src="{{ '/assets/js/site.js' | url }}?v={{ buildId }}" defer></script>
 </body>
 </html>
+
