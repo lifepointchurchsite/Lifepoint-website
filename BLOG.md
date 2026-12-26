@@ -45,12 +45,13 @@ Your article goes here. Leave a blank line between paragraphs.
 | `title` | The post title, in normal sentence case. |
 | `date` | The day it went out: `YYYY-MM-DD`. |
 | `author` | One of `dan`, `jason`, `breyton`, `jem`. To add someone, add them to `src/_data/authors.json` (name, role and a photo name). |
-| `label` | Exactly one of: `Sermon`, `From the team`, `Church news`. |
+| `label` | Exactly one of: `Sermon`, `From the team`, `Church news`, `Questions about faith`. |
 | `img` | A photo name from `src/_data/images.json` (for example `home-see-you-sunday`). Every post should have one, sermons included. It shows as a banner (16 wide by 7 high) above the title on the Blog page, and 16:9 inside the post, so pick a photo that still reads when cropped to a strip. See "Photos" below. |
 | `excerpt` | One or two sentences for the cards. |
 | `video` | Sermons only, optional: the YouTube video ID (the part after `watch?v=`). Add it once the video is uploaded; the post doesn't need to wait for it. |
 | `series`, `passage` | Sermons only, optional: shown under the title. |
-| `ai: true` | Add this to AI-assisted summaries. It shows a small note at the end saying so. |
+| `ai: true` | Add this to AI-assisted summaries or articles. It shows a small disclosure at the end. |
+| `evergreen: true` | Mark Questions about faith articles as evergreen resources so they do not displace time-sensitive homepage updates. |
 
 ## 3. Copying from the weekly email
 
