@@ -1076,5 +1076,35 @@
     "alt": "An open Bible displaying the New Testament title page",
     "credit": "Tim Wildsmith",
     "creditUrl": "https://unsplash.com/photos/an-open-bible-on-a-wooden-table-EuazUcDVpN8"
+  },
+  "blog-storm-clouds": {
+    "file": "blog/stormy-coast.jpg",
+    "alt": "Dark storm clouds with a narrow break of light",
+    "credit": "Francesco Ungaro",
+    "creditUrl": "https://unsplash.com/photos/dark-rocky-shore-with-ocean-under-cloudy-sky-Ug5I9_TlOCQ"
+  },
+  "blog-woodland-sunrise": {
+    "file": "blog/woodland-sunrise.jpg",
+    "alt": "Golden morning light illuminating mist among woodland hills",
+    "credit": "Jonny Gios",
+    "creditUrl": "https://unsplash.com/awards/2022/Mmn7eujTc7o/A7Z6sPlrTWY"
+  },
+  "blog-hillside-cross": {
+    "file": "blog/hillside-cross.jpg",
+    "alt": "A wooden cross on a green Alpine hillside",
+    "credit": "Jonas Allert",
+    "creditUrl": "https://unsplash.com/photos/a-cross-sitting-on-top-of-a-lush-green-hillside-XQS7gc1CaqI"
+  },
+  "blog-salt-flat": {
+    "file": "blog/salt-flat.jpg",
+    "alt": "Dry earth etched with patterns across a vast salt flat",
+    "credit": "Oleksandr Sushko",
+    "creditUrl": "https://unsplash.com/photos/the-sun-is-shining-over-a-vast-expanse-of-land-dDy07Wmz0_U"
+  },
+  "blog-milky-way": {
+    "file": "blog/milky-way.jpg",
+    "alt": "The Milky Way stretching across a star-filled night sky",
+    "credit": "Wolfgang Hasselmann",
+    "creditUrl": "https://unsplash.com/es/fotos/el-cielo-nocturno-con-las-estrellas-y-la-lechosa--PScrGmDxDc"
   }
 }
