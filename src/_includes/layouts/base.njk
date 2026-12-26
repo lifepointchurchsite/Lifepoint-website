@@ -11,7 +11,7 @@
   {%- set ogKey = ogImage or (sections[0].img if sections and sections[0].img) -%}
   {%- set shareImg = site.url + "/assets/img/" + ((images[ogKey].file if ogKey and images[ogKey] and images[ogKey].file) or site.shareImg) -%}
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="{% if page.url.startsWith("/blog/") and page.url != "/blog/" %}article{% else %}website{% endif %}">
   <meta property="og:site_name" content="Lifepoint Church">
   <meta property="og:locale" content="en_AU">
   <meta property="og:title" content="{{ shareTitle }}">
