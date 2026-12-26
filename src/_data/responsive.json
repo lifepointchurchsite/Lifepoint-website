@@ -1,0 +1,254 @@
+{
+  "kids-1.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "file": "responsive-kids-1-480.webp",
+        "width": 480
+      },
+      {
+        "file": "responsive-kids-1-960.webp",
+        "width": 960
+      }
+    ]
+  },
+  "home-connect.jpg": {
+    "width": 1285,
+    "height": 1800,
+    "variants": [
+      {
+        "file": "responsive-home-connect-480.webp",
+        "width": 480
+      },
+      {
+        "file": "responsive-home-connect-960.webp",
+        "width": 960
+      }
+    ]
+  },
+  "step-arrive.jpg": {
+    "width": 914,
+    "height": 1280,
+    "variants": [
+      {
+        "file": "responsive-step-arrive-480.webp",
+        "width": 480
+      },
+      {
+        "file": "responsive-step-arrive-914.webp",
+        "width": 914
+      }
+    ]
+  },
+  "home-serve.jpg": {
+    "width": 1285,
+    "height": 1800,
+    "variants": [
+      {
+        "file": "responsive-home-serve-480.webp",
+        "width": 480
+      },
+      {
+        "file": "responsive-home-serve-960.webp",
+        "width": 960
+      }
+    ]
+  },
+  "step-coffee.jpg": {
+    "width": 914,
+    "height": 1280,
+    "variants": [
+      {
+        "file": "responsive-step-coffee-480.webp",
+        "width": 480
+      },
+      {
+        "file": "responsive-step-coffee-914.webp",
+        "width": 914
+      }
+    ]
+  },
+  "step-gather.jpg": {
+    "width": 1280,
+    "height": 914,
+    "variants": [
+      {
+        "file": "responsive-step-gather-480.webp",
+        "width": 480
+      },
+      {
+        "file": "responsive-step-gather-960.webp",
+        "width": 960
+      }
+    ]
+  },
+  "home-dan-steph.jpg": {
+    "width": 1200,
+    "height": 675,
+    "variants": [
+      {
+        "file": "responsive-home-dan-steph-480.webp",
+        "width": 480
+      },
+      {
+        "file": "responsive-home-dan-steph-960.webp",
+        "width": 960
+      },
+      {
+        "file": "responsive-home-dan-steph-1200.webp",
+        "width": 1200
+      }
+    ]
+  },
+  "kids-3.jpg": {
+    "width": 853,
+    "height": 1280,
+    "variants": [
+      {
+        "file": "responsive-kids-3-480.webp",
+        "width": 480
+      },
+      {
+        "file": "responsive-kids-3-853.webp",
+        "width": 853
+      }
+    ]
+  },
+  "home-hero-poster.jpg": {
+    "width": 1280,
+    "height": 853,
+    "variants": [
+      {
+        "file": "responsive-home-hero-poster-1280.webp",
+        "width": 1280
+      }
+    ]
+  },
+  "step-kids.jpg": {
+    "width": 914,
+    "height": 1280,
+    "variants": [
+      {
+        "file": "responsive-step-kids-480.webp",
+        "width": 480
+      },
+      {
+        "file": "responsive-step-kids-914.webp",
+        "width": 914
+      }
+    ]
+  },
+  "home-see-you-sunday.jpg": {
+    "width": 1800,
+    "height": 1200,
+    "variants": [
+      {
+        "file": "responsive-home-see-you-sunday-480.webp",
+        "width": 480
+      },
+      {
+        "file": "responsive-home-see-you-sunday-960.webp",
+        "width": 960
+      },
+      {
+        "file": "responsive-home-see-you-sunday-1440.webp",
+        "width": 1440
+      }
+    ]
+  },
+  "home-faith-steps.jpg": {
+    "width": 400,
+    "height": 600,
+    "variants": [
+      {
+        "file": "responsive-home-faith-steps-400.webp",
+        "width": 400
+      }
+    ]
+  },
+  "home-groups.jpg": {
+    "width": 1800,
+    "height": 1200,
+    "variants": [
+      {
+        "file": "responsive-home-groups-480.webp",
+        "width": 480
+      },
+      {
+        "file": "responsive-home-groups-960.webp",
+        "width": 960
+      }
+    ]
+  },
+  "kids-2.jpg": {
+    "width": 1280,
+    "height": 853,
+    "variants": [
+      {
+        "file": "responsive-kids-2-480.webp",
+        "width": 480
+      },
+      {
+        "file": "responsive-kids-2-960.webp",
+        "width": 960
+      }
+    ]
+  },
+  "lp/sundays-plan-visit.jpg": {
+    "width": 853,
+    "height": 1280,
+    "variants": [
+      {
+        "file": "responsive-lp-sundays-plan-visit-480.webp",
+        "width": 480
+      },
+      {
+        "file": "responsive-lp-sundays-plan-visit-853.webp",
+        "width": 853
+      }
+    ]
+  },
+  "blog/christmas-night-sky.jpg": {
+    "width": 1600,
+    "height": 1067,
+    "variants": [
+      {
+        "file": "responsive-blog-christmas-night-sky-480.webp",
+        "width": 480
+      },
+      {
+        "file": "responsive-blog-christmas-night-sky-960.webp",
+        "width": 960
+      }
+    ]
+  },
+  "blog/coffee-mugs.jpg": {
+    "width": 1600,
+    "height": 1067,
+    "variants": [
+      {
+        "file": "responsive-blog-coffee-mugs-480.webp",
+        "width": 480
+      },
+      {
+        "file": "responsive-blog-coffee-mugs-960.webp",
+        "width": 960
+      }
+    ]
+  },
+  "blog/the-quiet-place.jpg": {
+    "width": 1024,
+    "height": 576,
+    "variants": [
+      {
+        "file": "responsive-blog-the-quiet-place-480.webp",
+        "width": 480
+      },
+      {
+        "file": "responsive-blog-the-quiet-place-960.webp",
+        "width": 960
+      }
+    ]
+  }
+}
