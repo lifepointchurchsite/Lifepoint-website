@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Lato:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
+  {% if page.url == "/" %}<link rel="preload" as="image" href="{{ '/assets/img/responsive-home-hero-poster-1280.webp' | url }}" fetchpriority="high">{% endif %}
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | url }}?v={{ buildId }}">
   <link rel="icon" href="{{ '/assets/logo/lifepoint-badge-grey.svg' | url }}" type="image/svg+xml">
   {% if not noindex or page.url == '/404.html' %}
