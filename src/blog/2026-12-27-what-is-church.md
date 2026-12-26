@@ -7,8 +7,12 @@ seriesDay: 16
 author: dan
 label: Questions about faith
 img: v2030-healthy
-excerpt: "Church is more than a Sunday service or a building. Discover why Christians gather, what community means and how to find a place to belong."
+excerpt: "Church is a community of people following Jesus together through worship, teaching, prayer, friendship and service, not simply a building or Sunday event."
 evergreen: true
+related:
+  - /blog/how-to-find-a-church-near-me/
+  - /blog/what-to-expect-at-church/
+  - /blog/what-is-alpha-course/
 ai: true
 ---
 
@@ -41,5 +45,7 @@ Churches are made up of people who need grace, including those who lead them. Ch
 At Lifepoint, we want to be an inviting family, a house of prayer and a light to the world. We're a Queensland Baptists church in Moreton Bay, and we believe the church exists for more than the people already in the room.
 
 If you live around Rothwell or the surrounding suburbs, [join us on a Sunday](/sundays/rothwell/). You might also like our guide to [visiting church for the first time](/blog/what-to-expect-at-church/).
+
+If you're looking to find that kind of community, [how to find a church near you in Moreton Bay](/blog/how-to-find-a-church-near-me/) offers a starting point. At Lifepoint, [small groups](/small-groups/) and [the next steps pathway](/next-steps/) help Sunday connections grow into genuine relationships.
 
 Dan

@@ -7,8 +7,12 @@ seriesDay: 1
 author: dan
 label: Questions about faith
 img: blog-morning-walk
-excerpt: "Is there a God? A thoughtful Christian starting point for exploring evidence, doubt and the possibility of knowing God personally."
+excerpt: "Explore the evidence for God’s existence, the relationship between science and faith, and why Christians believe Jesus reveals the Creator."
 evergreen: true
+related:
+  - /blog/what-is-the-meaning-of-life/
+  - /blog/is-the-bible-reliable/
+  - /blog/can-i-be-a-christian-and-have-doubts/
 ai: true
 ---
 
@@ -37,5 +41,7 @@ You could start by reading a Gospel, rather than trying to solve every philosoph
 And if you're open to it, here's a simple prayer: God, if you're there, help me find what's true. I don't want to pretend. I want to know you if you're real.
 
 At [Alpha](/alpha/) there's room for precisely these kinds of questions. You don't need to arrive with the answers. For another starting point, read [Who is Jesus?](/blog/who-is-jesus/).
+
+Meaning, morality and the historical claims of Jesus offer starting points, not shortcuts around thinking. If you're considering these questions, [a Christian perspective on the meaning of life](/blog/what-is-the-meaning-of-life/) and [how faith and doubt can coexist](/blog/can-i-be-a-christian-and-have-doubts/) may help you explore them.
 
 Dan

@@ -7,8 +7,12 @@ seriesDay: 18
 author: dan
 label: Questions about faith
 img: venue-rothwell
-excerpt: "Looking for a church near Rothwell, North Lakes or Caboolture West? Here are practical questions to ask when choosing a Christian community."
+excerpt: "Looking for a Christian church in Moreton Bay, Queensland? Learn how to choose a welcoming church and explore Lifepoint Rothwell and Caboolture West."
 evergreen: true
+related:
+  - /blog/what-to-expect-at-church/
+  - /blog/what-is-church/
+  - /blog/what-is-alpha-course/
 ai: true
 ---
 
@@ -43,5 +47,7 @@ We're also preparing to launch Lifepoint Caboolture West at Grace Lutheran Colle
 For the most up-to-date details and directions, see [Rothwell Sundays](/sundays/rothwell/) or [Caboolture West Sundays](/sundays/caboolture-west/). If you're visiting for the first time, [here's what you can expect](/blog/what-to-expect-at-church/).
 
 Whatever church you visit, I hope you find a community that helps you encounter Jesus and know that you matter.
+
+Before visiting, you might like to read [what Christians mean by church](/blog/what-is-church/) and review [Lifepoint's beliefs](/our-beliefs/). You can [meet our pastoral team](/our-team/) or learn more about [Lifepoint Church](/about/).
 
 Dan

@@ -7,8 +7,12 @@ seriesDay: 17
 author: dan
 label: Questions about faith
 img: sundays-step-arrive
-excerpt: "Never been to church before? Here's what to wear, when to arrive, what happens during a Lifepoint Sunday and how children are welcomed."
+excerpt: "First time at church? Learn what to wear, when to arrive, what happens during a Lifepoint Sunday in Moreton Bay and how kids are welcomed."
 evergreen: true
+related:
+  - /blog/what-is-church/
+  - /blog/how-to-find-a-church-near-me/
+  - /blog/what-is-alpha-course/
 ai: true
 ---
 
@@ -41,5 +45,7 @@ Our Rothwell campus gathers at Grace Lutheran College Chapel, at the corner of M
 Lifepoint Caboolture West is planned to launch on 7 February 2027. [See the Caboolture West page](/sundays/caboolture-west/) for current details.
 
 I reckon one of the best ways to find out what church is really like is to come and see for yourself. You don't have to have everything figured out.
+
+If you're wondering why Christians gather at all, start with [what is church?](/blog/what-is-church/). Parents can find more information about [Lifepoint Kids](/kids/), and those exploring faith may like to try [Alpha](/alpha/).
 
 Dan

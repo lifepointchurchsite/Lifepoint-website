@@ -7,8 +7,12 @@ seriesDay: 2
 author: dan
 label: Questions about faith
 img: pg-waraba-08
-excerpt: "Explore what Christianity says about purpose, identity and the kind of life that is worth living."
+excerpt: "Christianity sees life’s meaning in knowing God, becoming like Jesus and loving our neighbours, rather than achievement or status alone."
 evergreen: true
+related:
+  - /blog/does-god-exist/
+  - /blog/how-to-find-peace-with-god/
+  - /blog/what-is-the-bible-all-about/
 ai: true
 ---
 
@@ -43,5 +47,7 @@ Jesus describes eternal life as knowing God in John 17:3. Christianity isn't sim
 Start small. Ask where you could love someone well today. Take ten minutes to read a Gospel and consider what Jesus says about life. Notice the difference between being busy and being present.
 
 If you're asking whether there's more to life than this, [Alpha](/alpha/) is a place to explore that question in Moreton Bay.
+
+If the question of purpose has made you wonder whether God is there at all, start with [does God exist?](/blog/does-god-exist/) or explore [the good news of Jesus](/blog/what-is-the-gospel/). At Lifepoint, [small groups](/small-groups/) offer a place to form the kind of relationships in which we learn to love and serve others.
 
 Dan

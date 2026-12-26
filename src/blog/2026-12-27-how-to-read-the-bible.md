@@ -7,8 +7,12 @@ seriesDay: 7
 author: dan
 label: Questions about faith
 img: blog-open-bible
-excerpt: "Where should a beginner start reading the Bible? An approachable guide to the Gospels, biblical context and a simple daily reading rhythm."
+excerpt: "Start reading the Bible with a Gospel such as Mark or Luke. Read a chapter at a time, notice the context and consider what Jesus is teaching."
 evergreen: true
+related:
+  - /blog/what-is-the-bible-all-about/
+  - /blog/is-the-bible-reliable/
+  - /blog/how-to-pray/
 ai: true
 ---
 
@@ -45,5 +49,7 @@ How might I respond? Perhaps there's something to believe, something to change, 
 If a passage confuses you, keep reading and make a note of it. The Bible isn't a series of disconnected inspirational quotes.
 
 You don't need to finish the whole thing this year. Begin with ten quiet minutes and come back to it tomorrow. For conversation and support as you explore Scripture, have a look at [Christian Foundations](/christian-foundations/) or [Alpha](/alpha/).
+
+You don't have to pretend that every passage makes sense immediately. If questions come up, [can Christians have doubts?](/blog/can-i-be-a-christian-and-have-doubts/) and [is the Bible reliable?](/blog/is-the-bible-reliable/) are useful companions. You can also learn alongside others in [a Lifepoint small group](/small-groups/).
 
 Dan

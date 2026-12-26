@@ -7,8 +7,12 @@ seriesDay: 10
 author: dan
 label: Questions about faith
 img: pg-waraba-05
-excerpt: "What do Christians believe about death, heaven and resurrection? Explore the hope Jesus offers in the face of loss and uncertainty."
+excerpt: "Christians hope to be with Christ after death and ultimately to experience bodily resurrection in God’s renewed creation. Explore the biblical basis."
 evergreen: true
+related:
+  - /blog/what-is-the-bible-all-about/
+  - /blog/who-is-jesus/
+  - /blog/why-does-god-allow-suffering/
 ai: true
 ---
 
@@ -41,5 +45,7 @@ When someone we love dies, Christian hope doesn't require us to feel cheerful. I
 If you're carrying the loss of someone close to you, I'm so sorry. Let trusted people walk with you. You don't have to race through grief.
 
 You can read [why God allows suffering](/blog/why-does-god-allow-suffering/) or contact Lifepoint's [care team](/care/) if you'd like to talk.
+
+For the bigger picture of the future Christians hope for, [what is the Bible all about?](/blog/what-is-the-bible-all-about/) traces the story from creation to new creation. And [who is Jesus?](/blog/who-is-jesus/) explains why his resurrection matters so much.
 
 Dan

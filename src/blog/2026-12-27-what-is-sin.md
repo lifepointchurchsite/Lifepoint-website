@@ -7,8 +7,12 @@ seriesDay: 5
 author: dan
 label: Questions about faith
 img: blog-fire-on-the-shore
-excerpt: "Sin is more than a list of forbidden behaviours. Discover what the Bible means by sin and why Jesus offers hope rather than shame."
+excerpt: "In the Bible, sin is turning away from God and his good purposes. It damages our relationship with God, other people and creation."
 evergreen: true
+related:
+  - /blog/what-is-the-gospel/
+  - /blog/how-to-forgive-someone/
+  - /blog/how-to-become-a-christian/
 ai: true
 ---
 
@@ -43,5 +47,7 @@ Jesus doesn't minimise our brokenness. He offers forgiveness, restoration and a 
 There is a profound difference between admitting what you've done wrong and deciding that you are beyond love.
 
 If you'd like to understand the good news behind this, have a read of [what the gospel means](/blog/what-is-the-gospel/) or explore your questions with others at [Alpha](/alpha/).
+
+If you're wrestling with guilt, the next question isn't simply how to behave better. Read [how to find peace with God](/blog/how-to-find-peace-with-god/) or [how to become a Christian](/blog/how-to-become-a-christian/).
 
 Dan

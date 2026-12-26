@@ -7,8 +7,12 @@ seriesDay: 21
 author: dan
 label: Questions about faith
 img: blog-garden-path
-excerpt: "Discover the big story of the Bible: from Eden and the temple to Jesus, the Spirit and new creation, God desires to dwell with us."
+excerpt: "The Bible tells the story of God dwelling with humanity, from Eden through Israel’s tabernacle and temple, Jesus and the Spirit to the renewed creation."
 evergreen: true
+related:
+  - /blog/how-to-read-the-bible/
+  - /blog/what-is-the-gospel/
+  - /blog/what-happens-when-we-die/
 ai: true
 ---
 
@@ -68,6 +72,8 @@ Perhaps you've imagined God as a distant figure monitoring whether you're good e
 
 You aren't being invited to add a little religion to an already overcrowded life. You're being invited into the story that gives your life its meaning.
 
-If you're new to the Bible, start reading [John's Gospel](/blog/how-to-read-the-bible/). Look for the way Jesus brings the presence of God to ordinary people. Or come and explore these questions with us at [Alpha](/alpha/).
+If you're new to the Bible, start reading John's Gospel (see [our guide to reading the Bible](/blog/how-to-read-the-bible/)). Look for the way Jesus brings the presence of God to ordinary people. Or come and explore these questions with us at [Alpha](/alpha/).
+
+To explore how that story changes our lives, read [what is the gospel?](/blog/what-is-the-gospel/) and [who is Jesus?](/blog/who-is-jesus/). [What happens when we die?](/blog/what-happens-when-we-die/) looks more closely at Christian hope, and [Christian Foundations](/christian-foundations/) is a way to explore Scripture with others.
 
 Dan

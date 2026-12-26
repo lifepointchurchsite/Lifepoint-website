@@ -7,8 +7,12 @@ seriesDay: 19
 author: dan
 label: Questions about faith
 img: pg-alpha-03
-excerpt: "Looking for an Alpha course in Moreton Bay? Discover what happens at Alpha and how to explore life's big questions without pressure."
+excerpt: "Alpha is a relaxed series of meals, talks and open discussions about Jesus and life’s big questions. Explore the Alpha course at Lifepoint in Moreton Bay."
 evergreen: true
+related:
+  - /blog/does-god-exist/
+  - /blog/who-is-jesus/
+  - /blog/can-i-be-a-christian-and-have-doubts/
 ai: true
 ---
 
@@ -41,5 +45,7 @@ If you've never been to church, if you've drifted away from faith, or if you're 
 One of the beautiful things about exploring faith around a table is that it creates room to listen to other people and be listened to yourself.
 
 If you're in the City of Moreton Bay, [find out about Alpha at Lifepoint](/alpha/). If you're not quite ready to join a group, you might start with our article on [whether God exists](/blog/does-god-exist/).
+
+If you're wondering what questions you can bring, try [who is Jesus?](/blog/who-is-jesus/) or [can I have doubts and still be a Christian?](/blog/can-i-be-a-christian-and-have-doubts/). If you've never visited a church, see [what to expect at church](/blog/what-to-expect-at-church/).
 
 Dan
