@@ -7,8 +7,12 @@ seriesDay: 14
 author: dan
 label: Questions about faith
 img: home-connect
-excerpt: "Explore the difference between Christian peace and perfect circumstances, with a simple practice of prayer and stillness."
+excerpt: "Christian peace with God comes through trusting Jesus and receiving grace, not managing every circumstance. Explore prayer, hope and practical next steps."
 evergreen: true
+related:
+  - /blog/what-is-the-gospel/
+  - /blog/how-to-pray/
+  - /blog/why-doesnt-god-answer-prayer/
 ai: true
 ---
 
@@ -41,5 +45,7 @@ Sit quietly for a few minutes. Tell God what's occupying your mind. You don't ha
 Then take one concrete step towards loving somebody around you. Peace with God isn't an escape from ordinary life. It changes the way we inhabit it.
 
 If you're interested in creating space for prayer, our [guide to praying for the first time](/blog/how-to-pray/) is a place to begin. At Lifepoint, we want to be a house of prayer, a community where people can learn to be with God together.
+
+Start with [what the gospel means](/blog/what-is-the-gospel/) if the idea of a restored relationship with God is new to you. You can also [ask our prayer team to pray with you](/prayer/) or speak with [our care and support team](/care/).
 
 Dan

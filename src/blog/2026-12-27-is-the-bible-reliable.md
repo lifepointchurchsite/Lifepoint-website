@@ -7,8 +7,12 @@ seriesDay: 6
 author: dan
 label: Questions about faith
 img: home-messages
-excerpt: "Is the Bible trustworthy? Consider its historical setting, different literary forms and the central question of Jesus without ignoring hard questions."
+excerpt: "Can you trust the Bible? Explore its ancient manuscripts, literary genres, historical claims about Jesus and how to investigate Scripture honestly."
 evergreen: true
+related:
+  - /blog/how-to-read-the-bible/
+  - /blog/what-is-the-bible-all-about/
+  - /blog/who-is-jesus/
 ai: true
 ---
 
@@ -39,5 +43,7 @@ The earliest Christians' message was centred on the death and resurrection of Je
 Read a whole Gospel. Look at the claims it actually makes, rather than judging the entire Bible by an isolated quotation on social media.
 
 At Lifepoint, we want people to open their Bibles and think. [Our beliefs](/our-beliefs/) explain the convictions that shape our church, and [Alpha](/alpha/) offers a place to bring difficult questions.
+
+If you want to put this into practice, see [how to start reading the Bible](/blog/how-to-read-the-bible/) and [what the Bible is all about](/blog/what-is-the-bible-all-about/). For questions about the centre of Christian faith, read [who is Jesus?](/blog/who-is-jesus/).
 
 Dan

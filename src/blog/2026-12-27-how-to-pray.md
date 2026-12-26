@@ -7,8 +7,12 @@ seriesDay: 12
 author: dan
 label: Questions about faith
 img: lp-prayer-03
-excerpt: "A simple guide to Christian prayer for beginners: what to say, where to start and how to talk honestly to God."
+excerpt: "Prayer is talking with God. Begin with a few honest words of thanks, confession and request, following Jesus’ example in the Lord’s Prayer."
 evergreen: true
+related:
+  - /blog/why-doesnt-god-answer-prayer/
+  - /blog/how-to-find-peace-with-god/
+  - /blog/how-to-read-the-bible/
 ai: true
 ---
 
@@ -43,5 +47,7 @@ Then sit quietly for a moment. You don't have to manufacture a feeling. If your 
 Try the same thing tomorrow. Faith grows in the ordinary rhythms of life, not only in spectacular moments.
 
 If you'd like someone to pray alongside you, [get in touch with Lifepoint's prayer team](/prayer/). And if prayer feels strange because you're unsure about God, that's a good question to bring to [Alpha](/alpha/).
+
+If you've found it hard to pray because God seems distant, read [why doesn't God answer prayer?](/blog/why-doesnt-god-answer-prayer/). And [how to find peace with God](/blog/how-to-find-peace-with-god/) looks at the relationship at the heart of prayer.
 
 Dan

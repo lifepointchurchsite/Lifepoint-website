@@ -7,8 +7,12 @@ seriesDay: 13
 author: dan
 label: Questions about faith
 img: p-stage-prayer
-excerpt: "What does it mean when we pray and nothing seems to change? An honest biblical reflection on waiting, disappointment and trusting God."
+excerpt: "When prayer seems unanswered, Christians can bring disappointment honestly to God, as Jesus and the Psalms model, without blaming themselves."
 evergreen: true
+related:
+  - /blog/why-does-god-allow-suffering/
+  - /blog/how-to-pray/
+  - /blog/how-to-find-peace-with-god/
 ai: true
 ---
 
@@ -41,5 +45,7 @@ I'd also encourage you not to carry a long season of waiting in isolation. Share
 Sometimes we see an answer later. Sometimes we're given strength to take the next step. Sometimes we simply don't know why something hasn't changed. In all those situations, the invitation of Jesus is to keep coming to him.
 
 If you want to start praying but aren't sure how, read [this simple guide](/blog/how-to-pray/). You can also ask our [prayer team](/prayer/) to pray with you.
+
+When you're waiting on an answer, [how to find peace with God](/blog/how-to-find-peace-with-god/) and [why does God allow suffering?](/blog/why-does-god-allow-suffering/) explore the questions that often come alongside waiting. If you need someone to listen as well as pray, reach out to [our care team](/care/).
 
 Dan

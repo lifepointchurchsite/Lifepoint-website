@@ -7,8 +7,12 @@ seriesDay: 9
 author: dan
 label: Questions about faith
 img: pg-care-02
-excerpt: "Why would a loving God allow pain? Explore the Bible's honest response to suffering, Jesus' presence and the Christian hope of restoration."
+excerpt: "Why does a loving God allow suffering? Explore human freedom, a broken creation, the cross of Jesus and the Christian hope of resurrection."
 evergreen: true
+related:
+  - /blog/why-doesnt-god-answer-prayer/
+  - /blog/what-happens-when-we-die/
+  - /blog/can-i-be-a-christian-and-have-doubts/
 ai: true
 ---
 
@@ -41,5 +45,7 @@ The prayers in Scripture are wonderfully honest. Psalm 13 begins with questions 
 The Bible ends with a vision of God making all things new, without death or mourning (Revelation 21:1–5). In the meantime, followers of Jesus are called to help carry one another's burdens.
 
 If you'd like someone to pray with you, our [prayer](/prayer/) and [care and support](/care/) teams are a place to start. You don't have to have the answers before asking for help.
+
+If suffering has made prayer difficult, read [why doesn't God answer my prayers?](/blog/why-doesnt-god-answer-prayer/). For the hope Christians hold in the face of death, see [what happens when we die?](/blog/what-happens-when-we-die/).
 
 Dan

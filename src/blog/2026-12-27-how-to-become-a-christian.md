@@ -7,8 +7,12 @@ seriesDay: 11
 author: dan
 label: Questions about faith
 img: v2030-multiplying
-excerpt: "What does becoming a Christian actually involve? Learn about faith, repentance, forgiveness, following Jesus and taking your first steps."
+excerpt: "To become a Christian, turn towards God and trust Jesus Christ for forgiveness and new life. Learn what repentance, faith and following Jesus mean."
 evergreen: true
+related:
+  - /blog/how-to-pray/
+  - /blog/how-to-read-the-bible/
+  - /blog/what-is-baptism/
 ai: true
 ---
 
@@ -43,5 +47,7 @@ Jesus, I need you. I'm sorry for going my own way. Thank you for giving your lif
 Then begin living out that trust. Read a Gospel, make prayer part of your life, connect with other Christians and explore baptism. You don't have to figure all that out on your own.
 
 At Lifepoint we'd love to help you take that first step, whether you've prayed for years or aren't sure what you believe yet. [Find your next step](/next-steps/) or [come along on a Sunday](/sundays/). If you need more time, [Alpha](/alpha/) is a great place to keep asking questions.
+
+If you've begun to follow Jesus, learn [how to pray](/blog/how-to-pray/), [how to read the Bible](/blog/how-to-read-the-bible/) and [what baptism means](/blog/what-is-baptism/). You can also explore [Christian Foundations](/christian-foundations/) at Lifepoint.
 
 Dan

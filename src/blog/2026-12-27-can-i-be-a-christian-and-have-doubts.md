@@ -7,8 +7,12 @@ seriesDay: 8
 author: dan
 label: Questions about faith
 img: pg-alpha-08
-excerpt: "Can faith and doubt coexist? Explore how Jesus treats honest questions and how to keep seeking him without pretending."
+excerpt: "Yes, Christians can have doubts. Faith is trust in Jesus, not certainty about every question; Scripture makes room for honest exploration."
 evergreen: true
+related:
+  - /blog/does-god-exist/
+  - /blog/is-the-bible-reliable/
+  - /blog/why-does-god-allow-suffering/
 ai: true
 ---
 
@@ -43,5 +47,7 @@ Read Scripture in context and talk with people who aren't threatened by disagree
 At Lifepoint we believe Jesus is worth trusting, and we want to make room for people to discover him honestly. You don't have to sign up to an entire worldview before having a conversation.
 
 [Alpha](/alpha/) is designed for exactly this kind of exploration. And if you're wondering where to begin, [read about who Jesus is](/blog/who-is-jesus/).
+
+If your questions are about evidence, [does God exist?](/blog/does-god-exist/) and [can I trust the Bible?](/blog/is-the-bible-reliable/) may give you somewhere to start. If they're connected to painful experiences, [Lifepoint's care and support](/care/) is another place to reach out.
 
 Dan

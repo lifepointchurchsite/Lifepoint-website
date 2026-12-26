@@ -50,8 +50,10 @@ Your article goes here. Leave a blank line between paragraphs.
 | `excerpt` | One or two sentences for the cards. |
 | `video` | Sermons only, optional: the YouTube video ID (the part after `watch?v=`). Add it once the video is uploaded; the post doesn't need to wait for it. |
 | `series`, `passage` | Sermons only, optional: shown under the title. |
-| `ai: true` | Add this to AI-assisted summaries or articles. It shows a small disclosure at the end. |
-| `evergreen: true` | Mark Questions about faith articles as evergreen resources so they do not displace time-sensitive homepage updates. |
+| `ai: true` | Add this to AI-assisted sermon summaries. The disclosure is displayed only on sermons. |
+| `evergreen: true` | Mark Questions about faith articles as evergreen resources so they do not displace time-sensitive homepage updates. They still appear chronologically with all other articles on the regular blog. |
+| `related` | Optional list of up to three existing article URLs (e.g. `/blog/who-is-jesus/`). Choose genuinely related articles for the recommendations below each post. |
+| `publishedDate`, `modifiedDate`, `seriesDay` | For editorial series, keep accurate original publication and modification dates (ISO format quoted as strings), with series date in `date` and its day in `seriesDay`. |
 
 ## 3. Copying from the weekly email
 
@@ -130,3 +132,4 @@ A Bible verse:
 ## Checking before it goes live
 
 Anything saved to `main` goes straight to the live site. To check first, use Claude Code with the local preview (see README.md), or ask someone to look at the post on the live site straight after publishing and fix anything quickly.
+

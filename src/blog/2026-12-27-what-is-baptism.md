@@ -7,8 +7,12 @@ seriesDay: 20
 author: dan
 label: Questions about faith
 img: pg-baptism-02
-excerpt: "Explore the meaning of Christian baptism, why Lifepoint baptises believers by immersion and how to take this step of faith."
+excerpt: "Christian baptism is a public expression of faith in Jesus. At Lifepoint Church, believers are baptised by immersion, symbolising death and new life in Christ."
 evergreen: true
+related:
+  - /blog/how-to-become-a-christian/
+  - /blog/what-is-the-gospel/
+  - /blog/what-is-church/
 ai: true
 ---
 
@@ -45,5 +49,7 @@ If you're nervous about being in front of people, that's understandable. The foc
 If you've chosen to follow Jesus, you don't need to wait until you've answered every theological question or sorted out every area of your life. It's a wonderful next step to explore. A conversation with a pastor can help if you're unsure.
 
 At Lifepoint, our [baptism page](/baptism/) explains how to start that conversation. You can also read more about [what makes Lifepoint a Baptist church](/blog/is-lifepoint-a-baptist-church/).
+
+If you're thinking about baptism but still have questions about faith, read [how to become a Christian](/blog/how-to-become-a-christian/) and [what is the gospel?](/blog/what-is-the-gospel/). The [next steps page](/next-steps/) will help you explore a conversation about baptism.
 
 Dan

@@ -70,7 +70,7 @@
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "@id": "{{ base }}{{ page.url }}#article",
-  "mainEntityOfPage": "{{ base }}{{ page.url }}",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "{{ base }}{{ page.url }}" },
   "headline": {{ title | dump | safe }},
   "description": {{ excerpt | dump | safe }},
   "datePublished": "{% if publishedDate %}{{ publishedDate }}{% else %}{{ page.date | isoDate }}{% endif %}",
@@ -80,9 +80,21 @@
   "author": {"@type":"Person","name":{{ writer.name | dump | safe }},"jobTitle":{{ writer.role | dump | safe }},"url":"{{ base }}/our-team/"},
   {% endif %}
   "publisher": {"@id":"{{ base }}/#church"},
+  "isPartOf": {"@type":"Blog","@id":"{{ base }}/blog/#blog","name":"Lifepoint Blog","url":"{{ base }}/blog/"},
   {% if img and images[img] %}"image": "{{ base }}/assets/img/{{ images[img].file }}",{% endif %}
   "articleSection": {{ label | dump | safe }},
   "url": "{{ base }}{{ page.url }}"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type":"ListItem","position":1,"name":"Home","item":"{{ base }}/"},
+    {"@type":"ListItem","position":2,"name":"Blog","item":"{{ base }}/blog/"},
+    {"@type":"ListItem","position":3,"name":{{ title | dump | safe }},"item":"{{ base }}{{ page.url }}"}
+  ]
 }
 </script>
 {% endif %}

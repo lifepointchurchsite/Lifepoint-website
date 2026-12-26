@@ -7,8 +7,12 @@ seriesDay: 3
 author: dan
 label: Questions about faith
 img: blog-christmas-night-sky
-excerpt: "Jesus is more than a moral teacher. Discover who Christians believe he is, what he came to do and why his life still matters today."
+excerpt: "Who is Jesus? Christians believe Jesus Christ is the Son of God, fully human and fully divine, whose death and resurrection reconcile us to God."
 evergreen: true
+related:
+  - /blog/what-is-the-gospel/
+  - /blog/is-the-bible-reliable/
+  - /blog/what-is-the-bible-all-about/
 ai: true
 ---
 
@@ -41,5 +45,7 @@ There's something wonderful about reading one of the Gospels without first readi
 You don't have to pretend to believe anything you don't. But I'd encourage you to give Jesus a fair hearing. He's worth more than a second-hand impression.
 
 If you'd like to explore with other people, [Alpha at Lifepoint](/alpha/) is a relaxed place to ask questions about Jesus and faith. Or read [what it means to become a Christian](/blog/how-to-become-a-christian/).
+
+For a closer look at the claims Christians make about Jesus, read [is the Bible reliable?](/blog/is-the-bible-reliable/) and [what is the gospel?](/blog/what-is-the-gospel/). You can also explore [what Lifepoint believes about Jesus](/our-beliefs/).
 
 Dan

@@ -7,8 +7,12 @@ seriesDay: 15
 author: dan
 label: Questions about faith
 img: lp-care-02
-excerpt: "A Christian perspective on forgiveness, what it is and isn't, and taking an honest step when you've been hurt."
+excerpt: "Christian forgiveness means releasing retaliation without denying harm or abandoning safety and accountability. Explore grace, boundaries and first steps."
 evergreen: true
+related:
+  - /blog/what-is-the-gospel/
+  - /blog/what-is-sin/
+  - /blog/how-to-find-peace-with-god/
 ai: true
 ---
 
@@ -45,5 +49,7 @@ Then consider bringing the situation to God in prayer. You might simply say, Fat
 Forgiveness and accountability can coexist. Rebuilding trust requires repentance, change and safety, and may not be possible. Seeking help is not a failure to forgive.
 
 Lifepoint's [care and support team](/care/) can be a starting point for a pastoral conversation. You can also read more about [what grace means in the gospel](/blog/what-is-the-gospel/).
+
+For more on the mercy that shapes Christian forgiveness, read [what is sin in the Bible?](/blog/what-is-sin/) and [how to find peace with God](/blog/how-to-find-peace-with-god/).
 
 Dan

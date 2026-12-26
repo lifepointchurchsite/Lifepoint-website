@@ -7,8 +7,12 @@ seriesDay: 4
 author: dan
 label: Questions about faith
 img: pg-baptism-04
-excerpt: "Understand the Christian gospel in plain English: God's love, our brokenness, Jesus' death and resurrection, and the invitation to new life."
+excerpt: "The gospel is the good news that Jesus Christ died for our sins, rose from the dead and invites us into new life with God through faith."
 evergreen: true
+related:
+  - /blog/who-is-jesus/
+  - /blog/what-is-sin/
+  - /blog/how-to-become-a-christian/
 ai: true
 ---
 
@@ -45,5 +49,7 @@ Jesus invites us to turn towards God, trust him and follow him. That doesn't mea
 Perhaps you've always imagined Christianity as a religion for people who've got their act together. The gospel is actually good news for those who know they haven't.
 
 If you'd like to explore further, [how to become a Christian](/blog/how-to-become-a-christian/) is a practical next step, or join a conversation at [Alpha](/alpha/).
+
+If you want to follow the story behind that good news, read [what the Bible is all about](/blog/what-is-the-bible-all-about/). And if the language of sin is unfamiliar, [what is sin in the Bible?](/blog/what-is-sin/) explains why Christians believe we need God's grace. [Christian Foundations](/christian-foundations/) can help you take the next step.
 
 Dan
