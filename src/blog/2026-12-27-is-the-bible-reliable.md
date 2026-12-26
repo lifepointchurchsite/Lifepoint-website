@@ -26,15 +26,23 @@ The Bible contains historical narratives, poetry, wisdom, letters, law and proph
 
 There is a long history of studying biblical manuscripts, languages and historical contexts. Questions about textual transmission and interpretation are worth exploring carefully. I'd be wary of confident online claims that pretend every difficult issue is easily settled, whether they're attacking or defending the Bible.
 
-## What would trusting an ancient document actually involve?
+## Has the Bible been changed over time?
 
-We often expect the Bible to behave like a modern textbook. It isn't one. There are poems, court histories, letters, parables, prophetic visions and biographies. The right question is not whether a psalm reads like a laboratory report, but whether we're reading each author on their own terms.
+The original physical copies of the New Testament books haven't survived. We have numerous handwritten copies, translations and quotations from early Christian writers. The copies differ in places, and there are genuine questions about the original wording of a few passages.
 
-Luke opens his Gospel with an explanation of how he investigated the accounts handed down to him (Luke 1:1–4). Paul, writing to Corinth, appeals to people who claimed to have seen the risen Jesus, some of whom were still alive (1 Corinthians 15:3–8). Those are historical claims worth examining, not simply timeless religious slogans.
+That sounds alarming until you realise that competing copies allow scholars to compare readings. Differences in spelling, word order and occasional additions are precisely the things that textual criticism investigates. Modern Bible translations commonly mark major disputed passages, such as the longer ending of Mark.
 
-Researchers at the [Center for the Study of New Testament Manuscripts](https://www.csntm.org/manuscripts-101/) make ancient copies available for study and explain how scholars compare manuscripts to investigate the earliest wording. That is distinct from establishing whether the events described happened. The historical investigation of Jesus has to address the testimony itself, the setting of first-century Judaism, and the alternatives to the early Christian explanation of the resurrection.
+Dan Paterson tackles this directly in [Has the Bible been corrupted?](https://www.questioningchristianity.com/library/bible-corruption). The existence of variants doesn't mean our translations have passed through an endless chain of languages and become unrecognisable. Scholars work from early-language manuscript evidence, not a translation of a translation. See also the [Center for the Study of New Testament Manuscripts](https://www.csntm.org/manuscripts-101/).
 
-Don't skim over the bits that trouble you. Write down your objections. Ask what an author is trying to communicate, and what evidence would genuinely change your mind. You can investigate the Bible without promising in advance that you will agree with it.
+We should distinguish whether we can recover what an author wrote from whether what that author claimed was true. Both matter. They are different historical questions.
+
+## What about contradictions?
+
+A genuine contradiction would mean that two claims cannot both be true in the same respect. Differences in emphasis, selection of details or literary style aren't necessarily contradictions.
+
+For example, two people reporting an event may choose different details to include. That does not make every difference easy to resolve, but it gives us a reason to read the whole account and examine the context before making a judgement.
+
+Questioning Christianity's [Answering Bible contradictions](https://www.questioningchristianity.com/library/answering-bible-contradictions) conversation with Dan Paterson and Dave Deane works through examples from both Testaments. Some passages remain difficult, and Christians don't always agree on their interpretation. Don't feel that you have to explain every problem immediately.
 
 ## Start with the claim at its centre
 

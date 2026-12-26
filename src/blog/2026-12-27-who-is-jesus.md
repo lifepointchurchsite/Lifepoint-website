@@ -20,6 +20,12 @@ If you've ever wondered what Christianity is actually about, I'd start with Jesu
 
 Jesus was a Jewish man who lived in first-century Judea and Galilee. Christians believe he is the Son of God, fully human and fully divine, who came to bring us back into relationship with God. That's a much bigger claim than saying he was a good bloke with some helpful advice.
 
+## Did Jesus really exist?
+
+The question of Jesus' identity starts with history. Non-Christian historians, including the agnostic New Testament scholar Bart Ehrman, accept the existence of Jesus. Paul's letters and the Gospels are early Christian evidence, and ancient writers such as Josephus and Tacitus also mention Jesus or the movement associated with him. These sources have their own limitations; for instance, scholars dispute later additions to part of Josephus' account.
+
+My friend Dan Paterson explains the historical evidence in [Did Jesus really exist?](https://www.questioningchristianity.com/library/jesus-really-exist). Acknowledging that Jesus lived doesn't establish that he was divine or that every event in the Gospels occurred. It does mean we can investigate those claims as claims about a real person.
+
 ## What did Jesus actually do?
 
 Read the opening of [Mark's Gospel](https://www.bible.com/bible/111/MRK.1.NIV). Jesus announces that God's kingdom has come near. Then he calls ordinary people to follow him, heals the sick and makes time for people others might have overlooked.
@@ -37,6 +43,14 @@ C.S. Lewis puts the purpose of the incarnation remarkably clearly in [Mere Chris
 The claim is not merely that Jesus knows more about God than we do. It's that God came to us in Jesus. That matters in a culture where so many of us are trying to manufacture our own meaning and identity. If Jesus is who he says he is, you are invited into a relationship with the Creator, not just a better set of personal values.
 
 That is a claim worth investigating, even if you're not sure you believe it yet.
+
+## Did Jesus really rise from the dead?
+
+The resurrection is a claim about something that happened, not just an inspiring metaphor. In 1 Corinthians 15:3–8, Paul records an early tradition about Jesus' death, burial and appearances to individuals and groups. The Gospels report an empty tomb.
+
+Could his followers have invented the story, misunderstood their experiences, or encountered something real? Their sincerity alone wouldn't prove a miracle. But the accounts, the early proclamation and the sudden conviction that Jesus had been raised all deserve explanation. Dave Deane from Questioning Christianity examines the alternatives in [Did Jesus really rise from the dead?](https://www.questioningchristianity.com/library/did-jesus-really-rise-from-the-dead).
+
+If Jesus did rise, it changes far more than our opinion of an ancient teacher. His claims about God, forgiveness and the future deserve our attention.
 
 ## Where can I start?
 

@@ -38,6 +38,20 @@ That means God cares about your whole life. The body that gets older, the garden
 
 In [Hope in Times of Fear](https://www.thegospelcoalition.org/article/20-quotes-keller-hope/), Tim Keller observes that “Belief or nonbelief in the resurrection is never merely an intellectual process.” It addresses our deepest fears as well as our questions. Christians place their confidence in what happened to Jesus. His resurrection is the foundation of their hope, not simply a comforting idea about what might happen next.
 
+## What makes the Christian hope credible?
+
+It's reasonable to ask whether resurrection is anything more than wishful thinking. I want the people I love to live forever, but wanting something to be true doesn't make it true.
+
+In 1 Corinthians 15:14–17, Paul makes the entire Christian claim depend on Jesus actually rising. If he didn't, Christian faith has lost its foundation. The early testimony to Jesus' resurrection is therefore worth examining rather than dismissing it as a story told purely for comfort.
+
+Dave Deane from Questioning Christianity examines the competing explanations in [Did Jesus really rise from the dead?](https://www.questioningchristianity.com/library/did-jesus-really-rise-from-the-dead). The Christian conviction is that Jesus' victory over death is the beginning of what God has promised for his people.
+
+## What about judgement and hell?
+
+Jesus also teaches that our choices matter and that God will judge evil. Christians hold different interpretations of some of the biblical images of hell and the precise nature of final punishment. But God's justice is not something to be taken lightly, and the invitation of Jesus is to receive forgiveness and life.
+
+My friend Dan Paterson addresses the difficult questions and popular misconceptions in [Does God send people to hell?](https://www.questioningchristianity.com/library/god-send-people-to-hell). We can take Jesus' warnings seriously without pretending to know the eternal destiny of a particular person.
+
 ## Hope doesn't mean we stop grieving
 
 When someone we love dies, Christian hope doesn't require us to feel cheerful. In John 11, Jesus weeps with those who are grieving. Paul encourages Christians not to grieve as those who have no hope (1 Thessalonians 4:13–18), not to avoid grief altogether.

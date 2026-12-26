@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 seriesDay: 11
 author: dan
 label: Questions about faith
-img: v2030-multiplying
+img: pg-baptism-02
 excerpt: "To become a Christian, turn towards God and trust Jesus Christ for forgiveness and new life. Learn what repentance, faith and following Jesus mean."
 evergreen: true
 related:
@@ -37,6 +37,12 @@ A Christian is someone who entrusts themselves to Jesus as Saviour and Lord. Tha
 This isn't an invitation to be manipulated by a church leader or to ignore your conscience. Jesus treats people with dignity. Following him means taking his teaching seriously, learning to love the people you would rather avoid and allowing his grace to change the habits that have shaped you.
 
 There is no need to make promises about how perfect your faith will be. Start with Jesus and the next honest step.
+
+## Do I need to have all my questions answered?
+
+No. The first disciples began following Jesus while they were still learning who he was. Faith involves trusting a person and exploring the reasons for that trust. It doesn't require pretending there aren't difficult questions.
+
+If you're still investigating Christianity, my friend Dan Paterson's [Questioning Christianity library](https://www.questioningchristianity.com/library) offers thoughtful resources on the big questions, including [the evidence that Jesus really existed](https://www.questioningchristianity.com/library/jesus-really-exist). You can explore those alongside the Gospels and decide whether Jesus is worth trusting.
 
 ## What can I say to God?
 

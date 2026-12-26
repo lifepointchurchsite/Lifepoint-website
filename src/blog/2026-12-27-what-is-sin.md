@@ -38,6 +38,12 @@ The language of sin is uncomfortable because it challenges a story many of us te
 
 The Christian claim is surprisingly hopeful. If sin were simply who you are, there would be little reason to expect change. Scripture insists that you were made in God's image and that Jesus came to rescue and restore, not simply to expose.
 
+## Why does sin matter to God?
+
+We understand something of God's response to sin whenever we hear about someone being exploited and find ourselves longing for justice. A loving God can't be indifferent to the things that destroy the people he loves.
+
+Dan Paterson raises this question in [Does God send people to hell?](https://www.questioningchristianity.com/library/god-send-people-to-hell). It's worth thinking about the connection between moral agency and accountability, even if we find aspects of judgement difficult. The Christian story doesn't teach that wrongdoing is trivial or that guilt is the end of our story. It holds together God's opposition to evil and his offer of mercy in Jesus.
+
 ## Does God just want us to feel guilty?
 
 The Christian message isn't that we should spend our lives trying to feel bad enough about ourselves. In Romans 3:23–24, Paul describes humanity falling short of God's glory and being justified freely by grace through Christ.

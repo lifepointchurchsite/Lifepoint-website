@@ -40,6 +40,14 @@ Augustine gave this restlessness a name in his [Confessions, Book I](https://www
 
 Imagine measuring a year not by how impressive your life looked, but by how deeply you loved, how faithfully you served and how much of yourself you entrusted to God. That's a different kind of freedom.
 
+## Is meaning something we invent or discover?
+
+We all live in light of some account of what the world is and what a good life looks like. One account says the universe has no intended purpose, so our task is to make meaningful commitments for ourselves. Christianity says there is a purpose we didn't invent, because we're loved and made by God.
+
+Neither view means that someone who doesn't share it can't care for their family or lead a generous life. The deeper question is whether the commitments we treasure have a significance beyond the value we assign to them.
+
+My friend Dan Paterson's ministry, Questioning Christianity, explores this bigger question in its [introduction to the Christian story](https://www.questioningchristianity.com/new-here). Rather than just offering isolated religious answers, it invites us to consider which account of reality best makes sense of our longing for meaning, justice, identity and hope. I find that a helpful starting point.
+
 ## What if purpose is a relationship?
 
 Jesus describes eternal life as knowing God in John 17:3. Christianity isn't simply a collection of values which give you direction. It's an invitation to know the one who created you, and to become the kind of person who reflects his love in the world.

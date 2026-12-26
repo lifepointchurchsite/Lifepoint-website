@@ -32,6 +32,14 @@ Have a look at [1 Corinthians 15:1–8](https://www.bible.com/bible/111/1CO.15.N
 
 This is why Christians talk about grace. In Ephesians 2:8–10, Paul explains that we're saved through faith by God's gift, not because we've earned it. Good works become the fruit of God's love rather than our attempt to buy it.
 
+## Why did Jesus need to die?
+
+We may wonder why God couldn't simply forgive everybody without the cross. Forgiveness is more than deciding that the damage never mattered. If someone destroys something precious to you, restoring the relationship involves somebody bearing the cost.
+
+Dan Paterson explores this tension in [Why couldn't God just forgive us without Jesus dying?](https://ymi.today/2023/04/why-couldnt-god-just-forgive-us-without-jesus-dying/), adapted from Questioning Christianity. The cross brings God's justice and mercy together. Jesus willingly lays down his life (John 10:17–18); God doesn't ignore evil, but in Christ bears its cost and opens the way for reconciliation.
+
+For another introduction, Questioning Christianity's [What is the Gospel? video](https://www.questioningchristianity.com/new-here) is a helpful way to explore the message of Jesus.
+
 ## News, not just advice
 
 There's a difference between a doctor handing you a list of lifestyle changes and a rescuer coming to get you out of a sinking car. Advice tells you what to do. News announces something that has happened.

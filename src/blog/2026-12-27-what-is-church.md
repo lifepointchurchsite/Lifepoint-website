@@ -42,6 +42,8 @@ We aren't suggesting churches always live up to that calling. They don't. But th
 
 Churches are made up of people who need grace, including those who lead them. Christian community should never excuse harmful behaviour. It's reasonable to look for a church where Jesus is central, Scripture is taken seriously, questions are welcomed and leaders are accountable.
 
+Dan Paterson addresses the difficult distinction between leaving a particular congregation and abandoning Christian community in [Can I love Jesus and leave the church?](https://www.questioningchristianity.com/library/leave-the-church). Leaving an unsafe church can be a responsible, faithful choice. Nobody should be asked to stay in an abusive situation, and genuine accountability may involve seeking support outside the church. Jesus' call to community is not a call to protect institutions at the expense of people.
+
 At Lifepoint, we want to be an inviting family, a house of prayer and a light to the world. We're a Queensland Baptists church in Moreton Bay, and we believe the church exists for more than the people already in the room.
 
 If you live around Rothwell or the surrounding suburbs, [join us on a Sunday](/sundays/rothwell/). You might also like our guide to [visiting church for the first time](/blog/what-to-expect-at-church/).

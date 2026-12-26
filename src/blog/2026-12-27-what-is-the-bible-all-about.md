@@ -76,4 +76,6 @@ If you're new to the Bible, start reading John's Gospel (see [our guide to readi
 
 To explore how that story changes our lives, read [what is the gospel?](/blog/what-is-the-gospel/) and [who is Jesus?](/blog/who-is-jesus/). [What happens when we die?](/blog/what-happens-when-we-die/) looks more closely at Christian hope, and [Christian Foundations](/christian-foundations/) is a way to explore Scripture with others.
 
+For a complementary overview of how the Christian story speaks to purpose, suffering and hope, my friend Dan Paterson and the Questioning Christianity team have put together [an introduction to Christianity](https://www.questioningchristianity.com/new-here). It's a helpful next step if you're still weighing up the story as a whole.
+
 Dan

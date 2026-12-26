@@ -30,11 +30,17 @@ Paul describes asking repeatedly for a painful struggle to be removed in 2 Corin
 
 Sometimes we really mean that God didn't do the particular thing we asked him to do. And sometimes that thing was desperately important: a loved one's healing, the restoration of a marriage or the provision of a home. We shouldn't trivialise those experiences with a neat formula about God's timing.
 
-Paul describes asking three times for his affliction to be removed in 2 Corinthians 12:7–10. The answer he receives doesn't remove the affliction; it promises grace in weakness. That is a particular account, not permission to explain every unanswered prayer in exactly the same way.
-
 Psalm 13 is a helpful companion in seasons when God seems absent. The psalmist asks how long he must endure, and the prayer moves between grief, petition and trust. It's part of Scripture. There is room in the life of faith for that sort of honesty.
 
 Keep asking for what is good. Invite someone trustworthy to pray alongside you. Seek the practical help you need as well. And don't interpret the absence of the answer you wanted as evidence that you've failed as a Christian. Jesus' own suffering makes that conclusion impossible.
+
+## Does God only answer if I have enough faith?
+
+In Mark 1:35–39, after healing many people, Jesus moves on to the surrounding villages to proclaim his message. Healing matters to him, but his mission goes deeper than curing illness in the present.
+
+Dave Deane at Questioning Christianity unpacks this in [Will God heal me if I have enough faith?](https://www.questioningchristianity.com/library/will-god-heal-me-if-i-have-enough-faith). The Bible does not promise every faithful person freedom from illness now. God's ultimate promise is resurrection. That gives us a reason to pray boldly without blaming people when their circumstances don't change.
+
+If God's apparent absence is part of your struggle, Dan Paterson's [conversation on suffering and divine hiddenness](https://www.solas-cpc.org/spotlight-on-the-hiddenness-of-god/) is worth exploring. Jesus' own prayers in Gethsemane make room for anguish and trust in the same breath. Sometimes our experience of silence is real, even when we don't conclude that God has abandoned us.
 
 ## Bring the disappointment into the conversation
 

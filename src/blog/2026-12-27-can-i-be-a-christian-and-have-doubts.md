@@ -38,6 +38,14 @@ The point isn't to turn doubt into a clever argument. It's to recognise that we'
 
 And intellectual questions are not always the whole story. Someone who was hurt by a church may need a safe person to listen long before they need a book recommendation. The way Christians respond to honest questions matters. Jesus restored Peter after failure; he didn't treat him as disposable. We need communities where truth matters and people are treated with that same patience.
 
+## Is faith just believing without evidence?
+
+We trust people on the basis of what we know about them, but trust doesn't require exhaustive knowledge. In a similar way, Christian faith isn't a demand to ignore the evidence or manufacture certainty. Jesus invited Thomas to examine the evidence for himself.
+
+If your objection is about miracles, Dan Paterson's [Can you rationally believe in miracles?](https://www.questioningchristianity.com/library/rationally-believe-in-miracles) asks whether we have ruled out God's involvement before looking at the evidence. If it concerns church hurt, his [Can I love Jesus and leave the church?](https://www.questioningchristianity.com/library/leave-the-church) acknowledges that sometimes leaving an unsafe church is the right thing to do. These are different questions requiring different responses.
+
+Dan's [Questioning Christianity library](https://www.questioningchristianity.com/library) is designed for people who are exploring difficult questions. You can also [submit your own question](https://www.questioningchristianity.com/ask-a-question). I think there's real value in having a place to investigate without feeling pressured to arrive at an immediate conclusion.
+
 ## What should I do with my doubts?
 
 Try to name the actual question. Is it intellectual? Is it connected to something painful that happened? Is it disappointment with people in church? Those questions may require different kinds of care and conversation.

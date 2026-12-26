@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 seriesDay: 20
 author: dan
 label: Questions about faith
-img: pg-baptism-02
+img: v2030-multiplying
 excerpt: "Christian baptism is a public expression of faith in Jesus. Discover what baptism means, why believers are baptised and how to take that step at Lifepoint Church."
 evergreen: true
 related:
