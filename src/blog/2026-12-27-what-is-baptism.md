@@ -7,7 +7,7 @@ seriesDay: 20
 author: dan
 label: Questions about faith
 img: pg-baptism-02
-excerpt: "Christian baptism is a public expression of faith in Jesus. At Lifepoint Church, believers are baptised by immersion, symbolising death and new life in Christ."
+excerpt: "Christian baptism is a public expression of faith in Jesus. Discover what baptism means, why believers are baptised and how to take that step at Lifepoint Church."
 evergreen: true
 related:
   - /blog/how-to-become-a-christian/
@@ -16,40 +16,124 @@ related:
 ai: true
 ---
 
-Baptism is a physical, public expression of following Jesus. At Lifepoint, we baptise people by immersing them in water after they've personally chosen to trust Jesus. It's a picture of dying to our old life and being raised into new life with him.
+Baptism is the God-given way a believer publicly declares that their old life has died, their new life has begun, and their whole life now belongs to Jesus. At Lifepoint, we baptise people by immersing them in water after they've personally chosen to trust Jesus.
 
-It's one of the most joyful things we get to celebrate as a church.
+A while ago I was eating fish and chips down on the Redcliffe waterfront. Out in the water, a group from another church was getting baptised. I've baptised probably twenty people down there myself, but this time it was someone else's turn.
 
-## Where does baptism come from?
+Two people walked past me. One asked, "What is going on out there?" The other replied, "I think it's some cult thing."
 
-Jesus himself was baptised, and at the end of Matthew's Gospel he tells his followers to make disciples and baptise them (Matthew 28:18–20). In Acts, people respond to the message of Jesus and are baptised.
+And honestly, I get it. Baptism is one of the stranger parts of Christianity. A grown adult, fully clothed, gets dunked backwards underwater while a crowd of people watches.
 
-[Romans 6:1–4](https://www.bible.com/bible/111/ROM.6.NIV) connects baptism with Jesus' death and resurrection. When someone goes under the water and comes up again, it's a tangible picture of their union with Christ and their new life in him.
+So why would anyone do it?
 
-## Do I need to be baptised to make God love me?
+## What does the Bible say about baptism?
 
-No. We believe we're saved by God's grace through faith in Jesus. Baptism isn't a way of purchasing forgiveness or proving we're better than anyone else. It's an act of obedience and an expression of faith.
+In [Matthew 3](https://www.bible.com/bible/111/MAT.3.NIV), John the Baptist calls people to repent (to turn away from sin and towards God) and be baptised. Even Jesus is baptised, not because he has sin to repent of, but in obedience to his Father as he begins his public ministry.
 
-Different Christian traditions understand baptism differently, and there are thoughtful Christians on different sides of those conversations. As a Queensland Baptists church, we practise believer's baptism because we see it connected to a personal response to Jesus.
+At the end of Matthew's Gospel, Jesus tells his followers to make disciples and baptise them (Matthew 28:18–20). In [Acts 2:36–41](https://www.bible.com/bible/111/ACT.2.NIV), thousands respond to the message of Jesus by repenting and being baptised.
 
-## Why does a physical act matter?
+But there are three pictures that have helped me understand what's actually going on in the water.
 
-We live in a time when commitments can be quite abstract. We can identify with causes online without being particularly involved in them. Baptism is wonderfully concrete: your whole body goes into the water, and you come out of it before other people.
+## Baptism is a death
 
-Paul explains the symbolism in Romans 6:3–4. Baptism points to being united with Christ in his death and resurrection. It says something about the old life of independence from God and the new life of following Jesus.
+Read [Romans 6:1–7](https://www.bible.com/bible/111/ROM.6.NIV). Paul describes being baptised into the death of Jesus and being buried with him.
 
-In Acts 8, Philip explains the good news about Jesus to an Ethiopian official who then asks about being baptised. The response is not about qualifying through years of religious achievement. It's a response of faith.
+When we do a baptism, in one sense we're holding a funeral for the old person. Your whole body goes under the water. It's a picture of burial, of the old life that was running independently of God.
 
-At Lifepoint, our Baptist understanding is that baptism follows a person's own profession of faith. Other Christian traditions approach infant baptism differently, and we want to speak about those differences with respect.
+That doesn't mean you'll never struggle with sin again. Imagine graduating from school and hearing your old teacher tell you to tuck your shirt in. You might still jump to attention out of habit. But that teacher no longer has authority over you.
 
-If you're nervous about being in front of people, that's understandable. The focus is not how eloquently you tell your story or whether you're a particularly confident person. It's what Jesus has done for you and your desire to follow him.
+Sin may still be a familiar voice, but it no longer has the right to rule your life. In Jesus, you are free to live differently.
 
-## When am I ready?
+## Baptism is a birth
 
-If you've chosen to follow Jesus, you don't need to wait until you've answered every theological question or sorted out every area of your life. It's a wonderful next step to explore. A conversation with a pastor can help if you're unsure.
+The wonderful thing about a baptism is that we don't leave anyone underwater.
 
-At Lifepoint, our [baptism page](/baptism/) explains how to start that conversation. You can also read more about [what makes Lifepoint a Baptist church](/blog/is-lifepoint-a-baptist-church/).
+Romans 6 connects Jesus' resurrection with our new life. In [2 Corinthians 5:17](https://www.bible.com/bible/111/2CO.5.NIV), Paul describes the person who is in Christ as a new creation.
 
-If you're thinking about baptism but still have questions about faith, read [how to become a Christian](/blog/how-to-become-a-christian/) and [what is the gospel?](/blog/what-is-the-gospel/). The [next steps page](/next-steps/) will help you explore a conversation about baptism.
+The old you goes under the water. A new life is pictured as you come up.
+
+And here's something worth remembering if you're new to faith: newborns are not particularly competent. You're not expected to come out of the water knowing how to live a perfect Christian life. Growth takes time. Be gentle with yourself.
+
+Think of adoption. The child really belongs to a family from day one, even while they're still learning where the cutlery goes. In Christ, your new identity is a gift. Becoming more like him is the journey of a lifetime.
+
+That's why being part of [a church community](/blog/what-is-church/) and finding a [small group](/small-groups/) matters so much.
+
+## Baptism is a wedding
+
+The Bible repeatedly uses the picture of marriage to describe the relationship between God and his people (Hosea 2:19; Ephesians 5:25–27; Revelation 19:9).
+
+Baptism isn't literally a wedding, but it is a public declaration of a lifelong commitment. It's a way of saying, before your community, "I do. My life belongs to Jesus."
+
+Nobody gets married, wakes up the next day and says, "Right, back to my real life." This is the real life now.
+
+Following Jesus isn't about squeezing a little religion in around the edges of your existing plans. It's about building your life around him. And there is a community of people who are there to encourage you as you do that.
+
+A death, a birth and a wedding. That's why baptism means so much more than getting wet.
+
+## Does baptism save you?
+
+No. Jesus saves you. Water is water.
+
+In the New Testament, believing and being baptised were closely connected. People heard the good news, put their trust in Jesus and were baptised, often that very day. Baptism is the outward expression of what God has already done through faith, not a way of earning forgiveness.
+
+That doesn't make it unimportant. Jesus commanded his followers to be baptised. It's not a condition for earning salvation, but it is an important act of obedience.
+
+If you'd like to understand the difference, read [what is the gospel?](/blog/what-is-the-gospel/) and [how to become a Christian](/blog/how-to-become-a-christian/).
+
+## When should I get baptised?
+
+If you've put your trust in Jesus and decided to follow him, you don't need to wait until you've sorted your life out.
+
+You don't clean yourself up to get in the shower.
+
+In [Acts 8:26–39](https://www.bible.com/bible/111/ACT.8.NIV), Philip explains the good news about Jesus to an Ethiopian official. When they come to some water, the man asks what is stopping him from being baptised. He didn't wait until he had all the answers.
+
+Perhaps you've followed Jesus for years and somehow never been baptised. It's not too late, and it's not too weird.
+
+But if you're not sure you believe in Jesus, or you're still deciding whether you want to follow him, take your time. Nobody should ever pressure you into baptism. We'd love to keep talking with you, and [Alpha](/alpha/) is a great place to explore those questions.
+
+## Common questions about baptism
+
+### Do I need to be baptised to receive the Holy Spirit?
+
+No. In Acts 10:44–48, the Holy Spirit comes upon Cornelius and his household before they're baptised in water. In Acts 19:1–7, the Spirit comes upon people after they're baptised. God isn't running a fixed sequence.
+
+### Why do Christians get baptised by immersion?
+
+The word baptise carries the idea of dipping or immersing. Going under the water and coming up again is a powerful picture of burial and resurrection in Romans 6. That's why immersion is our practice at Lifepoint. We recognise that other Christian churches may baptise believers differently. The meaning of the act matters more than the quantity of water.
+
+### What if I was baptised as a baby?
+
+I was christened as a baby myself. At Lifepoint, we practise believer's baptism because we see repentance and a personal response of faith as central to baptism.
+
+If your parents chose to have you baptised as a baby, becoming baptised as a believer doesn't have to mean rejecting what they did. They wanted you to follow Jesus. Now you have the opportunity to say yes to him for yourself.
+
+We recognise that other Christian traditions understand infant baptism differently. You can read more about [why Lifepoint is a Baptist church](/blog/is-lifepoint-a-baptist-church/).
+
+### Can children be baptised?
+
+There isn't a particular age specified in Scripture. We want to know whether someone understands the good news of Jesus and can explain in their own words what they're declaring. If you're wondering about your child, let's have a conversation together.
+
+### Do I need to be baptised again?
+
+If you were baptised as a believer, even at another church, you don't ordinarily need to do it again. Your baptism belongs to Jesus, not a denomination. If you're genuinely unsure whether you understood or believed at the time, speak with one of our pastors.
+
+### Do I have to share my testimony in front of everyone?
+
+No. There is no verse in the Bible that says you have to speak into a microphone.
+
+We love hearing people's stories, but it's not a requirement. If you do want to share yours, three simple questions can help: How did you come to know Jesus? How has he changed your life? Why are you getting baptised? You can write it down or have someone read it for you.
+
+### What happens on the day of my baptism?
+
+We'll talk you through everything beforehand. Bring a towel, a change of clothes and dark clothing you don't mind getting wet. Someone will be in the water with you, you'll briefly go under and come back up, and we'll celebrate with you.
+
+## How can I get baptised at Lifepoint Church?
+
+If you've chosen to follow Jesus and haven't been baptised, I'd love you to consider what's stopping you.
+
+You don't need to be good enough. You don't need to have every question answered. And you don't have to do it on your own.
+
+Visit our [baptism page](/baptism/) to start a conversation with our team. If you're looking for a way to explore these questions in more depth, our [Christian Foundations](/christian-foundations/) course is a great place to start.
 
 Dan
