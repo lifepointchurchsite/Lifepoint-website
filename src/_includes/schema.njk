@@ -73,7 +73,8 @@
   "mainEntityOfPage": "{{ base }}{{ page.url }}",
   "headline": {{ title | dump | safe }},
   "description": {{ excerpt | dump | safe }},
-  "datePublished": "{{ page.date | isoDate }}",
+  "datePublished": "{% if publishedDate %}{{ publishedDate }}{% else %}{{ page.date | isoDate }}{% endif %}",
+  {% if modifiedDate %}"dateModified": "{{ modifiedDate }}",{% endif %}
   "inLanguage": "en-AU",
   {% if writer %}
   "author": {"@type":"Person","name":{{ writer.name | dump | safe }},"jobTitle":{{ writer.role | dump | safe }},"url":"{{ base }}/our-team/"},
@@ -85,3 +86,4 @@
 }
 </script>
 {% endif %}
+
