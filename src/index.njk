@@ -22,7 +22,7 @@ steps:
 {% import "macros.njk" as m with context %}
 
 <section class="hhero">
-  <video class="hhero__img" autoplay muted loop playsinline poster="{{ '/assets/img/home-hero-poster.jpg' | url }}"><source src="{{ '/assets/img/home-hero.mp4' | url }}" type="video/mp4"></video>
+  <video class="hhero__img" muted loop playsinline preload="none" aria-hidden="true" poster="{{ '/assets/img/responsive-home-hero-poster-1280.webp' | url }}" data-video-desktop="{{ '/assets/img/home-hero-optimized.mp4' | url }}" data-video-mobile="{{ '/assets/img/home-hero-mobile.mp4' | url }}"></video>
   <div class="hhero__inner">
     <h1 class="hhero__title">Welcome to Lifepoint <span class="script">your place to belong</span></h1>
     <div class="hhero__foot">
@@ -49,7 +49,7 @@ steps:
     </div>
     {% for p in collections.posts.slice(0, 3) %}
     <a class="latest-item" href="{{ p.url | url }}">
-      {% if p.data.img %}<span aria-hidden="true">{{ m.photo(p.data.img, "latest-photo", false, p.data.imgPos) }}</span>{% endif %}
+      {% if p.data.img %}<span aria-hidden="true">{{ m.photo(p.data.img, "latest-photo", false, p.data.imgPos, "(max-width: 760px) 95vw, 30vw") }}</span>{% endif %}
       <small>{{ p.data.label }}</small>
       <span>{{ p.data.title }}</span>
     </a>
@@ -67,7 +67,7 @@ steps:
   <ol class="steps steps--compact">
     {% for s in firstSunday %}
     <li class="step">
-      <div class="step__media">{{ m.photo(s.img, "step__img") }}<span class="step__num">0{{ loop.index }}</span></div>
+      <div class="step__media">{{ m.photo(s.img, "step__img", false, "", "(max-width: 640px) 46vw, 25vw") }}<span class="step__num">0{{ loop.index }}</span></div>
       <h3>{{ s.title }}</h3>
       <p>{{ s.text }}</p>
     </li>
@@ -93,7 +93,7 @@ steps:
     <p class="btns">{{ m.pill("Pre-register your kids", site.kidsRego, "dark") }}<a class="arrow-link" href="{{ '/kids/' | url }}">More about Kids <span aria-hidden="true">→</span></a></p>
   </div>
   <div class="kids__collage">
-    {% for i in ["sundays-kids-1", "sundays-kids-2", "sundays-kids-3"] %}{{ m.photo(i, "collage__img") }}{% endfor %}
+    {% for i in ["sundays-kids-1", "sundays-kids-2", "sundays-kids-3"] %}{{ m.photo(i, "collage__img", false, "", "(max-width: 899px) 95vw, 44vw" if loop.first else "(max-width: 899px) 46vw, 22vw") }}{% endfor %}
   </div>
 </section>
 
@@ -106,7 +106,12 @@ steps:
   <div class="vids">
     {% for v in videos %}
     <article class="vid">
-      <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/{{ v.video }}?rel=0" title="{{ v.title }}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+      <div class="embed">
+        <a class="video-facade" href="https://www.youtube.com/watch?v={{ v.video }}" data-video-id="{{ v.video }}" data-video-title="{{ v.title }}" aria-label="Play {{ v.title }}">
+          <img src="https://i.ytimg.com/vi/{{ v.video }}/hqdefault.jpg" alt="" loading="lazy" decoding="async">
+          <span class="video-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="34" height="34"><path fill="currentColor" d="M8 5v14l11-7z"/></svg></span>
+        </a>
+      </div>
       <h3>{{ v.title }}</h3>
       <p>{{ v.text }}</p>
     </article>
@@ -116,7 +121,7 @@ steps:
 </section>
 
 <section class="sec sec--linen hletter">
-  {{ m.photo("home-dan-steph", "hletter__img") }}
+  {{ m.photo("home-dan-steph", "hletter__img", false, "", "(max-width: 899px) 95vw, 480px") }}
   <p class="hletter__kicker">A welcome from our Senior Pastor</p>
   <h2>You're welcome in our family</h2>
   <p>Every person matters to God, and you're welcome here whatever your beliefs, doubts, past or problems. We'd love to meet you on Sunday.</p>
@@ -126,7 +131,7 @@ steps:
 
 <section class="sec sec--dark" id="new">
   <div class="plan plan--flip">
-    {{ m.photo("sundays-plan-visit", "plan__img") }}
+    {{ m.photo("sundays-plan-visit", "plan__img", false, "", "(max-width: 899px) 95vw, 50vw") }}
     <div>
       {{ m.eyebrow("New here?") }}
       <h2>Let's get to know each other.</h2>
@@ -144,7 +149,7 @@ steps:
   <div class="htiles htiles--scroll">
     {% for t in steps %}
     <article class="htile">
-      {{ m.photo(t.img, "htile__img") }}
+      {{ m.photo(t.img, "htile__img", false, "", "(max-width: 640px) 85vw, 33vw") }}
       <div class="htile__body">
         <h3>{{ t.title | safe }}</h3>
         <p>{{ t.text }}</p>
@@ -158,7 +163,7 @@ steps:
 {% include "embeds/home-events.html" %}
 
 <section class="hband">
-  {{ m.photo("home-see-you-sunday", "hband__img") }}
+  {{ m.photo("home-see-you-sunday", "hband__img", false, "", "100vw") }}
   <div class="hband__inner">
     <h2>See you Sunday?</h2>
     <p class="hband__note">No church experience required.</p>
