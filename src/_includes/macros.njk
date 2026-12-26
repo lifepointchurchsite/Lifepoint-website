@@ -1,8 +1,9 @@
 {# Photo from the images list. Falls back to a placeholder until a file is added. #}
-{% macro photo(key, cls="", eager=false, pos="") %}
+{% macro photo(key, cls="", eager=false, pos="", sizes="") %}
 {%- set p = images[key] -%}
 {%- if p and p.file -%}
-<img class="{{ cls }}" src="{{ ('/assets/img/' + p.file) | url }}" alt="{{ p.alt }}"{% if pos or p.pos %} style="object-position: {{ pos or p.pos }}"{% endif %}{% if not eager %} loading="lazy"{% endif %} decoding="async">
+{%- set variants = responsive[p.file].variants if sizes and responsive[p.file] else [] -%}
+<img class="{{ cls }}" src="{{ ('/assets/img/' + (variants[0].file if variants.length else p.file)) | url }}"{% if variants.length %} srcset="{% for variant in variants %}{{ ('/assets/img/' + variant.file) | url }} {{ variant.width }}w{% if not loop.last %}, {% endif %}{% endfor %}" sizes="{{ sizes }}"{% endif %} alt="{{ p.alt }}"{% if pos or p.pos %} style="object-position: {{ pos or p.pos }}"{% endif %}{% if not eager %} loading="lazy"{% endif %} decoding="async">
 {%- else -%}
 <div class="ph {{ cls }}" role="img" aria-label="{{ p.alt if p else key }}"><span>{{ p.alt if p else key }}</span></div>
 {%- endif -%}
