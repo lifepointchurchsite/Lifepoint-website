@@ -175,6 +175,10 @@
       "url": "/watch--listen/"
     },
     {
+      "label": "Big Questions",
+      "url": "/big-questions/"
+    },
+    {
       "label": "Blog",
       "url": "/blog/"
     },
@@ -289,6 +293,10 @@
         {
           "label": "Messages",
           "url": "/watch--listen/"
+        },
+        {
+          "label": "Big questions about faith",
+          "url": "/big-questions/"
         },
         {
           "label": "Blog",

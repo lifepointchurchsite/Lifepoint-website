@@ -1,0 +1,86 @@
+---
+layout: layouts/base.njk
+title: Big Questions About God, Life & Christian Faith | Lifepoint Church
+description: Explore honest answers to big questions about God, Jesus, the Bible, science, suffering, prayer and Christian life. Search articles from Dan Sweetman at Lifepoint Church, Moreton Bay.
+permalink: /big-questions/
+heroHeader: true
+ogImage: pg-alpha-07
+---
+{% import "macros.njk" as m with context %}
+<section class="hero hero--simple">
+  {{ m.photo("pg-alpha-07", "hero__img", true) }}
+  <div class="hero__inner">
+    <h1 class="hero__title">Big questions.</h1>
+    <div class="hero__foot"><p class="hero__intro">You don't need to have all the answers to start exploring faith.</p></div>
+  </div>
+</section>
+<section class="sec faith-library" aria-labelledby="library-title">
+  <div class="faith-intro">
+    <h2 id="library-title">What are you wondering about?</h2>
+    <p class="lede">Whether you're sceptical, curious or have been following Jesus for years, there's room for honest questions. Explore {{ collections.faithQuestions.length }} articles by <a href="{{ '/contributor/rev-dan-sweetman/' | url }}">Dan Sweetman</a>, Senior Pastor at Lifepoint Church. Start wherever you like.</p>
+    <p>Read at your own pace, or bring your questions to <a href="{{ '/alpha/' | url }}">Alpha</a>.</p>
+  </div>
+  <div class="faith-search" id="faith-controls" hidden>
+    <div><label for="question-search">Search questions</label><input id="question-search" type="search" placeholder="Try resurrection, prayer, science, doubt…" autocomplete="off"></div>
+    <div><label for="question-topic">Topic</label><select id="question-topic"><option value="">All topics</option>{% for category in faithTopics.categories %}<option value="{{ category }}">{{ category }}</option>{% endfor %}</select></div>
+  </div>
+  <p id="question-count" class="faith-count" role="status" aria-live="polite">{{ collections.faithQuestions.length }} questions</p>
+  <div id="question-results">
+    {% for category in faithTopics.categories %}
+    <section class="faith-group" data-group="{{ category }}" aria-label="{{ category }}">
+      <h3>{{ category }}</h3>
+      <ul class="faith-list">
+        {% for p in collections.faithQuestions %}
+          {% set topic = p.data.topic or faithTopics.bySlug[p.fileSlug] %}
+          {% if topic == category %}
+          <li class="faith-question" data-topic="{{ category }}">
+            <a href="{{ p.url | url }}">{{ p.data.title }} <span aria-hidden="true">→</span></a>
+            <p>{{ p.data.excerpt }}</p>
+          </li>
+          {% endif %}
+        {% endfor %}
+      </ul>
+    </section>
+    {% endfor %}
+  </div>
+  <p id="question-empty" hidden>No matching questions. Try a different word or choose another topic. You can also <a href="{{ '/connect/' | url }}">ask us directly</a>.</p>
+  <div class="faith-next">
+    <h2>Rather talk it through?</h2><p>Alpha is a free, relaxed space to explore questions about life, faith and Jesus with other people. Bring your questions or just come and listen.</p>
+    {{ m.pill("Explore Alpha", "/alpha/", "dark") }} <a class="arrow-link" href="{{ '/blog/' | url }}">Read the Lifepoint blog →</a>
+  </div>
+</section>
+<style>
+.faith-library{max-width:1160px;margin:auto}.faith-intro{max-width:760px;margin-bottom:2rem}.faith-intro a,.faith-question a,.faith-next a:not(.pill){color:#3d6270;text-decoration:underline;text-underline-offset:.2em}.faith-search{display:grid;grid-template-columns:2fr 1fr;gap:1rem;margin:1.5rem 0}.faith-search label{display:block;font-weight:700;margin-bottom:.45rem}.faith-search input,.faith-search select{width:100%;min-width:0;min-height:48px;padding:.7rem .85rem;background:white;color:#333;border:1px solid #71806d;border-radius:5px;font:inherit}.faith-search input:focus,.faith-search select:focus,.faith-question a:focus-visible{outline:3px solid #3d6270;outline-offset:3px}.faith-count{font-size:.95rem;color:#515151;margin-block:1rem}.faith-group{margin:2.3rem 0}.faith-group h3{font-size:clamp(1.4rem,2.5vw,2rem);margin:0 0 .8rem}.faith-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem}.faith-question{border:1px solid #d3d5cb;background:#fffdf7;padding:1.1rem 1.25rem;border-radius:6px}.faith-question a{display:block;font-weight:700;font-size:1.05rem;text-decoration:none}.faith-question a:hover{text-decoration:underline}.faith-question a span{white-space:nowrap}.faith-question p{margin:.6rem 0 0;line-height:1.5}.faith-next{border-top:1px solid #71806d;margin-top:2.5rem;padding-top:2rem;max-width:760px}.faith-next .arrow-link{margin-left:1rem}.faith-library [hidden]{display:none!important}@media(max-width:650px){.faith-search,.faith-list{grid-template-columns:1fr}.faith-next .arrow-link{display:block;margin:1rem 0 0}}
+</style>
+<script>
+(function(){
+  const controls=document.getElementById('faith-controls'),input=document.getElementById('question-search'),topic=document.getElementById('question-topic'),cards=Array.from(document.querySelectorAll('.faith-question')),groups=Array.from(document.querySelectorAll('.faith-group')),count=document.getElementById('question-count'),empty=document.getElementById('question-empty');
+  const clean=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+  const synonyms={resurrected:'resurrection',easter:'resurrection',atheism:'god',atheist:'god',christ:'jesus',depression:'suffering',afterlife:'death',evolutionary:'evolution',heaven:'die',forgiving:'forgive',baptise:'baptism',baptize:'baptism',churches:'church',scripture:'bible',scientific:'science',hypocrisy:'hypocrites',miracle:'miracles',salvation:'saved'};
+  const stem=s=>synonyms[s]||s.replace(/s$/,'');
+  const words=s=>clean(s).split(/\s+/).filter(w=>w&&!['a','an','the','is','are','do','does','did','can','i','to','of','about','and','what','how','why'].includes(w)).map(stem);
+  const index=cards.map(el=>({el,text:words(el.textContent+' '+el.dataset.topic).join(' ')}));
+  function filter(){
+    const terms=words(input.value),selected=topic.value;let visible=0;
+    index.forEach(({el,text})=>{const show=(!selected||el.dataset.topic===selected)&&terms.every(term=>text.includes(term));el.hidden=!show;if(show)visible++;});
+    groups.forEach(g=>g.hidden=!g.querySelector('.faith-question:not([hidden])'));
+    count.textContent=visible+' '+(visible===1?'question':'questions')+' found';empty.hidden=visible!==0;
+  }
+  controls.hidden=false;
+  const initial=new URLSearchParams(location.search);input.value=initial.get('q')||'';if(Array.from(topic.options).some(o=>o.value===initial.get('topic')))topic.value=initial.get('topic');
+  input.addEventListener('input',filter);topic.addEventListener('change',filter);filter();
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"CollectionPage",
+  "@id":"{{ site.url }}/big-questions/#collection",
+  "url":"{{ site.url }}/big-questions/",
+  "name":"Big Questions About God, Life & Christian Faith",
+  "description":{{ description | dump | safe }},
+  "inLanguage":"en-AU",
+  "publisher":{"@id":"{{ site.url }}/#church"},
+  "mainEntity":{"@type":"ItemList","numberOfItems":{{ collections.faithQuestions.length }},"itemListElement":[{% for p in collections.faithQuestions %}{"@type":"ListItem","position":{{ loop.index }},"url":"{{ site.url }}{{ p.url }}","name":{{ p.data.title | dump | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]}
+}
+</script>

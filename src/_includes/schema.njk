@@ -77,7 +77,7 @@
   {% if modifiedDate %}"dateModified": "{{ modifiedDate }}",{% endif %}
   "inLanguage": "en-AU",
   {% if writer %}
-  "author": {"@type":"Person","name":{{ writer.name | dump | safe }},"jobTitle":{{ writer.role | dump | safe }},"url":"{{ base }}/our-team/"},
+  "author": {"@type":"Person","name":{{ writer.name | dump | safe }},"jobTitle":{{ writer.role | dump | safe }},"url":"{{ base }}{% if author == 'dan' %}/contributor/rev-dan-sweetman/{% else %}/our-team/{% endif %}"},
   {% endif %}
   "publisher": {"@id":"{{ base }}/#church"},
   "isPartOf": {"@type":"Blog","@id":"{{ base }}/blog/#blog","name":"Lifepoint Blog","url":"{{ base }}/blog/"},

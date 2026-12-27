@@ -7,11 +7,11 @@ layout: layouts/base.njk
 <article class="post">
   <header class="post__head">
     <a class="post__back" href="{{ '/blog/' | url }}"><span aria-hidden="true">←</span> All posts</a>
-    <p class="post__meta"><a class="post__label" href="{{ '/blog/' | url }}?label={{ label | slugify }}">{{ label }}</a><span aria-hidden="true">·</span>{% if seriesDay %}<span>Day {{ seriesDay }} · Series date</span>{% endif %}<time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time></p>
+    <p class="post__meta"><a class="post__label" href="{% if label == 'Questions about faith' %}{{ '/big-questions/' | url }}{% else %}{{ '/blog/' | url }}?label={{ label | slugify }}{% endif %}">{{ label }}</a><span aria-hidden="true">·</span>{% if seriesDay %}<span>Day {{ seriesDay }} · Series date</span>{% endif %}<time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time></p>
     <h1>{{ title }}</h1>
     {% if series %}<p class="post__series">{{ series }}{% if passage %} · {{ passage }}{% endif %}</p>{% endif %}
     {% if a %}
-    <p class="post__author">{{ m.photo(a.img, "post__avatar") }}<span><strong><a href="{{ '/our-team/' | url }}">{{ a.name }}</a></strong>{{ a.role }}</span></p>
+    <p class="post__author">{{ m.photo(a.img, "post__avatar") }}<span><strong><a href="{% if author == 'dan' %}{{ '/contributor/rev-dan-sweetman/' | url }}{% else %}{{ '/our-team/' | url }}{% endif %}">{{ a.name }}</a></strong>{{ a.role }}</span></p>
     {% endif %}
     {% if hasQuestions %}
     <div class="post__jump"><a class="pill pill--dark pill--sm" href="#group-questions">Jump to group questions <span aria-hidden="true">↓</span></a></div>
@@ -36,6 +36,7 @@ layout: layouts/base.njk
   </div>
 
   <footer class="post__foot">
+    {% if label == "Questions about faith" %}<a class="arrow-link" href="{{ '/big-questions/' | url }}">Explore more big questions <span aria-hidden="true">→</span></a>{% endif %}
     <a class="arrow-link" href="{{ '/blog/' | url }}">All blog posts <span aria-hidden="true">→</span></a>
   </footer>
 </article>

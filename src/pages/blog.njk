@@ -17,6 +17,7 @@ ogImage: pg-youngadults-13
 </section>
 
 <section class="sec blog">
+  <p class="lede" style="max-width:760px;margin:0 auto 1.5rem;text-align:center">Exploring faith? <a href="{{ '/big-questions/' | url }}">Search our Big Questions library</a> by question or topic.</p>
   <div class="blog__filters" role="group" aria-label="Filter posts">
     <button type="button" class="blog__filter is-on" data-filter="all" aria-pressed="true">All</button>
     {% for l in labels %}<button type="button" class="blog__filter" data-filter="{{ l[0] | slugify }}" aria-pressed="false">{{ l[1] }}</button>{% endfor %}

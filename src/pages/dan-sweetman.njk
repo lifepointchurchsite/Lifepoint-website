@@ -1,0 +1,19 @@
+---
+layout: layouts/base.njk
+title: Dan Sweetman, Senior Pastor | Lifepoint Church Moreton Bay
+description: Meet Dan Sweetman, Senior Pastor of Lifepoint Church, and explore his articles about Jesus, Christian faith and everyday life.
+permalink: /contributor/rev-dan-sweetman/
+ogImage: staff-dan-solo
+---
+{% import "macros.njk" as m with context %}
+<section class="sec" style="max-width:850px;margin:auto;padding-top:5rem">
+  <div style="display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap">
+    {{ m.photo("staff-dan-solo", "post__avatar", true) }}
+    <div><h1>Dan Sweetman</h1><p>Senior Pastor, Lifepoint Church</p></div>
+  </div>
+  <p class="lede">Dan serves as Senior Pastor at Lifepoint Church in Moreton Bay, Queensland. Our mission is to see thousands of lives transformed by Jesus. Explore Dan's teaching and articles about faith, Scripture and everyday life.</p>
+  <p><a href="{{ '/our-team/' | url }}">Meet our team</a> · <a href="{{ '/watch--listen/' | url }}">Watch and listen</a> · <a href="{{ '/big-questions/' | url }}">Big questions about faith</a></p>
+  <h2>Articles by Dan</h2>
+  <ul>{% for p in collections.posts %}{% if p.data.author == "dan" %}<li style="margin:.6rem 0"><a href="{{ p.url | url }}">{{ p.data.title }}</a></li>{% endif %}{% endfor %}</ul>
+</section>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","@id":"{{ site.url }}/contributor/rev-dan-sweetman/#person","name":"Dan Sweetman","jobTitle":"Senior Pastor","worksFor":{"@id":"{{ site.url }}/#church"},"url":"{{ site.url }}/contributor/rev-dan-sweetman/","image":"{{ site.url }}/assets/img/{{ images['staff-dan-solo'].file }}"}}</script>

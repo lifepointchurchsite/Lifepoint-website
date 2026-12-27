@@ -30,6 +30,11 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addCollection("posts", (api) =>
     api.getFilteredByGlob("src/blog/*.md").sort((a, b) => b.date - a.date));
 
+  eleventyConfig.addCollection("faithQuestions", (api) =>
+    api.getFilteredByGlob("src/blog/*.md")
+      .filter((p) => p.data.label === "Questions about faith")
+      .sort((a, b) => a.data.title.localeCompare(b.data.title, "en-AU")));
+
   eleventyConfig.addFilter("withBg", (sections = []) => {
     let prevDark = false;
     let prevFade = false;
@@ -43,6 +48,12 @@ module.exports = function (eleventyConfig) {
       prevDark = bg === "dark";
       return { ...s, _bg: bg ? " sec--" + bg : "" };
     });
+  });
+
+  eleventyConfig.on("eleventy.after", ({ results, outputMode, runMode }) => {
+    if (outputMode === "fs" && runMode === "build") {
+      require("./tools/check_search_migration.cjs")(results, process.env.PATH_PREFIX || "/Lifepoint-website/");
+    }
   });
 
   return {
