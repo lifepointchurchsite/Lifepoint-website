@@ -2,7 +2,7 @@
 
 ## Published ChurchSuite forms
 
-The four forms below accept public responses. Unmatched contacts go to Pending for review. Check for duplicates before activating a contact, then check the response history for any actions that still need to run.
+The four forms below accept public responses. The visitor form, Connect card and contact form add unmatched contacts to Pending for review. Check for duplicates before activating a contact, then check the response history for any actions that still need to run.
 
 1. [I'm visiting](https://lifepointchurchrothwell.churchsuite.com/-/forms/de3jycdi) is linked from the I'm New page, both campus pages and Team Resources. The Connect team receives a notification so they can look out for visitors before Sunday. A planned visit does not record attendance.
 
@@ -14,7 +14,7 @@ The four forms below accept public responses. Unmatched contacts go to Pending f
 
 3. [Contact us](https://lifepointchurchrothwell.churchsuite.com/-/forms/g5zt79vv) handles messages from the Contact page. The office receives a notification.
 
-4. [Weekly email sign-up](https://lifepointchurchrothwell.churchsuite.com/-/forms/9bioxlod) is linked from the Contact page. The only form action adds Weekly Email Opt-in when the box is checked. No staff notification or welcome Flow is triggered.
+4. [Weekly email sign-up](https://lifepointchurchrothwell.churchsuite.com/-/forms/9bioxlod) is linked from the Contact page. The standalone sign-up adds unmatched subscribers as Active. The only form action adds Weekly Email Opt-in when the box is checked. No staff notification or welcome Flow is triggered.
 
 Keep using Weekly Mailout List for the weekly email. Its three qualifying tags are Sunday Adult, Lifepoint Online and Weekly Email Opt-in. Check communication preferences before sending. A subscription alone does not indicate attendance.
 
