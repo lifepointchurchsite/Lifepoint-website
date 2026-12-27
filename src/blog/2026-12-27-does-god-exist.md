@@ -2,7 +2,7 @@
 title: "Does God exist? Where can I begin looking?"
 date: 2026-12-01
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-27"
+modifiedDate: "2026-12-28"
 seriesDay: 1
 author: dan
 label: Questions about faith
@@ -47,6 +47,8 @@ The point is to consider the arguments together. A life-permitting cosmos, our s
 Imagine two people standing on the beach at Redcliffe watching the sun come up over the bay. One sees an extraordinary series of physical processes. The other sees those exact same processes and also sees a gift. They don't necessarily disagree about the science. They disagree about what sort of reality the science is describing.
 
 There's a similar question around justice. When we say exploitation is wrong, are we describing a preference, a social agreement, or something that would be true even if an entire society decided otherwise? Christianity offers an account of why human beings have dignity that doesn't depend on productivity, popularity or power: we're made in God's image (Genesis 1:26–27). There are serious alternative accounts of morality, of course. But it's worth asking which account best explains the convictions we actually live by.
+
+For more on the moral argument, read [what the Bible says about justice](/blog/what-does-the-bible-say-about-justice/). And for why faith and reason belong together, see [Is Christian faith reasonable?](/blog/is-christian-faith-reasonable/).
 
 The Christian invitation isn't to switch off your brain. It's to consider whether the world you already inhabit makes more sense if the God revealed in Jesus is real. If that possibility is true, it is far more than a philosophical curiosity.
 

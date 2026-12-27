@@ -2,7 +2,7 @@
 title: "Can I be a Christian and still have doubts?"
 date: 2026-12-08
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-27"
+modifiedDate: "2026-12-28"
 seriesDay: 8
 author: dan
 label: Questions about faith
@@ -43,6 +43,8 @@ And intellectual questions are not always the whole story. Someone who was hurt 
 We trust people on the basis of what we know about them, but trust doesn't require exhaustive knowledge. In a similar way, Christian faith isn't a demand to ignore the evidence or manufacture certainty. Jesus invited Thomas to examine the evidence for himself.
 
 If your objection is about miracles, ask whether you've ruled out the possibility of God acting before you've looked at the evidence. If it concerns church hurt, that's a different question altogether. Sometimes leaving an unsafe church is the right thing to do. These questions deserve different responses.
+
+For a fuller look at what biblical faith means, including Hebrews 11, see [Is Christian faith reasonable?](/blog/is-christian-faith-reasonable/).
 
 ## What should I do with my doubts?
 
