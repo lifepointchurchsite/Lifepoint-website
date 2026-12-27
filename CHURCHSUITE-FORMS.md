@@ -25,17 +25,16 @@ These live on The Church Co and stop working the day that account closes.
    Used on: Contact us ("Join the email list"). This is for people already coming, so it should not start the welcome flow.
    Fields: name, email, campus.
 
-5. **Join the prayer list** (currently lifepoint.org.au/form/prayer-request-form)
-   Used on: Prayer.
+Prayer points are included in the weekly email. Keep the separate ChurchSuite subscription form unpublished. The prayer request form stays available.
 
 ## Worth moving into ChurchSuite (they won't break)
 
 These run on Google Forms or ClickUp, so they keep working. Moving them would put everything in one place.
 
-6. **Caboolture West launch team** (Google Form). Used on: Caboolture West.
-7. **Building Fund / Community Hub pledge** (Google Form). Used on: Community Hub and Give.
-8. **Public prayer request** (ClickUp form). Used on: Prayer and Care.
-9. **Carols volunteer form** (ClickUp), if it's needed again next Christmas.
+5. **Caboolture West launch team** (Google Form). Used on: Caboolture West.
+6. **Building Fund / Community Hub pledge** (Google Form). Used on: Community Hub and Give.
+7. **Public prayer request** (ClickUp form). Used on: Prayer and Care.
+8. **Carols volunteer form** (ClickUp), if it's needed again next Christmas.
 
 The leaders page ClickUp forms (care request, reimbursement, announcements, sermon submission and the rest) are internal and can stay as they are.
 
