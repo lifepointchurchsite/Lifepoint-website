@@ -75,14 +75,14 @@ p { margin: 0 0 1em; }
 .menu[hidden] { display: none; }
 .menu ul { list-style: none; margin: 0; padding: 0; }
 .menu > nav > ul > li { border-bottom: 1px solid rgba(255,255,255,.15); }
-.menu a, .menu summary { display: block; padding: .6rem 0; font-family: var(--head); font-size: 1.25rem; line-height: 1.45; text-decoration: none; cursor: pointer; }
+.menu a, .menu summary { display: block; min-height: 56px; padding: .75rem 0; font-family: var(--head); font-size: 1.5rem; font-weight: 500; line-height: 1.35; text-decoration: none; cursor: pointer; }
 .menu a:hover, .menu summary:hover { text-decoration: underline; text-underline-offset: .2em; }
 .menu a:focus-visible, .menu summary:focus-visible, .hdr__burger:focus-visible { outline: 2px solid white; outline-offset: 3px; }
 .menu summary::-webkit-details-marker { display: none; }
 .menu summary { list-style: none; }
 .menu summary::after { content: "+"; float: right; }
 .menu details[open] summary::after { content: "–"; }
-.menu details ul a { font-size: 1.05rem; padding: .55rem 0 .55rem 1rem; opacity: .9; }
+.menu details ul a { min-height: 48px; font-size: 1.2rem; font-weight: 400; padding: .7rem 0 .7rem 1rem; opacity: .95; }
 .menu details ul { padding-bottom: .5rem; }
 body.menu-open { overflow: hidden; }
 body.menu-open .hdr { position: fixed; inset: 0 0 auto 0; z-index: 40; background: var(--charcoal); }
@@ -91,8 +91,8 @@ body.menu-open .hdr__burger span:last-child { transform: translateY(-4.5px) rota
 @media (min-width: 720px) {
   .menu { padding: 1.25rem 2rem 2rem; }
   .menu > nav > ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem; align-items: start; }
-  .menu a, .menu summary { font-size: 1.4rem; }
-  .menu details ul a { font-size: 1.1rem; }
+  .menu a, .menu summary { font-size: 1.65rem; }
+  .menu details ul a { font-size: 1.3rem; }
 }
 .blog__questions { background: var(--linen); border-radius: var(--radius); padding: 1.4rem; margin-bottom: 1.75rem; display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; justify-content: space-between; }
 .blog__questions > div { flex: 1 1 250px; }
