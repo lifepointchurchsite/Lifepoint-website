@@ -55,10 +55,6 @@
     {
       "label": "Events",
       "url": "/events/"
-    },
-    {
-      "label": "Join a Team",
-      "url": "/teams/"
     }
   ],
   "menu": [
@@ -157,6 +153,10 @@
           "url": "/next-steps/"
         },
         {
+          "label": "Big Questions",
+          "url": "/big-questions/"
+        },
+        {
           "label": "Christian Foundations",
           "url": "/christian-foundations/"
         },
@@ -171,16 +171,18 @@
       ]
     },
     {
-      "label": "Messages",
-      "url": "/watch--listen/"
-    },
-    {
-      "label": "Big Questions",
-      "url": "/big-questions/"
-    },
-    {
-      "label": "Blog",
-      "url": "/blog/"
+      "label": "Resources",
+      "url": "/blog/",
+      "children": [
+        {
+          "label": "Messages",
+          "url": "/watch--listen/"
+        },
+        {
+          "label": "Blog",
+          "url": "/blog/"
+        }
+      ]
     },
     {
       "label": "Events",

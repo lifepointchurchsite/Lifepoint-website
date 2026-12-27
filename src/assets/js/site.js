@@ -10,7 +10,33 @@
   }
   var burger = document.querySelector(".hdr__burger");
   var menu = document.getElementById("menu");
-  if (burger && menu) toggle(burger, menu, "menu-open");
+  if (burger && menu) {
+    var header = burger.closest(".hdr");
+    var groups = Array.from(menu.querySelectorAll("details"));
+    function syncMenuTop() { menu.style.setProperty("--menu-top", Math.ceil(header.getBoundingClientRect().height) + "px"); }
+    if ("ResizeObserver" in window) new ResizeObserver(syncMenuTop).observe(header);
+    else window.addEventListener("resize", syncMenuTop);
+    burger.addEventListener("click", function () {
+      var open = burger.getAttribute("aria-expanded") !== "true";
+      burger.setAttribute("aria-expanded", String(open));
+      burger.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+      document.body.classList.toggle("menu-open", open);
+      menu.hidden = !open;
+      if (open) {
+        syncMenuTop();
+        menu.scrollTop = 0;
+      } else {
+        groups.forEach(function (group) { group.open = false; });
+        burger.focus();
+      }
+    });
+    // Keep the accordion compact on browsers without exclusive details support.
+    groups.forEach(function (group) {
+      group.addEventListener("toggle", function () {
+        if (group.open) groups.forEach(function (other) { if (other !== group) other.open = false; });
+      });
+    });
+  }
   var helpBtn = document.querySelector(".help__btn");
   var help = document.getElementById("help");
   if (helpBtn && help) toggle(helpBtn, help);

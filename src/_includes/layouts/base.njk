@@ -54,7 +54,7 @@
         {% for item in site.menu %}
         <li>
           {% if item.children %}
-          <details>
+          <details name="main-navigation">
             <summary>{{ item.label }}</summary>
             <ul>{% for c in item.children %}<li><a href="{{ c.url | url }}">{{ c.label }}</a></li>{% endfor %}</ul>
           </details>
