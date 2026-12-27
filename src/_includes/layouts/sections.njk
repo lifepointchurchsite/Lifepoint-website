@@ -158,7 +158,8 @@ layout: layouts/base.njk
 </section>
 
 {% elif s.type == "gallery" %}
-<section class="sec{{ bg }}">
+<section class="sec{{ bg }}"{% if s.id %} id="{{ s.id }}"{% endif %}>
+  {% if s.heading or s.eyebrow %}<div class="centre-head">{{ head(s) }}{% if s.intro %}<p class="lede">{{ s.intro | safe }}</p>{% endif %}</div>{% endif %}
   <div class="livegallery__grid livegallery__grid--even">{% for i in s.imgs %}{{ m.photo(i, "") }}{% endfor %}</div>
 </section>
 

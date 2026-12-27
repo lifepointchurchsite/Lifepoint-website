@@ -94,10 +94,6 @@ body.menu-open .hdr__burger span:last-child { transform: translateY(-4.5px) rota
   .menu a, .menu summary { font-size: 1.65rem; }
   .menu details ul a { font-size: 1.3rem; }
 }
-.blog__questions { background: var(--linen); border-radius: var(--radius); padding: 1.4rem; margin-bottom: 1.75rem; display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; justify-content: space-between; }
-.blog__questions > div { flex: 1 1 250px; }
-.blog__questions h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin: 0 0 .35rem; }
-.blog__questions p { margin: 0; }
 
 /* Sections */
 .sec { padding: 4.5rem 1.25rem; }
@@ -1231,3 +1227,12 @@ html:not(.launched) .post-launch { display: none !important; }
 .video-facade__play { position: relative; display: grid; place-items: center; width: 72px; height: 50px; border-radius: 12px; background: #f03; box-shadow: 0 2px 12px #0006; }
 .video-facade:focus-visible { outline: 3px solid #fff; outline-offset: -4px; }
 .video-facade:hover .video-facade__play { background: #c00; }
+
+/* Blog library link and visitor photo gallery. */
+.sec.blog { padding-top: 2rem; }
+.blog__questions { text-align: center; margin: 0 auto .75rem; }
+.blog__questions a { display: inline-flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: .45rem; min-height: 44px; color: var(--white); font-family: var(--head); font-weight: 700; font-size: 1.25rem; line-height: 1.35; text-decoration: underline; text-underline-offset: .2em; }
+.blog__questions a:hover { text-decoration-thickness: 2px; }
+.blog__questions a:focus-visible { outline: 2px solid var(--white); outline-offset: 4px; border-radius: 3px; }
+#welcome-gallery .livegallery__grid img:first-child { object-position: center top; }
+@media (min-width: 768px) { .sec.blog { padding-top: 2.5rem; } }
