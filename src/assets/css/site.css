@@ -1236,3 +1236,11 @@ html:not(.launched) .post-launch { display: none !important; }
 .blog__questions a:focus-visible { outline: 2px solid var(--white); outline-offset: 4px; border-radius: 3px; }
 #welcome-gallery .livegallery__grid img:first-child { object-position: center top; }
 @media (min-width: 768px) { .sec.blog { padding-top: 2.5rem; } }
+
+/* Compact social links on the Contact Us page. */
+.social-links .centre-head { margin-bottom: 1.5rem; }
+.social-links__buttons { list-style: none; padding: 0; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; }
+.social-links__buttons a { display: inline-flex; align-items: center; justify-content: center; gap: .65rem; padding: .85rem 1.3rem; min-height: 52px; border: 1.5px solid rgba(255,255,255,.75); border-radius: 999px; color: var(--white); font-family: var(--head); font-size: 1.05rem; font-weight: 500; text-decoration: none; transition: background .15s, color .15s; }
+.social-links__buttons svg { flex: none; }
+.social-links__buttons a:hover { background: var(--linen); color: var(--charcoal); }
+.social-links__buttons a:focus-visible { outline: 2px solid var(--white); outline-offset: 4px; }
