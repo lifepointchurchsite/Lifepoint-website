@@ -57,7 +57,7 @@ ogImage: pg-alpha-07
   const controls=document.getElementById('faith-controls'),input=document.getElementById('question-search'),topic=document.getElementById('question-topic'),cards=Array.from(document.querySelectorAll('.faith-question')),groups=Array.from(document.querySelectorAll('.faith-group')),count=document.getElementById('question-count'),empty=document.getElementById('question-empty');
   const clean=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
   const synonyms={resurrected:'resurrection',easter:'resurrection',atheism:'god',atheist:'god',christ:'jesus',depression:'suffering',afterlife:'death',evolutionary:'evolution',heaven:'die',forgiving:'forgive',baptise:'baptism',baptize:'baptism',churches:'church',scripture:'bible',scientific:'science',hypocrisy:'hypocrites',miracle:'miracles',salvation:'saved'};
-  const stem=s=>synonyms[s]||s.replace(/s$/,'');
+  const stem=s=>(synonyms[s]||s).replace(/s$/,'');
   const words=s=>clean(s).split(/\s+/).filter(w=>w&&!['a','an','the','is','are','do','does','did','can','i','to','of','about','and','what','how','why'].includes(w)).map(stem);
   const index=cards.map(el=>({el,text:words(el.textContent+' '+el.dataset.topic).join(' ')}));
   function filter(){
