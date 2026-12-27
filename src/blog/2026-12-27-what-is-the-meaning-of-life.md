@@ -2,7 +2,7 @@
 title: "What is the meaning of life? A Christian perspective"
 date: 2026-12-02
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-27"
+modifiedDate: "2026-12-28"
 seriesDay: 2
 author: dan
 label: Questions about faith
@@ -39,6 +39,8 @@ In [Ecclesiastes 2–3](https://www.bible.com/bible/111/ECC.2.NIV), the biblical
 Augustine gave this restlessness a name: “our hearts are restless until they rest in You.” That observation is as relevant in the age of the smartphone as it was in his own time.
 
 Imagine measuring a year not by how impressive your life looked, but by how deeply you loved, how faithfully you served and how much of yourself you entrusted to God. That's a different kind of freedom.
+
+If life is going pretty well and you still feel restless, you might be asking a slightly different question. [Why am I never satisfied?](/blog/why-am-i-never-satisfied/)
 
 ## Is meaning something we invent or discover?
 
