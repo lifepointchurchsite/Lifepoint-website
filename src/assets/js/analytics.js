@@ -24,7 +24,7 @@
     try { url = new URL(a.href, location.href); } catch { return; }
     const path = url.pathname.replace(/\/$/, '');
     let name;
-    if (a.dataset.action === 'visit' || (url.origin === 'https://www.lifepoint.org.au' && path === '/form/visit')) {
+    if (a.dataset.action === 'visit' || (url.origin === 'https://lifepointchurchrothwell.churchsuite.com' && path === '/-/forms/de3jycdi')) {
       name = 'plan_visit_click';
     } else if (['maps.app.goo.gl', 'maps.apple.com', 'maps.google.com'].includes(url.hostname)) {
       name = 'directions_click';

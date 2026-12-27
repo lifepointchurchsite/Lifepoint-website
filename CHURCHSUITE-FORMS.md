@@ -1,29 +1,22 @@
-# Forms to build in ChurchSuite
+# Lifepoint website forms
 
-These are the forms the new site still borrows from somewhere else. Build each in ChurchSuite, send Claude the new link, and Claude will swap it in across every page that uses it.
+## Published ChurchSuite forms
 
-## Must build before the domain moves
+The four forms below accept public responses. Unmatched contacts go to Pending for review. Check for duplicates before activating a contact, then check the response history for any actions that still need to run.
 
-These live on The Church Co and stop working the day that account closes.
+1. [I'm visiting](https://lifepointchurchrothwell.churchsuite.com/-/forms/de3jycdi) is linked from the I'm New page, both campus pages and Team Resources. The Connect team receives a notification so they can look out for visitors before Sunday. A planned visit does not record attendance.
 
-1. **I'm visiting** (currently lifepoint.org.au/form/visit)
-   For people planning their first Sunday. Used on: the /new/ page ("Let us know you're coming") and the Rothwell and Caboolture West pages (site.json `planVisit`).
-   Fields: first and last name, email, mobile (optional), campus and service, which Sunday (optional), who's coming (just me / with adults / family with kids), kids' ages, anything we should know.
-   In ChurchSuite: notify that campus's welcome team before the Sunday, and send a "see you Sunday" email with what to expect.
+2. [Connect card](https://lifepointchurchrothwell.churchsuite.com/-/forms/jtxkduse) is linked from I'm New and Team Resources. Use this link for the printed card's QR code. The Connect team receives a notification for each card. Each selection has its own action.
+   - New to Lifepoint starts New Person and records the Connected key date.
+   - Baptism, small groups and serving start Baptism, Small Group Interest and Join Team Lifepoint Interest respectively.
+   - Exploring Christianity adds Alpha Potentials.
+   - Requesting the weekly email adds Weekly Email Opt-in.
 
-2. **Connect card** (the online version of the printed connect card; old version on lifepoint.org.au/connect)
-   For people who've been on a Sunday, and for regulars taking a next step. Used on: the /new/ page ("Fill in a connect card") and the QR code on the printed card. The welcome team also uses it to type in paper cards from the Giving Box, so the online form must match the printed card exactly: same fields, same order, same wording.
-   Fields (in card order): first name, last name, mobile, email, campus and service (Rothwell 8.30am / 10am / 5pm, Caboolture West 9.30am), "I'm new to Lifepoint" tick box, then next steps (tick any): I want to be baptised, I am exploring Christianity, I would like to join a small group, I would like to join a serving team. Optional: prayer request or anything else.
-   In ChurchSuite: "I'm new" ticked starts the welcome flow (a text from the welcome team within a few days, a few short emails over the first month, then help to find a group, team or next step: the /new/ page promises exactly this). Each next-step tick notifies the right leader. Everyone goes on the weekly email list.
-   Changes suggested for the printed card so it matches: add the "I'm new to Lifepoint" tick box, swap AM/PM for campus and service, change "Tick one" to "Tick any", reframe the front from "Join our list" to something like "New here? Let's get to know you", and say what happens next. Point the card's QR code straight at the online form.
+3. [Contact us](https://lifepointchurchrothwell.churchsuite.com/-/forms/g5zt79vv) handles messages from the Contact page. The office receives a notification.
 
-3. **Contact us / leave a message** (currently lifepoint.org.au/form/contact)
-   Used on: Contact us (/connect/). Also the follow-up form for life coaching and financial mentoring on the Care page, and "Ask a question" on Give.
-   Fields on the old form: full name, email, mobile, message.
+4. [Weekly email sign-up](https://lifepointchurchrothwell.churchsuite.com/-/forms/9bioxlod) is linked from the Contact page. The required opt-in adds Weekly Email Opt-in and notifies Jem for review. It does not start the welcome Flow.
 
-4. **Weekly email sign-up**
-   Used on: Contact us ("Join the email list"). This is for people already coming, so it should not start the welcome flow.
-   Fields: name, email, campus.
+Keep using Weekly Mailout List for the weekly email. Its three qualifying tags are Sunday Adult, Lifepoint Online and Weekly Email Opt-in. Check communication preferences before sending. A subscription alone does not indicate attendance.
 
 Prayer points are included in the weekly email. Keep the separate ChurchSuite subscription form unpublished. The prayer request form stays available.
 
