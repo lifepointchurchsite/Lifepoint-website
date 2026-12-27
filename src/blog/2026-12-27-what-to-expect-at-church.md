@@ -22,9 +22,35 @@ If you've never been to church, you're very welcome at Lifepoint. You don't need
 
 ## What happens in a Sunday service?
 
-At our Rothwell gatherings, we normally sing together, pray and hear a message from the Bible. The service typically lasts about 65 minutes. You're welcome to join in or simply listen. We explain what's happening, and nobody expects visitors to know all the songs.
+At Lifepoint, our regular Rothwell Sunday services typically last about 65 minutes. Every week is a little different, but here's what usually happens, in order.
 
-Wear whatever you'd normally feel comfortable wearing. Arriving about ten minutes beforehand gives you time to find your way and say hello. If you've got kids, our team can help with check-in and show you where to collect them afterwards. We also love a chat over coffee.
+### 1. We start with two songs
+
+We'll invite everyone to stand and sing together. The words are on the screen, so you don't need to know the songs beforehand. And if you'd rather just listen, that's completely fine. You don't have to sing.
+
+### 2. Prayer and church news
+
+One of our leaders will pray, then we'll share some church news about ways to connect with people and go deeper in faith and community. Sometimes we'll also take a moment to pray for specific things happening in our local community or around the world.
+
+### 3. A quick chat time
+
+We pause for about a minute so you can say hello to the people standing around you. It's just a relaxed chance to meet someone or introduce yourself.
+
+### 4. A 25-minute message from the Bible
+
+Then we'll sit down and hear a sermon, which is a relevant biblical message about what God is saying in Scripture and how it relates to our lives right now. Our aim is to make the Bible understandable and helpful, whether you've been following Jesus for years or you're hearing about him for the first time.
+
+### 5. Reflection, songs and an opportunity for prayer
+
+We'll finish with some time to reflect on what we've heard and usually another couple of songs. If you'd like someone to pray for you, there'll be an opportunity to come down the front of the church and receive prayer. There's no pressure to do that.
+
+### 6. Staying around afterwards
+
+Once the service finishes, people usually hang around and chat. At our morning services, there's coffee and tea. You're very welcome to stay, meet someone and make yourself at home.
+
+## What should I wear and when should I arrive?
+
+Wear whatever you'd normally feel comfortable wearing. Arriving about ten minutes beforehand gives you time to find your way and say hello. If you've got kids, our team can help with check-in and show you where to collect them afterwards.
 
 ## What if I don't know the rules?
 
