@@ -2,7 +2,7 @@
 title: "What happens when we die? The Christian hope after death"
 date: 2026-12-10
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-27"
+modifiedDate: "2026-12-28"
 seriesDay: 10
 author: dan
 label: Questions about faith
@@ -20,19 +20,21 @@ At some point, every one of us has to reckon with the fact that life doesn't go 
 
 Christianity teaches that death isn't the end. The central Christian hope is resurrection: because Jesus was raised from the dead, those who belong to him have hope of eternal life with God. The Bible also teaches that God will judge human lives justly.
 
-## More than floating around on a cloud
+## Are we asking two different questions?
 
-Our popular pictures of heaven don't always capture the Bible's promise. In [1 Corinthians 15](https://www.bible.com/bible/111/1CO.15.NIV), Paul writes at length about the resurrection of the body. He's responding to people in Corinth who struggled to believe in resurrection at all. He connects our hope directly to Jesus rising from the dead.
+Where will I be the day after I die? And where will I spend eternity?
 
-Revelation 21 describes God dwelling with his people in a renewed creation where death, grief and pain are no more. It's a picture of the restoration of what has been broken, with God himself at the centre.
+I reckon a lot of the confusion about heaven comes from assuming the answer to those two questions has to be identical.
 
-There are details about the timing and experience of life after death which Christians interpret differently. We shouldn't pretend that Scripture answers every speculative question. But its central hope is extraordinarily clear.
+When the man dying alongside Jesus asks to be remembered, Jesus promises him that very day he’ll be with him in paradise (Luke 23:39–43). Paul looks forward to departing and being with Christ in Philippians 1:21–23. If you’re sitting beside somebody you love who’s dying, hang onto those two words. *With Christ.*
 
-## Resurrection changes what hope means
+But there’s another day Paul’s looking forward to as well. In [1 Corinthians 15](https://www.bible.com/bible/111/1CO.15.NIV) the dead are raised and our perishable bodies are transformed. And watch which way the traffic goes at the end of the Bible. In Revelation 21 the holy city comes down from heaven to earth. God comes to live with his people.
 
-Much of our popular imagery about the afterlife is more indebted to cartoons than to Scripture. Paul calls death an enemy in 1 Corinthians 15:26, not a friend that liberates us from being human. Jesus also weeps at Lazarus' tomb (John 11:35). Death is a profound rupture.
+## What if you’d quite like a better earth?
 
-The New Testament does speak of being with Christ after death (Philippians 1:21–23). But it also points beyond that to bodily resurrection and a renewed creation. The final vision is God's home among humanity, not humanity abandoning the earth forever.
+Perhaps heaven’s never sounded particularly attractive to you because you actually like walking along the waterfront, sharing a meal and [being with your family](/blog/will-i-see-my-family-again-in-heaven/). You’d just love to do it without cancer, funerals and the empty chair at the table.
+
+I reckon you’re a lot closer to the biblical picture than you might think.
 
 That means God cares about your whole life. The body that gets older, the garden you tend, the work you do, the people you love: creation is important to him. And the promise is not that these things can never be lost in the present. It's that death will not finally have the last word.
 

@@ -2,7 +2,7 @@
 title: "Why doesn't God answer my prayers?"
 date: 2026-12-13
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-27"
+modifiedDate: "2026-12-28"
 seriesDay: 13
 author: dan
 label: Questions about faith
@@ -24,7 +24,17 @@ The Bible makes room for people who love God and don't understand his timing. Ch
 
 In [Matthew 26:36–46](https://www.bible.com/bible/111/MAT.26.NIV), on the night before his crucifixion, Jesus asks his Father if the suffering ahead can be taken away. Yet he entrusts himself to his Father's will. His prayer is full of anguish and trust at the same time.
 
-Paul describes asking repeatedly for a painful struggle to be removed in 2 Corinthians 12:7–10. Instead of the removal he wanted, he receives a promise of grace in weakness. That doesn't give us a formula for explaining somebody else's experience. It tells us that a faithful person can pray earnestly and still live with unanswered questions.
+## How many times would you pray before you gave up?
+
+In 2 Corinthians 12:7–10 Paul tells us he pleaded with Jesus three times to take away something he calls a thorn in his flesh. I’m glad he tells us how many times. Apparently going back and asking again was an option even for an apostle.
+
+What did Paul want? The thorn gone. What did Jesus promise? Enough grace for Paul to live with it.
+
+I think we can rush past the distance between those two things. Imagine going home after praying with someone and having to say, “It still hurts.” If I’m the bloke who prayed with you, I might be tempted to offer you a theory about why. It’d make *me* feel a lot better.
+
+What if I asked you how you slept instead? What if I came back tomorrow?
+
+Paul eventually found words to describe [what Jesus was doing in his weakness](/blog/why-does-god-allow-weakness/). They’re his words to tell his story. You don’t have to be ready to say them about yours.
 
 ## What do we mean when we say a prayer wasn't answered?
 

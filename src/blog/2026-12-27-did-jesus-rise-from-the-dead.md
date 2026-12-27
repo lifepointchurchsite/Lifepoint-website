@@ -2,7 +2,7 @@
 title: "Did Jesus really rise from the dead?"
 date: 2026-12-27
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-27"
+modifiedDate: "2026-12-28"
 author: dan
 label: Questions about faith
 topic: "Jesus & the gospel"
@@ -28,6 +28,18 @@ The Gospel accounts report an empty tomb and encounters with Jesus, including wo
 ## Could there be another explanation?
 
 Perhaps Jesus survived crucifixion, perhaps somebody removed his body, or perhaps grieving disciples misinterpreted experiences. Each proposal needs to account for the full pattern of testimony, not just one part. The disciples' sincerity alone doesn't prove their claim, and historians debate the empty tomb. The question is which account makes the most sense of the evidence together.
+
+## What would count as a resurrection?
+
+I remember seeing my grandfather Jack Sweetman in hospital after a stroke. This strong, capable man I’d gone to so often for advice was trying to get himself off the bed and couldn’t. The doctor told us there was nothing more they could do. He died a few days later.
+
+I could tell you Jack lives on in the advice he gave me. That’s true. I could tell you that there are moments when I’m very aware of what he would have said to me. Also true.
+
+Neither of those things would lead me to tell you his grave was empty.
+
+That’s why I find the end of Luke’s Gospel so interesting. The disciples themselves think they’re seeing a spirit. Jesus invites them to look at his hands and feet. Then he asks if they’ve got anything to eat. Somebody hands him a piece of fish (Luke 24:36–43).
+
+You can question whether Luke’s account is reliable. But it’s worth being clear about what he’s asking you to believe. He’s put a piece of fish in the story to help you see the difference between a memory and a person.
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 title: "Why did Jesus have to die on the cross?"
 date: 2026-12-27
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-27"
+modifiedDate: "2026-12-28"
 author: dan
 label: Questions about faith
 topic: "Jesus & the gospel"
@@ -28,6 +28,20 @@ On the cross, Christians believe that God in Christ takes upon himself the cost 
 The New Testament uses a range of images. Jesus bears our sin (1 Peter 2:24). He reconciles us to God (2 Corinthians 5:19). He defeats the powers of evil (Colossians 2:15). He gives his life as a ransom (Mark 10:45).
 
 These images belong together. The cross is about forgiveness, justice, liberation, victory and restored relationship. It sits at the heart of God's larger purpose of defeating evil and making his creation whole.
+
+## Three words that change what I do tomorrow
+
+My kids came out to unpack the dishwasher the other day and discovered I’d already got up and done it. What a wonderful day in the Sweetman household.
+
+What can you contribute to a job that’s already finished? You could get all the plates out of the cupboard, put them back in the dishwasher and unpack it again. Which would be a fairly strange way of saying thank you.
+
+In [John 19:28–30](https://www.bible.com/bible/111/JHN.19.NIV), just before he dies, Jesus says, “It is finished.”
+
+I wonder how often I spend Monday morning putting the plates back in. I’ve stuffed up, so I’d better do a few extra good things, pray a bit longer, make sure God knows how terrible I feel. Maybe then we’ll be square.
+
+If I’ve hurt you, I absolutely need to come and put things right with you. But I can do that for your sake now. I don’t need to use my apology to negotiate a discount on a debt Jesus has already paid.
+
+That’s the freedom of [grace](/blog/what-is-grace/).
 
 ## God wants to be with us
 

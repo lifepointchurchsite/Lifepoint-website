@@ -2,7 +2,7 @@
 title: "How do I pray if I've never prayed before?"
 date: 2026-12-12
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-27"
+modifiedDate: "2026-12-28"
 seriesDay: 12
 author: dan
 label: Questions about faith
@@ -25,6 +25,20 @@ I wonder how many people never try praying because they imagine God expects a sp
 In [Matthew 6:5–13](https://www.bible.com/bible/111/MAT.6.NIV), Jesus teaches his disciples what we call the Lord's Prayer. He begins with God as Father. Then he teaches them to honour God's name, seek his kingdom, ask for daily needs, ask for forgiveness and seek protection from temptation.
 
 Notice how wonderfully ordinary some of those things are. Bread. Relationships. The stuff we're struggling with. God doesn't ask us to leave our real life outside when we pray.
+
+## Who do you go to when you want something?
+
+My kids are very smart. They know exactly which parent to approach to maximise their chances of getting a yes.
+
+In our family I’m the pushover.
+
+Sometimes I wonder if we approach prayer like that. Which words do I need to use? Should I get the pastor to pray? Does he have a better strike rate?
+
+When Jesus tells us to ask, seek and knock in Matthew 7:7–11, he takes us straight into a family kitchen. Your child asks you for bread. Are you going to hand them a rock? Then he makes a fairly unflattering assessment of our parenting compared with the generosity of our Father.
+
+So here’s an experiment. Before you launch into the list, say “Father” and stop for a moment. Let it sink in that Jesus has invited you to address God the way he does.
+
+Then ask for the thing you actually want. You can [listen for his voice](/blog/how-do-i-know-if-god-is-speaking-to-me/) without pretending you’re certain what he’ll say.
 
 ## Prayer isn't a productivity technique
 

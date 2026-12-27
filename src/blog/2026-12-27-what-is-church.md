@@ -2,7 +2,7 @@
 title: "What is church, and why do Christians go?"
 date: 2026-12-16
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-27"
+modifiedDate: "2026-12-28"
 seriesDay: 16
 author: dan
 label: Questions about faith
@@ -32,7 +32,17 @@ A Sunday gathering gives us space to remember who God is and who we are, with ot
 
 A lot of our lives are organised around consuming experiences: choose the service that suits us, rate it, and replace it when a better option arrives. You can approach church that way too, but you'll miss a significant part of what Jesus intended.
 
-In Acts 2:42–47, the early church devoted itself to teaching, shared meals, prayer and generous care for one another. They didn't just listen to the apostles and go home to separate lives. The Spirit was forming a community across differences in background and wealth.
+## What did the first Christians actually do?
+
+Luke gives us four things they devoted themselves to in Acts 2:42. The apostles’ teaching, fellowship, breaking bread and prayer. I reckon it’s worth reading the next five verses before we decide what those words mean.
+
+Take fellowship. If I told you we were having fellowship after church you’d probably expect a cup of tea and a biscuit. In Jerusalem somebody’s selling property because somebody else in the church can’t make ends meet. That’s a fairly expensive morning tea.
+
+They’re learning together from people who’d been with Jesus. They’re in each other’s homes eating together. They’re praying together. They know enough about each other’s lives to know who needs help.
+
+Here’s a question I find challenging. If I was in trouble financially, who in my church would know? And whose situation would I know enough about to be able to help?
+
+That’s part of the answer to [whether you can follow Jesus on your own](/blog/can-i-be-a-christian-without-going-to-church/).
 
 Paul describes the church as a body in 1 Corinthians 12. A body needs all its members, including those who aren't prominent. The picture challenges both spectatorship and celebrity. A church isn't primarily a stage or a platform; it's people learning to serve Jesus and one another.
 

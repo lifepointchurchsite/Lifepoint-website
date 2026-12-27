@@ -28,6 +28,18 @@ Thomas ends up making a remarkable confession about who Jesus is. The Gospel doe
 
 Another man, in Mark 9, asks Jesus to help his unbelief while also expressing belief. That's a wonderfully honest prayer.
 
+## Can you wrestle with someone you trust?
+
+I remember running an Alpha session where we were talking about Christianity being a relationship with God. Sounds great. But what do you do when the person you’re having trouble with in the relationship is God?
+
+One of the strangest answers in the Bible is in [Genesis 32](https://www.bible.com/bible/111/GEN.32.NIV). Jacob’s about to face the brother he cheated. He sends everybody else across the river and spends the night wrestling with a mysterious stranger. By morning he’s convinced he’s encountered God.
+
+Watch what happens to Jacob’s grip. At some point the bloke who’s fighting ends up hanging on for dear life, asking for a blessing. From a distance I reckon those two things would look almost identical.
+
+You might be closer to [praying](/blog/how-to-pray/) than you think. Try turning “How could God have let that happen?” into “God, how could you have let that happen?”
+
+Jacob heads into the sunrise with a blessing and a limp. I love that the Bible leaves both in the story.
+
 ## Be as honest about doubt as you are about belief
 
 As Tim Keller observes, “Even skeptical doubt always contains an element of belief.” Often we're questioning one set of beliefs because we already hold another. It's worth asking what assumptions sit behind our doubts, not just what assumptions sit behind our faith.
