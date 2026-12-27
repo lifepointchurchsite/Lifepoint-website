@@ -41,7 +41,7 @@ steps:
 </section>
 
 {% set latestNews = [] %}
-{% for p in collections.posts %}{% if not p.data.evergreen and latestNews.length < 3 %}{% set latestNews = (latestNews.push(p), latestNews) %}{% endif %}{% endfor %}
+{% for p in collections.posts %}{% if latestNews.length < 3 %}{% set latestNews = (latestNews.push(p), latestNews) %}{% endif %}{% endfor %}
 {% if latestNews.length %}
 <section class="latest" id="latest" aria-labelledby="latest-title">
   <div class="latest-inner">
