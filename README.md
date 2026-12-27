@@ -19,3 +19,5 @@ npx @11ty/eleventy --serve
 1. Set `PATH_PREFIX` to `/` in `eleventy.config.js`.
 2. Add `src/CNAME` containing `www.lifepoint.org.au`.
 3. Point the domain's DNS (Crazy Domains) at GitHub Pages.
+
+<!-- ChatGPT API write access verified on test branch. -->
