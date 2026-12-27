@@ -14,7 +14,7 @@ The four forms below accept public responses. Unmatched contacts go to Pending f
 
 3. [Contact us](https://lifepointchurchrothwell.churchsuite.com/-/forms/g5zt79vv) handles messages from the Contact page. The office receives a notification.
 
-4. [Weekly email sign-up](https://lifepointchurchrothwell.churchsuite.com/-/forms/9bioxlod) is linked from the Contact page. The required opt-in adds Weekly Email Opt-in and notifies Jem for review. It does not start the welcome Flow.
+4. [Weekly email sign-up](https://lifepointchurchrothwell.churchsuite.com/-/forms/9bioxlod) is linked from the Contact page. The only form action adds Weekly Email Opt-in when the box is checked. No staff notification or welcome Flow is triggered.
 
 Keep using Weekly Mailout List for the weekly email. Its three qualifying tags are Sunday Adult, Lifepoint Online and Weekly Email Opt-in. Check communication preferences before sending. A subscription alone does not indicate attendance.
 
