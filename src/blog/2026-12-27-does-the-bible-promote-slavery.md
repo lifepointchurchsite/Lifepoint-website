@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 author: dan
 label: Questions about faith
 topic: "Bible & difficult passages"
-img: p-serving
+img: blog-does-the-bible-promote-slavery
 excerpt: "Understand slavery in the ancient world, troubling biblical passages, the biblical basis for human dignity and Christian failures in history."
 evergreen: true
 related:
@@ -27,8 +27,6 @@ The laws given to ancient Israel sometimes restricted abuses, as in Exodus 21, b
 
 Genesis 1 gives every human being dignity as God's image-bearer. The Exodus begins with God hearing the cry of an oppressed people. In the New Testament, Paul tells Philemon to receive Onesimus not merely as a slave but as a beloved brother (Philemon 15–16). Paul doesn't present an explicit political abolition programme, but the gospel profoundly challenges the status that societies attach to people.
 
-[Questioning Christianity's discussion of slavery](https://www.questioningchristianity.com/library/does-the-bible-promote-slavery) is a useful starting point for investigating these texts in context.
-
 ## What about Christian history?
 
 Some Christians defended slavery using Scripture. Others, including abolitionists such as William Wilberforce and formerly enslaved writer Olaudah Equiano, invoked Christian convictions in fighting it. We need to face both histories, not use the good to erase the bad.
@@ -38,3 +36,9 @@ Following Jesus means seeing the person before their usefulness, status, skin co
 For more on the overall story, read [What is the Bible all about?](/blog/what-is-the-bible-all-about/).
 
 Dan
+
+---
+
+## Further reading
+
+- [Does the Bible promote slavery?](https://www.questioningchristianity.com/library/does-the-bible-promote-slavery) · Dan Paterson, Questioning Christianity

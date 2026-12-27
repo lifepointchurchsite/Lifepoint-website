@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 seriesDay: 14
 author: dan
 label: Questions about faith
-img: home-connect
+img: blog-how-to-find-peace-with-god
 excerpt: "Christian peace with God comes through trusting Jesus and receiving grace, not managing every circumstance. Explore prayer, hope and practical next steps."
 evergreen: true
 related:

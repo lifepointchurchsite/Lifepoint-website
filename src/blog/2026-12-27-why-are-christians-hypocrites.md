@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 author: dan
 label: Questions about faith
 topic: "Life, ethics & culture"
-img: home-hub
+img: blog-why-are-christians-hypocrites
 excerpt: "How should Christians respond to hypocrisy, religious abuse and failures in the church? Explore Jesus' own critique and the need for accountability."
 evergreen: true
 related:
@@ -27,7 +27,7 @@ Christianity doesn't claim that religious affiliation automatically makes us goo
 
 It's worth distinguishing the truth of a belief from the behaviour of its followers. A dishonest doctor doesn't prove that medicine is false. Nevertheless, people have reasonable grounds to distrust someone who claims a moral authority they don't practise. The church has to earn trust through its actions.
 
-Dan Paterson tackles the wider question in [Are we better off without religion?](https://www.questioningchristianity.com/library/better-without-religion). Religious communities have sometimes enabled great harm, and they've also inspired courageous service and reform. Neither history cancels the other.
+Religious communities have sometimes enabled great harm, and they've also inspired courageous service and reform. Neither history cancels the other.
 
 ## What does a healthy response look like?
 
@@ -38,3 +38,9 @@ If you've been harmed by a church, you don't owe any church your immediate trust
 Our [care page](/care/) describes some of the ways Lifepoint supports people. You are welcome to ask questions about our church, too.
 
 Dan
+
+---
+
+## Further reading
+
+- [Are we better off without religion?](https://www.questioningchristianity.com/library/better-without-religion) · Dan Paterson, Questioning Christianity

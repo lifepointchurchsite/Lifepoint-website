@@ -30,7 +30,7 @@ Another man, in Mark 9, asks Jesus to help his unbelief while also expressing be
 
 ## Be as honest about doubt as you are about belief
 
-Tim Keller makes a useful observation in [Five Ways to Doubt Your Doubts](https://www.thegospelcoalition.org/article/5-ways-to-doubt-your-doubts/): “Even skeptical doubt always contains an element of belief.”
+As Tim Keller observes, “Even skeptical doubt always contains an element of belief.” Often we're questioning one set of beliefs because we already hold another. It's worth asking what assumptions sit behind our doubts, not just what assumptions sit behind our faith.
 
 Take the question of suffering. If you can't reconcile a loving God with what has happened to someone you love, there is a conviction underneath that question: that suffering is genuinely wrong and that the world ought to be better. That conviction deserves to be examined as seriously as the religious belief you're questioning.
 
@@ -42,9 +42,7 @@ And intellectual questions are not always the whole story. Someone who was hurt 
 
 We trust people on the basis of what we know about them, but trust doesn't require exhaustive knowledge. In a similar way, Christian faith isn't a demand to ignore the evidence or manufacture certainty. Jesus invited Thomas to examine the evidence for himself.
 
-If your objection is about miracles, Dan Paterson's [Can you rationally believe in miracles?](https://www.questioningchristianity.com/library/rationally-believe-in-miracles) asks whether we have ruled out God's involvement before looking at the evidence. If it concerns church hurt, his [Can I love Jesus and leave the church?](https://www.questioningchristianity.com/library/leave-the-church) acknowledges that sometimes leaving an unsafe church is the right thing to do. These are different questions requiring different responses.
-
-Dan's [Questioning Christianity library](https://www.questioningchristianity.com/library) is designed for people who are exploring difficult questions. You can also [submit your own question](https://www.questioningchristianity.com/ask-a-question). I think there's real value in having a place to investigate without feeling pressured to arrive at an immediate conclusion.
+If your objection is about miracles, ask whether you've ruled out the possibility of God acting before you've looked at the evidence. If it concerns church hurt, that's a different question altogether. Sometimes leaving an unsafe church is the right thing to do. These questions deserve different responses.
 
 ## What should I do with my doubts?
 
@@ -59,3 +57,13 @@ At Lifepoint we believe Jesus is worth trusting, and we want to make room for pe
 If your questions are about evidence, [does God exist?](/blog/does-god-exist/) and [can I trust the Bible?](/blog/is-the-bible-reliable/) may give you somewhere to start. If they're connected to painful experiences, [Lifepoint's care and support](/care/) is another place to reach out.
 
 Dan
+
+---
+
+## Further reading
+
+- [Five Ways to Doubt Your Doubts](https://www.thegospelcoalition.org/article/5-ways-to-doubt-your-doubts/) · Tim Keller, The Gospel Coalition
+- [Can you rationally believe in miracles?](https://www.questioningchristianity.com/library/rationally-believe-in-miracles) · Dan Paterson, Questioning Christianity
+- [Can I love Jesus and leave the church?](https://www.questioningchristianity.com/library/leave-the-church) · Dan Paterson, Questioning Christianity
+- [Questioning Christianity resource library](https://www.questioningchristianity.com/library) · Questioning Christianity
+- [Ask a question](https://www.questioningchristianity.com/ask-a-question) · Questioning Christianity

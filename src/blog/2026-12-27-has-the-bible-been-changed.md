@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 author: dan
 label: Questions about faith
 topic: "Bible & difficult passages"
-img: lp-watch--listen-01
+img: blog-has-the-bible-been-changed
 excerpt: "Explore how biblical manuscripts are compared, what textual variations mean and whether the original message can be recovered."
 evergreen: true
 related:
@@ -29,7 +29,7 @@ Yes. Many differences involve spelling, word order or obvious copying mistakes. 
 
 The central Christian claims do not depend on a single disputed line. Jesus' crucifixion and resurrection, for example, are attested across multiple early Christian writings.
 
-Dan Paterson explains this process further in [Has the Bible been corrupted?](https://www.questioningchristianity.com/library/bible-corruption). It's worth seeing how the wealth of manuscript evidence helps, rather than prevents, comparison.
+The wealth of surviving manuscript evidence helps scholars identify where copying differences arose. Rather than preventing comparison, it makes it possible.
 
 ## Does textual reliability prove Christianity?
 
@@ -40,3 +40,9 @@ One reason I appreciate modern Bible editions is that readers can see the footno
 [Read more about the Bible's reliability](/blog/is-the-bible-reliable/) or come and explore Scripture with us at [Christian Foundations](/christian-foundations/).
 
 Dan
+
+---
+
+## Further reading
+
+- [Has the Bible been corrupted?](https://www.questioningchristianity.com/library/bible-corruption) · Dan Paterson, Questioning Christianity

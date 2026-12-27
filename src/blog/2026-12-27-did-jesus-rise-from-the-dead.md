@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 author: dan
 label: Questions about faith
 topic: "Jesus & the gospel"
-img: p-preach-wide
+img: blog-did-jesus-rise-from-the-dead
 excerpt: "What historical evidence is there for the resurrection of Jesus? Explore the early testimony, alternative explanations and why Easter matters."
 evergreen: true
 related:
@@ -27,9 +27,7 @@ The Gospel accounts report an empty tomb and encounters with Jesus, including wo
 
 ## Could there be another explanation?
 
-Dave Deane at Questioning Christianity examines a number of possibilities in [Did Jesus really rise from the dead?](https://www.questioningchristianity.com/library/did-jesus-really-rise-from-the-dead). Perhaps Jesus survived crucifixion, perhaps somebody removed his body, or perhaps grieving disciples misinterpreted experiences. Each proposal needs to account for the full pattern of testimony, not just one part. The disciples' sincerity alone doesn't prove their claim, and historians debate the empty tomb. The question is which account makes the most sense of the evidence together.
-
-Tim Keller's sermon [The Empty Tomb](https://gospelinlife.com/sermon/the-empty-tomb/) is a helpful companion to John's account of Easter morning.
+Perhaps Jesus survived crucifixion, perhaps somebody removed his body, or perhaps grieving disciples misinterpreted experiences. Each proposal needs to account for the full pattern of testimony, not just one part. The disciples' sincerity alone doesn't prove their claim, and historians debate the empty tomb. The question is which account makes the most sense of the evidence together.
 
 ## Why it matters
 
@@ -38,3 +36,10 @@ If Jesus was raised, death doesn't have the final word. And Jesus isn't just an 
 Read John 20 for yourself. Ask what would have persuaded you if you'd been there. If you're curious, come and talk about it at [Alpha](/alpha/).
 
 Dan
+
+---
+
+## Further reading
+
+- [Did Jesus really rise from the dead?](https://www.questioningchristianity.com/library/did-jesus-really-rise-from-the-dead) · Dave Deane, Questioning Christianity
+- [The Empty Tomb](https://gospelinlife.com/sermon/the-empty-tomb/) · Tim Keller, Gospel in Life

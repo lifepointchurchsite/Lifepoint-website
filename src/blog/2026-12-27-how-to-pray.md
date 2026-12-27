@@ -30,7 +30,7 @@ Notice how wonderfully ordinary some of those things are. Bread. Relationships. 
 
 We live in a world designed to make silence feel uncomfortable. A free minute becomes an opportunity to check messages, catch up on news or listen to something. And if we're not careful, we bring that same expectation of instant results into our relationship with God.
 
-C.S. Lewis describes a turning point in [Surprised by Joy](https://www.cslewisinstitute.org/resources/reflections-may-2016/): “To believe and to pray were the beginning of extroversion.” He was learning to look beyond himself rather than living entirely inside his own thoughts.
+C.S. Lewis describes a turning point: “To believe and to pray were the beginning of extroversion.” He was learning to look beyond himself rather than living entirely inside his own thoughts.
 
 In the Lord's Prayer, Jesus begins with God's name and kingdom before moving to bread, forgiveness and protection (Matthew 6:9–13). That order is helpful. Prayer gradually reorients us around God rather than simply recruiting him to help with our own plans.
 
@@ -51,3 +51,9 @@ If you'd like someone to pray alongside you, [get in touch with Lifepoint's pray
 If you've found it hard to pray because God seems distant, read [why doesn't God answer prayer?](/blog/why-doesnt-god-answer-prayer/). And [how to find peace with God](/blog/how-to-find-peace-with-god/) looks at the relationship at the heart of prayer.
 
 Dan
+
+---
+
+## Further reading
+
+- [Surprised by Joy](https://www.cslewisinstitute.org/resources/reflections-may-2016/) · C.S. Lewis, excerpt via C.S. Lewis Institute

@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 author: dan
 label: Questions about faith
 topic: "God, science & reason"
-img: pg-waraba-05
+img: blog-can-christians-believe-in-evolution
 excerpt: "Explore how Christians understand creation, Genesis and biological evolution, including areas where faithful believers disagree."
 evergreen: true
 related:
@@ -25,12 +25,19 @@ Christians disagree about genre and chronology. Some read the creation days as a
 
 ## What does evolution explain?
 
-Biological evolution describes change in populations over generations, supported by evidence from genetics, fossils and other fields. It doesn't by itself answer whether God exists or whether human beings have a God-given purpose. [BioLogos explains evolutionary creation](https://biologos.org/common-questions/what-is-evolutionary-creation), a position held by some Christian scientists and theologians. It isn't the only Christian interpretation.
+Biological evolution describes change in populations over generations, supported by evidence from genetics, fossils and other fields. It doesn't by itself answer whether God exists or whether human beings have a God-given purpose. Some Christians understand evolution as a process through which God creates. That's one Christian interpretation, not the only one.
 
-There are serious theological questions about human origins, sin and death. Accepting a scientific account doesn't make those questions disappear, and dismissing science isn't a satisfying way to answer them. Dan and Dave's [Questioning Christianity science and faith resources](https://www.questioningchristianity.com/library/category/Science%20%26%20Faith) are a helpful place to keep exploring.
+There are serious theological questions about human origins, sin and death. Accepting a scientific account doesn't make those questions disappear, and dismissing science isn't a satisfying way to answer them.
 
 ## Keep the centre clear
 
 God's purpose is not simply that we understand where life came from. It's that we become the people we were created to be, in relationship with him and caring for his world. You can investigate the details while keeping Jesus at the centre. Read [what the Bible is all about](/blog/what-is-the-bible-all-about/) for that bigger story.
 
 Dan
+
+---
+
+## Further reading
+
+- [What is evolutionary creation?](https://biologos.org/common-questions/what-is-evolutionary-creation) · BioLogos
+- [Science and faith resources](https://www.questioningchristianity.com/library/category/Science%20%26%20Faith) · Questioning Christianity

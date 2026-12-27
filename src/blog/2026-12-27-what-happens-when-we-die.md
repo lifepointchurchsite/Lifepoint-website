@@ -32,11 +32,11 @@ There are details about the timing and experience of life after death which Chri
 
 Much of our popular imagery about the afterlife is more indebted to cartoons than to Scripture. Paul calls death an enemy in 1 Corinthians 15:26, not a friend that liberates us from being human. Jesus also weeps at Lazarus' tomb (John 11:35). Death is a profound rupture.
 
-The New Testament does speak of being with Christ after death (Philippians 1:21–23). But it also points beyond that to bodily resurrection and a renewed creation. N.T. Wright explores this distinction in [Resurrection and the Renewal of Creation](https://ntwrightonline.org/wp-content/uploads/2020/03/Resurrection-eBook-Updated.pdf#page=13). The final vision is God's home among humanity, not humanity abandoning the earth forever.
+The New Testament does speak of being with Christ after death (Philippians 1:21–23). But it also points beyond that to bodily resurrection and a renewed creation. The final vision is God's home among humanity, not humanity abandoning the earth forever.
 
 That means God cares about your whole life. The body that gets older, the garden you tend, the work you do, the people you love: creation is important to him. And the promise is not that these things can never be lost in the present. It's that death will not finally have the last word.
 
-In [Hope in Times of Fear](https://www.thegospelcoalition.org/article/20-quotes-keller-hope/), Tim Keller observes that “Belief or nonbelief in the resurrection is never merely an intellectual process.” It addresses our deepest fears as well as our questions. Christians place their confidence in what happened to Jesus. His resurrection is the foundation of their hope, not simply a comforting idea about what might happen next.
+As Tim Keller observes, “Belief or nonbelief in the resurrection is never merely an intellectual process.” It addresses our deepest fears as well as our questions. Christians place their confidence in what happened to Jesus. His resurrection is the foundation of their hope, not simply a comforting idea about what might happen next.
 
 ## What makes the Christian hope credible?
 
@@ -44,13 +44,13 @@ It's reasonable to ask whether resurrection is anything more than wishful thinki
 
 In 1 Corinthians 15:14–17, Paul makes the entire Christian claim depend on Jesus actually rising. If he didn't, Christian faith has lost its foundation. The early testimony to Jesus' resurrection is therefore worth examining rather than dismissing it as a story told purely for comfort.
 
-Dave Deane from Questioning Christianity examines the competing explanations in [Did Jesus really rise from the dead?](https://www.questioningchristianity.com/library/did-jesus-really-rise-from-the-dead). The Christian conviction is that Jesus' victory over death is the beginning of what God has promised for his people.
+The Christian conviction is that Jesus' victory over death is the beginning of what God has promised for his people.
 
 ## What about judgement and hell?
 
 Jesus also teaches that our choices matter and that God will judge evil. Christians hold different interpretations of some of the biblical images of hell and the precise nature of final punishment. But God's justice is not something to be taken lightly, and the invitation of Jesus is to receive forgiveness and life.
 
-My friend Dan Paterson addresses the difficult questions and popular misconceptions in [Does God send people to hell?](https://www.questioningchristianity.com/library/god-send-people-to-hell). We can take Jesus' warnings seriously without pretending to know the eternal destiny of a particular person.
+We can take Jesus' warnings seriously without pretending to know the eternal destiny of a particular person.
 
 ## Hope doesn't mean we stop grieving
 
@@ -63,3 +63,12 @@ You can read [why God allows suffering](/blog/why-does-god-allow-suffering/) or 
 For the bigger picture of the future Christians hope for, [what is the Bible all about?](/blog/what-is-the-bible-all-about/) traces the story from creation to new creation. And [who is Jesus?](/blog/who-is-jesus/) explains why his resurrection matters so much.
 
 Dan
+
+---
+
+## Further reading
+
+- [Resurrection and the Renewal of Creation](https://ntwrightonline.org/wp-content/uploads/2020/03/Resurrection-eBook-Updated.pdf#page=13) · N.T. Wright
+- [Hope in Times of Fear](https://www.thegospelcoalition.org/article/20-quotes-keller-hope/) · Tim Keller, The Gospel Coalition
+- [Did Jesus really rise from the dead?](https://www.questioningchristianity.com/library/did-jesus-really-rise-from-the-dead) · Dave Deane, Questioning Christianity
+- [Does God send people to hell?](https://www.questioningchristianity.com/library/god-send-people-to-hell) · Dan Paterson, Questioning Christianity

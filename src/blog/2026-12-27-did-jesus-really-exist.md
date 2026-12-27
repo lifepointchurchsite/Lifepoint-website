@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 author: dan
 label: Questions about faith
 topic: "Jesus & the gospel"
-img: lp-about-08
+img: blog-did-jesus-really-exist
 excerpt: "Examine the historical evidence that Jesus of Nazareth existed, including ancient non-Christian sources and the limits of historical inquiry."
 evergreen: true
 related:
@@ -23,7 +23,7 @@ We have the early Christian letters of Paul and the four Gospels. They aren't ne
 
 There are also non-Christian references. The Roman historian Tacitus, writing in the early second century, connects the Christian movement with Christus, executed under Pontius Pilate. Josephus, a first-century Jewish historian, mentions James, the brother of Jesus called Christ. Another passage attributed to Josephus contains likely Christian alterations, so historians handle it cautiously.
 
-Dan Paterson explores the evidence at [Questioning Christianity](https://www.questioningchristianity.com/library/jesus-really-exist). The cumulative case rests on sources with different relationships to the early Christian movement.
+The cumulative case rests on sources with different relationships to the early Christian movement.
 
 ## But isn't that a long time ago?
 
@@ -38,3 +38,9 @@ One of the things I love about the Gospels is how often Jesus surprises people. 
 Try reading [Mark's Gospel](https://www.bible.com/bible/111/MRK.1.NIV) with an open mind. What sort of person is emerging from the story? Then explore [why the resurrection matters](/blog/did-jesus-rise-from-the-dead/).
 
 Dan
+
+---
+
+## Further reading
+
+- [Did Jesus really exist?](https://www.questioningchristianity.com/library/jesus-really-exist) · Dan Paterson, Questioning Christianity

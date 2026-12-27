@@ -84,7 +84,7 @@ Sin matters because God made us for life with him. It damages our relationship w
 
 That doesn't mean every illness, tragedy or experience of injustice is a consequence of the particular sins of the person suffering. Jesus challenges that assumption in John 9:1–3. If you're wrestling with that question, have a read of [why God allows suffering and evil](/blog/why-does-god-allow-suffering/).
 
-Dan Paterson raises the question of moral responsibility in [Does God send people to hell?](https://www.questioningchristianity.com/library/god-send-people-to-hell). The Christian story doesn't teach that wrongdoing is trivial or that guilt is the end of our story. It holds together God's opposition to evil and his offer of mercy in Jesus.
+The Christian story doesn't teach that wrongdoing is trivial or that guilt is the end of our story. It holds together God's opposition to evil and his offer of mercy in Jesus.
 
 ## What is the cure for sin?
 
@@ -118,3 +118,9 @@ The good news isn't just that Jesus forgives us. It's that God wants to be with 
 If you'd like to understand more, read [what the gospel means](/blog/what-is-the-gospel/) or [how to become a Christian](/blog/how-to-become-a-christian/). You're also welcome to explore your questions at [Alpha](/alpha/) or ask someone to [pray with you](/prayer/).
 
 Dan
+
+---
+
+## Further reading
+
+- [Does God send people to hell?](https://www.questioningchristianity.com/library/god-send-people-to-hell) · Dan Paterson, Questioning Christianity

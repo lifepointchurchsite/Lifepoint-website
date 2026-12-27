@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 author: dan
 label: Questions about faith
 topic: "Bible & difficult passages"
-img: home-hero-poster
+img: blog-why-is-there-violence-in-the-old-testament
 excerpt: "Explore how Christians approach violent Old Testament passages, historical context, divine judgement and the teaching of Jesus."
 evergreen: true
 related:
@@ -27,7 +27,7 @@ But some passages do present violence as divine judgement. We shouldn't pretend 
 
 The conquest narratives in Joshua come from an ancient Near Eastern setting. Some scholars understand the totalising language of conquest as a conventional way of describing military victory, especially where the same texts later refer to peoples who remain in the land. Others understand the accounts differently. Even if the language is hyperbolic, there are still serious moral questions.
 
-Dan Paterson's [Did God command genocide?](https://www.questioningchristianity.com/library/god-command-genocide) works through some of these issues. It's worth reading the longer discussion rather than relying on isolated verses or treating the suffering involved lightly.
+These texts deserve careful study in their historical and literary context, rather than being reduced to an isolated verse or an easy answer.
 
 ## Jesus changes how we respond
 
@@ -38,3 +38,9 @@ Whatever account Christians give of ancient Israel's unique circumstances, those
 There's room to keep wrestling with the text. Read the passages in context, read serious Christian and critical scholarship, and refuse any interpretation that turns cruelty into a virtue. [Alpha](/alpha/) is a place to bring difficult questions like this.
 
 Dan
+
+---
+
+## Further reading
+
+- [Did God command genocide?](https://www.questioningchristianity.com/library/god-command-genocide) · Dan Paterson, Questioning Christianity

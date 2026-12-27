@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 author: dan
 label: Questions about faith
 topic: "Life, ethics & culture"
-img: lp-ministries-04
+img: blog-how-do-i-find-my-identity
 excerpt: "Explore a Christian understanding of identity and worth beyond achievement, appearance, relationships and other people's approval."
 evergreen: true
 related:
@@ -23,8 +23,6 @@ We tend to attach our worth to things like our work, appearance, relationships o
 
 If your identity is your success, someone else's success can start to feel threatening. If your identity is having everybody like you, you can't easily say no. Even a good thing becomes a demanding master.
 
-Tim Keller explores this dynamic in *Counterfeit Gods* (2009) and in his teaching [Finding Our Identity in Christ](https://gospelinlife.com/sermon/finding-our-identity-in-christ-part-3/).
-
 ## An identity you receive
 
 Christianity starts with the conviction that you are made in God's image. Your dignity doesn't begin when you become useful. It is not cancelled by disability, failure, age or a lack of status.
@@ -38,3 +36,10 @@ Imagine entering a room without needing to work out whether you're more or less 
 That freedom takes time to grow. Christian community at its best reminds us, repeatedly, of what God says about us. This week, notice where you're tempted to prove your worth. Take that pressure into prayer. If you're interested in exploring this, [Christian Foundations](/christian-foundations/) offers space to discover what belonging to Jesus means.
 
 Dan
+
+---
+
+## Further reading
+
+- [Finding Our Identity in Christ](https://gospelinlife.com/sermon/finding-our-identity-in-christ-part-3/) · Tim Keller, Gospel in Life
+- Tim Keller, *Counterfeit Gods* (2009)

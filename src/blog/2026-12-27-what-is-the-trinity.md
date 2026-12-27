@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 author: dan
 label: Questions about faith
 topic: "Jesus & the gospel"
-img: sundays-step-gather
+img: blog-what-is-the-trinity
 excerpt: "A plain-English explanation of the Christian belief in one God: Father, Son and Holy Spirit, and why it matters for everyday faith."
 evergreen: true
 related:
@@ -23,13 +23,13 @@ The Bible insists that God is one (Deuteronomy 6:4). Yet in John 1 the Word is b
 
 Christians arrived at the language of the Trinity because they were trying to hold all of these biblical claims together faithfully. The word itself isn't used in the Bible, but the realities it describes are there.
 
-The fourth-century Council of Nicaea affirmed the Son's full divinity. It didn't invent Jesus' divinity from nothing. [Questioning Christianity's discussion of Constantine and Nicaea](https://www.questioningchristianity.com/library/constantine-corruption) looks at the historical background.
+The fourth-century Council of Nicaea affirmed the Son's full divinity. It didn't invent Jesus' divinity from nothing. The earliest Christian writings already speak of Jesus in ways that belong to God.
 
 ## Is it a contradiction?
 
 A contradiction would be saying God is one person and three persons at the same time in the same sense. Christians are making a different claim: one divine being, three distinct persons. That doesn't make God easy to comprehend. It means we're not simply counting the same thing twice.
 
-Analogies can help a little, but every analogy breaks somewhere. Tim Keller's teaching [The Glory of the Triune God](https://gospelinlife.com/sermon/the-glory-of-the-triune-god/) is a helpful further exploration.
+Analogies can help a little, but every analogy breaks somewhere.
 
 ## Why does it matter?
 
@@ -38,3 +38,10 @@ Before any human being existed, God was not lonely or lacking in love. The Fathe
 The Trinity isn't a theological puzzle we need to solve before God will welcome us. It's part of the beautiful news that God has made himself known and wants us to know him.
 
 Dan
+
+---
+
+## Further reading
+
+- [Did Constantine corrupt the Council of Nicaea?](https://www.questioningchristianity.com/library/constantine-corruption) · Dan Paterson, Questioning Christianity
+- [The Glory of the Triune God](https://gospelinlife.com/sermon/the-glory-of-the-triune-god/) · Tim Keller, Gospel in Life

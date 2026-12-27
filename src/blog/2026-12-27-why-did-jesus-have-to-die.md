@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 author: dan
 label: Questions about faith
 topic: "Jesus & the gospel"
-img: pg-baptism-08
+img: blog-why-did-jesus-have-to-die
 excerpt: "Understand why the cross is at the heart of Christianity, how Jesus deals with sin and evil, and what his death means for reconciliation."
 evergreen: true
 related:
@@ -27,7 +27,7 @@ On the cross, Christians believe that God in Christ takes upon himself the cost 
 
 The New Testament uses a range of images. Jesus bears our sin (1 Peter 2:24). He reconciles us to God (2 Corinthians 5:19). He defeats the powers of evil (Colossians 2:15). He gives his life as a ransom (Mark 10:45).
 
-These images belong together. The cross is about forgiveness, justice, liberation, victory and restored relationship. N.T. Wright's *The Day the Revolution Began* (2016) explores the cross within the larger biblical story of the defeat of evil and God's restoring purpose. Tim Keller's sermon [The Meaning of His Death](https://gospelinlife.com/sermon/the-meaning-of-his-death/) is also worth exploring.
+These images belong together. The cross is about forgiveness, justice, liberation, victory and restored relationship. It sits at the heart of God's larger purpose of defeating evil and making his creation whole.
 
 ## God wants to be with us
 
@@ -36,3 +36,10 @@ At Jesus' death, the Gospel accounts describe the curtain of the temple tearing.
 And the cross isn't the end of the story. Christians believe Jesus was raised, opening the way to a renewed creation. If you want to understand what this means personally, start with [the gospel](/blog/what-is-the-gospel/).
 
 Dan
+
+---
+
+## Further reading
+
+- [The Meaning of His Death](https://gospelinlife.com/sermon/the-meaning-of-his-death/) · Tim Keller, Gospel in Life
+- N.T. Wright, *The Day the Revolution Began* (2016)

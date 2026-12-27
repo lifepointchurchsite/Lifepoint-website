@@ -42,7 +42,7 @@ There is no need to make promises about how perfect your faith will be. Start wi
 
 No. The first disciples began following Jesus while they were still learning who he was. Faith involves trusting a person and exploring the reasons for that trust. It doesn't require pretending there aren't difficult questions.
 
-If you're still investigating Christianity, my friend Dan Paterson's [Questioning Christianity library](https://www.questioningchristianity.com/library) offers thoughtful resources on the big questions, including [the evidence that Jesus really existed](https://www.questioningchristianity.com/library/jesus-really-exist). You can explore those alongside the Gospels and decide whether Jesus is worth trusting.
+If you're still investigating Christianity, keep asking your questions. Read the Gospels, explore the historical evidence for Jesus and consider whether he's worth trusting.
 
 ## What can I say to God?
 
@@ -57,3 +57,10 @@ At Lifepoint we'd love to help you take that first step, whether you've prayed f
 If you've begun to follow Jesus, learn [how to pray](/blog/how-to-pray/), [how to read the Bible](/blog/how-to-read-the-bible/) and [what baptism means](/blog/what-is-baptism/). You can also explore [Christian Foundations](/christian-foundations/) at Lifepoint.
 
 Dan
+
+---
+
+## Further reading
+
+- [Questioning Christianity resource library](https://www.questioningchristianity.com/library) · Questioning Christianity
+- [Did Jesus really exist?](https://www.questioningchristianity.com/library/jesus-really-exist) · Dan Paterson, Questioning Christianity

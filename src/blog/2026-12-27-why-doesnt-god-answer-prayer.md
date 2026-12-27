@@ -38,9 +38,9 @@ Keep asking for what is good. Invite someone trustworthy to pray alongside you. 
 
 In Mark 1:35–39, after healing many people, Jesus moves on to the surrounding villages to proclaim his message. Healing matters to him, but his mission goes deeper than curing illness in the present.
 
-Dave Deane at Questioning Christianity unpacks this in [Will God heal me if I have enough faith?](https://www.questioningchristianity.com/library/will-god-heal-me-if-i-have-enough-faith). The Bible does not promise every faithful person freedom from illness now. God's ultimate promise is resurrection. That gives us a reason to pray boldly without blaming people when their circumstances don't change.
+The Bible does not promise every faithful person freedom from illness now. God's ultimate promise is resurrection. That gives us a reason to pray boldly without blaming people when their circumstances don't change.
 
-If God's apparent absence is part of your struggle, Dan Paterson's [conversation on suffering and divine hiddenness](https://www.solas-cpc.org/spotlight-on-the-hiddenness-of-god/) is worth exploring. Jesus' own prayers in Gethsemane make room for anguish and trust in the same breath. Sometimes our experience of silence is real, even when we don't conclude that God has abandoned us.
+Jesus' own prayers in Gethsemane make room for anguish and trust in the same breath. Sometimes our experience of silence is real, even when we don't conclude that God has abandoned us.
 
 ## Bring the disappointment into the conversation
 
@@ -55,3 +55,10 @@ If you want to start praying but aren't sure how, read [this simple guide](/blog
 When you're waiting on an answer, [how to find peace with God](/blog/how-to-find-peace-with-god/) and [why does God allow suffering?](/blog/why-does-god-allow-suffering/) explore the questions that often come alongside waiting. If you need someone to listen as well as pray, reach out to [our care team](/care/).
 
 Dan
+
+---
+
+## Further reading
+
+- [Will God heal me if I have enough faith?](https://www.questioningchristianity.com/library/will-god-heal-me-if-i-have-enough-faith) · Dave Deane, Questioning Christianity
+- [Spotlight on the hiddenness of God](https://www.solas-cpc.org/spotlight-on-the-hiddenness-of-god/) · Dan Paterson, Solas

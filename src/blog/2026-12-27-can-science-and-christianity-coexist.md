@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 author: dan
 label: Questions about faith
 topic: "God, science & reason"
-img: home-caboolture-west
+img: blog-can-science-and-christianity-coexist
 excerpt: "Can Christians accept scientific discoveries? Explore what science explains, what faith asks and why the two need not be enemies."
 evergreen: true
 related:
@@ -23,7 +23,7 @@ Science uses observation, experimentation and models to investigate the natural 
 
 But knowing how a process happens isn't necessarily the same as knowing whether there is a purpose behind the whole thing. Understanding the physics of a piano tells you something real about how music is produced. It doesn't tell you why someone chose to play that music or whether it was a gift to another person.
 
-In [Does science disprove God?](https://www.questioningchristianity.com/library/does-science-disprove-god), Dave Deane distinguishes scientific explanations from questions about the existence of a Creator. We don't need to insert God into the bits of science that are currently unexplained. Christians believe God sustains the things we understand as much as the things we don't.
+A scientific explanation doesn't automatically settle the question of whether there is a Creator. We don't need to insert God into the bits of science that are currently unexplained. Christians believe God sustains the things we understand as much as the things we don't.
 
 ## Has Christianity always been good at this?
 
@@ -38,3 +38,9 @@ There are real areas of debate, including how to interpret Genesis and how to un
 Whether you work in a lab, teach science or just love looking at the night sky, you're welcome to explore faith without leaving your curiosity at the door. [Alpha](/alpha/) is somewhere to begin.
 
 Dan
+
+---
+
+## Further reading
+
+- [Does science disprove God?](https://www.questioningchristianity.com/library/does-science-disprove-god) · Dave Deane, Questioning Christianity

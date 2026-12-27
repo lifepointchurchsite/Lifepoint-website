@@ -40,7 +40,7 @@ A world governed by dependable natural processes makes ordinary human life possi
 
 The important thing is that we must never assume a person's illness or loss reveals something about their spiritual character. In Luke 13:1–5 and John 9:1–3, Jesus challenges the instinct to blame the people who suffer.
 
-Dave Deane explores this at Questioning Christianity in [Will God heal me if I have enough faith?](https://www.questioningchristianity.com/library/will-god-heal-me-if-i-have-enough-faith). He makes the important distinction between the broken condition of our world and the particular faith of the person experiencing pain. Sometimes faithful people pray and don't receive the healing they've asked for.
+There is an important distinction between the broken condition of our world and the particular faith of the person experiencing pain. Sometimes faithful people pray and don't receive the healing they've asked for.
 
 ## 3. God can bring good out of what is genuinely bad
 
@@ -86,15 +86,15 @@ Have a read of [John 11](https://www.bible.com/bible/111/JHN.11.NIV). Jesus arri
 
 At the cross, he experiences humiliation, injustice, physical agony and the anguish of abandonment. The God Christians worship has entered the worst of human experience.
 
-My friend Dan Paterson, who founded Questioning Christianity, explores this in [Why couldn't God just forgive us without Jesus dying?](https://ymi.today/2023/04/why-couldnt-god-just-forgive-us-without-jesus-dying/), an article adapted from QC's teaching. At the cross, God takes evil seriously and bears its cost himself in Christ, making forgiveness possible without treating injustice as insignificant.
+At the cross, God takes evil seriously and bears its cost himself in Christ, making forgiveness possible without treating injustice as insignificant.
 
-John Stott asks in [The Cross of Christ](https://www.ivpress.com/the-cross-of-christ): “In the real world of pain, how could one worship a God who was immune to it?”
+John Stott asks a question that has stayed with Christians for generations: “In the real world of pain, how could one worship a God who was immune to it?”
 
 The cross doesn't tell me why every terrible thing happens. It tells me what God is like when terrible things happen. He hasn't abandoned us to a broken world.
 
 ## 8. Suffering is not the end of the story
 
-If Jesus stayed dead, Christianity would offer very little basis for its ultimate promise. But if he really rose, then there is a future beyond the worst thing that can happen to us. Dave Deane examines the historical grounds of that claim in [Did Jesus really rise from the dead?](https://www.questioningchristianity.com/library/did-jesus-really-rise-from-the-dead).
+If Jesus stayed dead, Christianity would offer very little basis for its ultimate promise. But if he really rose, then there is a future beyond the worst thing that can happen to us.
 
 Look at [Revelation 21:1–5](https://www.bible.com/bible/111/REV.21.NIV). God dwells with his people. Death and mourning are gone. That is the direction of the Christian story: not an escape from creation but its renewal.
 
@@ -104,10 +104,19 @@ I don't think that future makes suffering insignificant. Quite the opposite. It 
 
 You don't need to have an answer to all eight of these points before you can pray. Tell God how you feel. Read Psalm 13. Let someone trustworthy sit with you without trying to fix everything. And if you can help someone who is hurting, do it. Followers of Jesus should be the first people moving towards suffering rather than away from it.
 
-If you're asking these questions at an intellectual level, my friend Dan's [Questioning Christianity library](https://www.questioningchristianity.com/library) is a great place to dig deeper. His conversation on suffering and God's apparent absence, featured by [Solas](https://www.solas-cpc.org/spotlight-on-the-hiddenness-of-god/), is particularly relevant.
-
 If you'd like someone to pray with you, our [prayer](/prayer/) and [care and support](/care/) teams are a place to start. You don't have to have the answers before asking for help.
 
 If suffering has made prayer difficult, read [why doesn't God answer my prayers?](/blog/why-doesnt-god-answer-prayer/). For the hope Christians hold in the face of death, see [what happens when we die?](/blog/what-happens-when-we-die/).
 
 Dan
+
+---
+
+## Further reading
+
+- [Will God heal me if I have enough faith?](https://www.questioningchristianity.com/library/will-god-heal-me-if-i-have-enough-faith) · Dave Deane, Questioning Christianity
+- [Why couldn't God just forgive us without Jesus dying?](https://ymi.today/2023/04/why-couldnt-god-just-forgive-us-without-jesus-dying/) · Dan Paterson, YMI
+- [The Cross of Christ](https://www.ivpress.com/the-cross-of-christ) · John Stott
+- [Did Jesus really rise from the dead?](https://www.questioningchristianity.com/library/did-jesus-really-rise-from-the-dead) · Dave Deane, Questioning Christianity
+- [Questioning Christianity resource library](https://www.questioningchristianity.com/library) · Questioning Christianity
+- [Spotlight on the hiddenness of God](https://www.solas-cpc.org/spotlight-on-the-hiddenness-of-god/) · Dan Paterson, Solas

@@ -27,7 +27,7 @@ And right there in the middle of all that noise, God speaks. The reason we can b
 
 ## What if 2027 was the year you did something different?
 
-I’ve been reading John Mark Comer’s book *Into the Quiet: Following Jesus in a World of Noise* over the break. One of the things that made me smile was his [account of going away on retreat](https://www.penguinrandomhouse.com/books/673401/into-the-quiet-by-john-mark-comer/). He’d been teaching people about solitude for years. Then he realised how often he’d taken enough books and writing projects along to keep himself occupied the whole time.
+I’ve been reading John Mark Comer’s book *Into the Quiet: Following Jesus in a World of Noise* over the break. One of the things that made me smile was his account of going away on retreat. He’d been teaching people about solitude for years. Then he realised how often he’d taken enough books and writing projects along to keep himself occupied the whole time.
 
 You can even keep yourself busy doing things for God when you’ve set aside time to be with him. I reckon that’s a particular occupational hazard for pastors!
 
@@ -75,3 +75,4 @@ If you’re curious, here’s the full documentary from John Mark Comer and Prac
 
 - [Find the book at Koorong](https://koorong.com/products/into-the-quiet-following-jesus-in-a-world-of-noise-675137)
 - [Listen to the audiobook on Spotify](https://open.spotify.com/show/1S6UF7TjTIYNHIOY9ZTOO7). If that edition is unavailable in your region, [search Spotify for the book](https://open.spotify.com/search/Into%20the%20Quiet%20John%20Mark%20Comer).
+- [Read about the book and Comer's retreat](https://www.penguinrandomhouse.com/books/673401/into-the-quiet-by-john-mark-comer/) · Publisher's website

@@ -26,7 +26,7 @@ The Bible tells the story of a God who creates a world he loves, desires to dwel
 
 In [Genesis 1–2](https://www.bible.com/bible/111/GEN.2.NIV), God creates a good world and makes human beings in his image. They are given the responsibility of cultivating and caring for creation. Eden is a place of beauty, abundance and communion with their Creator.
 
-Genesis doesn't explicitly call Eden a temple. But the parallels with the later tabernacle are striking: the divine presence, the tree imagery, the cherubim, and the human vocation to serve and guard. [BibleProject's exploration of Eden as sacred space](https://bibleproject.com/articles/were-adam-and-eve-priests-eden/) unpacks these patterns in the Hebrew text.
+Genesis doesn't explicitly call Eden a temple. But the parallels with the later tabernacle are striking: the divine presence, the tree imagery, the cherubim, and the human vocation to serve and guard.
 
 Then comes Genesis 3. Humanity grasps for independence from God, hides from him and is sent out of the garden. Cherubim stand guard at the way to the tree of life. Sin fractures our relationship with God, with one another and with the earth itself.
 
@@ -60,7 +60,7 @@ That matters for your Monday morning. God's presence is not confined to the hour
 
 ## 5. A garden city: God with humanity forever
 
-Christian hope isn't ultimately an evacuation plan. The New Testament scholar N.T. Wright puts it this way in [Resurrection and the Renewal of Creation](https://ntwrightonline.org/wp-content/uploads/2020/03/Resurrection-eBook-Updated.pdf#page=13): God's plan is to “embrace his whole creation within that love”.
+Christian hope isn't ultimately an evacuation plan. As N.T. Wright puts it, God's plan is to “embrace his whole creation within that love”.
 
 In [Revelation 21–22](https://www.bible.com/bible/111/REV.21.NIV), the holy city comes down from heaven. God dwells with his people. Death, sorrow and pain are overcome. There is no separate temple building, because God and the Lamb are its temple. The river of life flows through the city, and there is the tree of life again, with leaves for the healing of the nations.
 
@@ -76,6 +76,12 @@ If you're new to the Bible, start reading John's Gospel (see [our guide to readi
 
 To explore how that story changes our lives, read [what is the gospel?](/blog/what-is-the-gospel/) and [who is Jesus?](/blog/who-is-jesus/). [What happens when we die?](/blog/what-happens-when-we-die/) looks more closely at Christian hope, and [Christian Foundations](/christian-foundations/) is a way to explore Scripture with others.
 
-For a complementary overview of how the Christian story speaks to purpose, suffering and hope, my friend Dan Paterson and the Questioning Christianity team have put together [an introduction to Christianity](https://www.questioningchristianity.com/new-here). It's a helpful next step if you're still weighing up the story as a whole.
-
 Dan
+
+---
+
+## Further reading
+
+- [BibleProject's exploration of Eden as sacred space](https://bibleproject.com/articles/were-adam-and-eve-priests-eden/) · BibleProject
+- [Resurrection and the Renewal of Creation](https://ntwrightonline.org/wp-content/uploads/2020/03/Resurrection-eBook-Updated.pdf#page=13) · N.T. Wright
+- [An introduction to Christianity](https://www.questioningchristianity.com/new-here) · Questioning Christianity

@@ -1106,5 +1106,119 @@
     "alt": "The Milky Way stretching across a star-filled night sky",
     "credit": "Wolfgang Hasselmann",
     "creditUrl": "https://unsplash.com/es/fotos/el-cielo-nocturno-con-las-estrellas-y-la-lechosa--PScrGmDxDc"
+  },
+  "blog-are-miracles-possible": {
+    "file": "blog/are-miracles-possible.webp",
+    "alt": "Sunbeams breaking through clouds over distant mountains",
+    "credit": "Gianluca Colicchia",
+    "creditUrl": "https://unsplash.com/photos/the-sun-rays-shine-through-the-clouds-over-the-mountains-f-1griVYSg0"
+  },
+  "blog-did-jesus-rise-from-the-dead": {
+    "file": "blog/did-jesus-rise-from-the-dead.webp",
+    "alt": "Entrance to a natural rocky cave with a sandy floor",
+    "credit": "Valentin Lacoste",
+    "creditUrl": "https://unsplash.com/photos/entrance-to-a-rocky-cave-with-sandy-floor-bP7CQwpgg4A"
+  },
+  "blog-did-jesus-really-exist": {
+    "file": "blog/did-jesus-really-exist.webp",
+    "alt": "A narrow stone street in Jerusalem's Old City",
+    "credit": "mana5280",
+    "creditUrl": "https://unsplash.com/photos/a-person-walking-down-a-narrow-street-BzEXDkIohew"
+  },
+  "blog-can-science-and-christianity-coexist": {
+    "file": "blog/can-science-and-christianity-coexist.webp",
+    "alt": "A laboratory microscope examining a slide",
+    "credit": "Dmytro Vynohradov",
+    "creditUrl": "https://unsplash.com/photos/a-microscope-being-used-to-examine-a-substance-YDLlT9DNOI4"
+  },
+  "blog-can-christians-believe-in-evolution": {
+    "file": "blog/can-christians-believe-in-evolution.webp",
+    "alt": "An ammonite fossil resting on a rock",
+    "credit": "Ruben Greg",
+    "creditUrl": "https://unsplash.com/photos/a-rock-with-a-shell-on-top-of-it-cx-xL61MGWc"
+  },
+  "blog-why-does-god-send-people-to-hell": {
+    "file": "blog/why-does-god-send-people-to-hell.webp",
+    "alt": "Dark mountain peaks shrouded in mist at dawn",
+    "credit": "Filip Kvasnak",
+    "creditUrl": "https://unsplash.com/photos/misty-mountains-shrouded-in-dark-clouds-at-dawn-tvJX2DTeCiQ"
+  },
+  "blog-why-are-christians-hypocrites": {
+    "file": "blog/why-are-christians-hypocrites.webp",
+    "alt": "Empty wooden church pews beneath stained-glass windows",
+    "credit": "Benigno Hoyuela",
+    "creditUrl": "https://unsplash.com/photos/empty-church-pews-rb70_pV4nAE"
+  },
+  "blog-does-the-bible-promote-slavery": {
+    "file": "blog/does-the-bible-promote-slavery.webp",
+    "alt": "Close-up of weathered iron chain links",
+    "credit": "Eugene Chystiakov",
+    "creditUrl": "https://unsplash.com/photos/brown-metal-chain-in-close-up-photography-8HgK_NzR_tk"
+  },
+  "blog-why-is-there-violence-in-the-old-testament": {
+    "file": "blog/why-is-there-violence-in-the-old-testament.webp",
+    "alt": "Weathered ruins in a desert landscape",
+    "credit": "Angelo Casto",
+    "creditUrl": "https://unsplash.com/de/fotos/die-ruinen-eines-gebaudes-in-der-wuste-m3IEvzCQGr0"
+  },
+  "blog-has-the-bible-been-changed": {
+    "file": "blog/has-the-bible-been-changed.webp",
+    "alt": "An open, well-worn Bible with printed pages",
+    "credit": "Jon Tyson",
+    "creditUrl": "https://unsplash.com/id/foto/buka-alkitab-JbuOoT7dNVg"
+  },
+  "blog-what-is-the-trinity": {
+    "file": "blog/what-is-the-trinity.webp",
+    "alt": "Three tall stained-glass cathedral windows",
+    "credit": "Pierre Goiffon",
+    "creditUrl": "https://unsplash.com/photos/a-large-cathedral-with-three-stained-glass-windows-YUOrYbEg_pY"
+  },
+  "blog-why-did-jesus-have-to-die": {
+    "file": "blog/why-did-jesus-have-to-die.webp",
+    "alt": "A wooden cross against a blue sky",
+    "credit": "Aaron Burden",
+    "creditUrl": "https://unsplash.com/photos/a-brown-wooden-cross-09AhDCedXF8"
+  },
+  "blog-how-do-i-find-my-identity": {
+    "file": "blog/how-do-i-find-my-identity.webp",
+    "alt": "A lone figure reflected in still water at sunset",
+    "credit": "Seth Willingham",
+    "creditUrl": "https://unsplash.com/photos/silhouette-of-man-standing-on-land-near-body-of-water-with-reflection-1d7J26G9xVY"
+  },
+  "blog-what-is-the-meaning-of-life": {
+    "file": "blog/what-is-the-meaning-of-life.webp",
+    "alt": "A hiker following a winding mountain ridge trail",
+    "credit": "Quang Nguyen Vinh",
+    "creditUrl": "https://unsplash.com/it/foto/una-persona-che-cammina-su-un-sentiero-su-una-montagna-LHPVbymvbsM"
+  },
+  "blog-how-to-find-peace-with-god": {
+    "file": "blog/how-to-find-peace-with-god.webp",
+    "alt": "Morning sunlight across a quiet lakeshore",
+    "credit": "Jonny Gios",
+    "creditUrl": "https://unsplash.com/photos/brown-grass-on-lake-shore-during-daytime-bUK_6Ev7Nu4"
+  },
+  "blog-what-is-grace": {
+    "file": "blog/what-is-grace.webp",
+    "alt": "Sunlight spilling through an open wooden door",
+    "credit": "Vishnu Prasad",
+    "creditUrl": "https://unsplash.com/photos/opened-brown-wooden-door-gzsl3bPX7rY"
+  },
+  "blog-what-is-the-gospel": {
+    "file": "blog/what-is-the-gospel.webp",
+    "alt": "An open doorway leading into a green garden",
+    "credit": "Akram Sadat",
+    "creditUrl": "https://unsplash.com/photos/an-open-door-leading-into-a-lush-green-garden-3Dhk83_Jvm4"
+  },
+  "blog-is-the-bible-reliable": {
+    "file": "blog/is-the-bible-reliable.webp",
+    "alt": "An open Bible on a wooden table",
+    "credit": "Sixteen Miles Out",
+    "creditUrl": "https://unsplash.com/photos/an-open-book-sitting-on-top-of-a-wooden-table-2wsZALRFtuc"
+  },
+  "blog-can-a-christian-lose-their-salvation": {
+    "file": "blog/can-a-christian-lose-their-salvation.webp",
+    "alt": "Golden sunrise over misty hills",
+    "credit": "Lachlan Rennie",
+    "creditUrl": "https://unsplash.com/photos/a-landscape-with-hills-and-trees-ZqJCyVhBoX0"
   }
 }

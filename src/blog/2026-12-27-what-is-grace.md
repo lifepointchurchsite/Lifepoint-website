@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 author: dan
 label: Questions about faith
 topic: "Following Jesus"
-img: lp-alpha-04
+img: blog-what-is-grace
 excerpt: "Discover what Christians mean by grace, why good deeds cannot earn salvation and how God's undeserved love transforms the way we live."
 evergreen: true
 related:
@@ -29,7 +29,7 @@ We don't do good things in order to make God love us. We are freed to do good th
 
 In Luke 15, Jesus tells the story of two sons. One rejects his father and walks away. The other stays home but resents the father's generosity. Both need to rediscover their father's heart.
 
-Tim Keller's *The Prodigal God* (2008) draws out how both outward rebellion and outward respectability can be ways of trying to control our relationship with God. Grace exposes our pride as much as it deals with our shame.
+Both outward rebellion and outward respectability can be ways of trying to control our relationship with God. Grace exposes our pride as much as it deals with our shame.
 
 That means nobody at church has a better claim to God's love because they've been around longer, know more Scripture or have a cleaner past. We're all recipients of a gift.
 
@@ -40,3 +40,9 @@ Not at all. Grace is not God shrugging at the damage we do. Jesus offers forgive
 If you've been exhausting yourself trying to be good enough for God, I'd love you to consider the invitation of Jesus. Come towards him honestly, not with a polished religious CV. [Christian Foundations](/christian-foundations/) is one place to explore what a life shaped by grace looks like.
 
 Dan
+
+---
+
+## Further reading
+
+- Tim Keller, *The Prodigal God* (2008)

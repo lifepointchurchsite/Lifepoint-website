@@ -27,7 +27,7 @@ Throughout the Old Testament, God calls his people to protect people who are eas
 
 In Luke 10, the Good Samaritan is moved by the suffering of a stranger and puts his own time and resources on the line. Jesus makes love of neighbour concrete.
 
-Tim Keller's [Justice in the Bible](https://gospelinlife.com/article/justice-in-the-bible/) describes a vision involving fair treatment, responsibility towards vulnerable people and a recognition that resources are gifts from God. Keller's work *Generous Justice* (2010) develops this connection between grace and justice.
+Biblical justice involves fair treatment, taking responsibility for vulnerable people and recognising that the resources we have are gifts from God. The grace we've received shapes how generously we treat others.
 
 Christians won't necessarily agree about every policy decision. We should be willing to listen, look at evidence, learn from people directly affected and admit when we don't have an easy solution. But we can't make the vulnerability of other people somebody else's problem.
 
@@ -38,3 +38,10 @@ Think about who's easy to overlook in the community where you live. Is there an 
 At Lifepoint, we want to be a church that is a light to the world, not just a gathering on a Sunday. You can learn more about our [community care](/care/) and [generosity](/give/) or explore the biblical question of [work and purpose](/blog/does-my-work-matter-to-god/).
 
 Dan
+
+---
+
+## Further reading
+
+- [Justice in the Bible](https://gospelinlife.com/article/justice-in-the-bible/) · Tim Keller, Gospel in Life
+- Tim Keller, *Generous Justice* (2010)

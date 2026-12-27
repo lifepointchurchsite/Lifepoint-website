@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 author: dan
 label: Questions about faith
 topic: "God, science & reason"
-img: p-guitar
+img: blog-are-miracles-possible
 excerpt: "Can a rational person believe in miracles? Consider natural laws, evidence and the Christian claim that God acts in history."
 evergreen: true
 related:
@@ -21,7 +21,7 @@ If someone told you something extraordinary had happened, you'd be right to ask 
 
 Miracles in the Bible aren't just tricks designed to impress an audience. They are signs of God's action. Jesus heals people, feeds hungry crowds and raises the dead. They point to the kind of world God desires: a world where his creation is made whole.
 
-Science describes the regular patterns of the world. Precisely because we know how things ordinarily happen, we can recognise a claim that something extraordinary has happened. Dan Paterson takes this argument further in [Can you rationally believe in miracles?](https://www.questioningchristianity.com/library/rationally-believe-in-miracles), drawing attention to the assumptions we bring to the question.
+Science describes the regular patterns of the world. Precisely because we know how things ordinarily happen, we can recognise a claim that something extraordinary has happened. The question is whether we've ruled out God's involvement before we even consider the evidence.
 
 If God doesn't exist, a divine miracle obviously isn't an explanation. If God does exist, the possibility of him acting in the world he created can't be ruled out merely by describing its normal behaviour.
 
@@ -38,3 +38,9 @@ Christians pray in the belief that God is able to act. We don't control him, and
 Have a read of [Mark 2](https://www.bible.com/bible/111/MRK.2.NIV). What does Jesus' healing reveal about who he is?
 
 Dan
+
+---
+
+## Further reading
+
+- [Can you rationally believe in miracles?](https://www.questioningchristianity.com/library/rationally-believe-in-miracles) · Dan Paterson, Questioning Christianity

@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 seriesDay: 6
 author: dan
 label: Questions about faith
-img: home-messages
+img: blog-is-the-bible-reliable
 excerpt: "Can you trust the Bible? Explore its ancient manuscripts, literary genres, historical claims about Jesus and how to investigate Scripture honestly."
 evergreen: true
 related:
@@ -32,7 +32,7 @@ The original physical copies of the New Testament books haven't survived. We hav
 
 That sounds alarming until you realise that competing copies allow scholars to compare readings. Differences in spelling, word order and occasional additions are precisely the things that textual criticism investigates. Modern Bible translations commonly mark major disputed passages, such as the longer ending of Mark.
 
-Dan Paterson tackles this directly in [Has the Bible been corrupted?](https://www.questioningchristianity.com/library/bible-corruption). The existence of variants doesn't mean our translations have passed through an endless chain of languages and become unrecognisable. Scholars work from early-language manuscript evidence, not a translation of a translation. See also the [Center for the Study of New Testament Manuscripts](https://www.csntm.org/manuscripts-101/).
+The existence of variants doesn't mean our translations have passed through an endless chain of languages and become unrecognisable. Scholars work from early-language manuscript evidence, not a translation of a translation.
 
 We should distinguish whether we can recover what an author wrote from whether what that author claimed was true. Both matter. They are different historical questions.
 
@@ -42,7 +42,7 @@ A genuine contradiction would mean that two claims cannot both be true in the sa
 
 For example, two people reporting an event may choose different details to include. That does not make every difference easy to resolve, but it gives us a reason to read the whole account and examine the context before making a judgement.
 
-Questioning Christianity's [Answering Bible contradictions](https://www.questioningchristianity.com/library/answering-bible-contradictions) conversation with Dan Paterson and Dave Deane works through examples from both Testaments. Some passages remain difficult, and Christians don't always agree on their interpretation. Don't feel that you have to explain every problem immediately.
+Some passages remain difficult, and Christians don't always agree on their interpretation. Don't feel that you have to explain every problem immediately.
 
 ## Start with the claim at its centre
 
@@ -55,3 +55,11 @@ At Lifepoint, we want people to open their Bibles and think. [Our beliefs](/our-
 If you want to put this into practice, see [how to start reading the Bible](/blog/how-to-read-the-bible/) and [what the Bible is all about](/blog/what-is-the-bible-all-about/). For questions about the centre of Christian faith, read [who is Jesus?](/blog/who-is-jesus/).
 
 Dan
+
+---
+
+## Further reading
+
+- [Has the Bible been corrupted?](https://www.questioningchristianity.com/library/bible-corruption) · Dan Paterson, Questioning Christianity
+- [Center for the Study of New Testament Manuscripts](https://www.csntm.org/manuscripts-101/)
+- [Answering Bible contradictions](https://www.questioningchristianity.com/library/answering-bible-contradictions) · Questioning Christianity

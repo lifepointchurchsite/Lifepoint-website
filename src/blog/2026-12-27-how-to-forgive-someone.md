@@ -32,7 +32,7 @@ Sometimes forgiving is a decision we have to come back to as the hurt resurfaces
 
 If someone has taken something precious from you, forgiveness can sound like you're being asked to absorb the damage and let them get away with it. But the biblical idea of forgiveness takes evil seriously. You don't forgive someone for something that didn't matter.
 
-Tim Keller writes in [Forgive](https://www.thegospelcoalition.org/article/20-quotes-tim-keller-forgiveness/): “In forgiving, rather than retaliating, you make a choice to bear the cost.”
+As Tim Keller puts it, “In forgiving, rather than retaliating, you make a choice to bear the cost.”
 
 Think about Jesus on the cross. Forgiveness isn't achieved by pretending that injustice never happened. There is an extraordinary cost to God's mercy. This gives Christians a reason to resist the cycle in which one person's sin becomes the justification for another person's revenge.
 
@@ -53,3 +53,9 @@ Lifepoint's [care and support team](/care/) can be a starting point for a pastor
 For more on the mercy that shapes Christian forgiveness, read [what is sin in the Bible?](/blog/what-is-sin/) and [how to find peace with God](/blog/how-to-find-peace-with-god/).
 
 Dan
+
+---
+
+## Further reading
+
+- [Forgive](https://www.thegospelcoalition.org/article/20-quotes-tim-keller-forgiveness/) · Tim Keller, The Gospel Coalition

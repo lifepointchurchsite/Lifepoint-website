@@ -27,12 +27,20 @@ It is possible to take a person's beliefs seriously and disagree with them. In f
 
 In [John 14:6](https://www.bible.com/bible/111/JHN.14.NIV), Jesus presents himself as the way to the Father. Notice that the claim is about a person, not about Christians being better than everyone else.
 
-Christianity says our deepest problem can't be solved by making ourselves sufficiently good. God comes to us in Jesus and offers reconciliation as a gift. That leaves no legitimate room for superiority. Tim Keller develops this distinction between religious self-justification and grace in *The Reason for God* (2008) and *The Prodigal God* (2008).
+Christianity says our deepest problem can't be solved by making ourselves sufficiently good. God comes to us in Jesus and offers reconciliation as a gift. That leaves no legitimate room for superiority.
 
 ## What about people who've never heard?
 
-That's a serious question. We know God is just and merciful, and we don't know every person's circumstances. Christians shouldn't presume to make God's final judgement for him. [Who can be saved?](https://www.questioningchristianity.com/library/who-can-be-saved) from Questioning Christianity opens up further discussion of salvation.
+That's a serious question. We know God is just and merciful, and we don't know every person's circumstances. Christians shouldn't presume to make God's final judgement for him.
 
 My encouragement is to explore Jesus for yourself, with the same intellectual honesty you'd hope other people would bring to a conversation about your beliefs. You're welcome to disagree, to ask difficult questions and to keep coming back to them. At [Alpha](/alpha/), that's exactly the kind of conversation we want to make space for.
 
 Dan
+
+---
+
+## Further reading
+
+- [Who can be saved?](https://www.questioningchristianity.com/library/who-can-be-saved) · Dave Deane, Questioning Christianity
+- Tim Keller, *The Reason for God* (2008)
+- Tim Keller, *The Prodigal God* (2008)

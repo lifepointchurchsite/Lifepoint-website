@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 author: dan
 label: Questions about faith
 topic: "God, science & reason"
-img: lp-our-beliefs-01
+img: blog-why-does-god-send-people-to-hell
 excerpt: "Explore the Christian teaching about hell, God's love and justice, human choices and the hope offered through Jesus."
 evergreen: true
 related:
@@ -27,7 +27,7 @@ But God's judgement isn't a licence for Christians to decide the fate of other p
 
 Jesus uses stark images of judgement in Matthew 25. The Bible also speaks of exclusion from God's presence and the final defeat of evil. Christians have debated how to interpret the imagery and the nature of final judgement. We should be honest where these debates exist and not pretend we can produce a detailed map of the afterlife.
 
-My friend Dan Paterson considers this difficult subject in [Does God send people to hell?](https://www.questioningchristianity.com/library/god-send-people-to-hell). A key insight is that we can't separate God's goodness from his response to evil. Nor should we think of salvation as something we deserve because we've been more respectable than others.
+We can't separate God's goodness from his response to evil. Nor should we think of salvation as something we deserve because we've been more respectable than others.
 
 ## Look at the cross
 
@@ -38,3 +38,9 @@ Hell should never be used to manipulate people into joining a church. The invita
 If this is a question you carry personally, you're welcome to talk with someone at [Lifepoint](/connect/). You don't need to pretend it's easy.
 
 Dan
+
+---
+
+## Further reading
+
+- [Does God send people to hell?](https://www.questioningchristianity.com/library/god-send-people-to-hell) · Dan Paterson, Questioning Christianity

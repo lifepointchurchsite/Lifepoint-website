@@ -32,13 +32,13 @@ Think about the difference between explaining the way the universe works and exp
 
 One particularly interesting line of evidence is cosmic fine-tuning. Physicists study how the properties of the universe affect whether complex matter, stars and life can exist. Some of those properties appear unusually well suited to a life-permitting universe.
 
-My friend Dan Paterson at Questioning Christianity works through this in [Five objections to the fine-tuning argument](https://www.questioningchristianity.com/library/5-objections-to-the-fine-tuning-argument). What I appreciate is his modest conclusion: the argument adds weight to the case for a Creator rather than claiming to prove the whole Christian story in one scientific calculation. Other explanations, including a multiverse or an as-yet-unknown physical necessity, are debated. They deserve a fair hearing.
+I wouldn't claim that the fine-tuning of the universe proves the whole Christian story in one scientific calculation. It adds weight to the case for a Creator. Other explanations, including a multiverse or an as-yet-unknown physical necessity, are debated. They deserve a fair hearing.
 
-Dave Deane's [Does science disprove God?](https://www.questioningchristianity.com/library/does-science-disprove-god) also makes a helpful point: discovering how something works need not rule out a deeper explanation of why there is something to investigate. Christians shouldn't rely on gaps in scientific knowledge as evidence for God.
+Discovering how something works need not rule out a deeper explanation of why there is something to investigate. Christians shouldn't rely on gaps in scientific knowledge as evidence for God.
 
 ## What about miracles?
 
-If God exists and sustains the natural order, a miracle isn't automatically impossible just because it is unusual. Whether one actually happened is another question, requiring evidence. Dan explores this difference in [Can you rationally believe in miracles?](https://www.questioningchristianity.com/library/rationally-believe-in-miracles). That is particularly relevant to the Christian claim that Jesus rose from the dead.
+If God exists and sustains the natural order, a miracle isn't automatically impossible just because it is unusual. Whether one actually happened is another question, requiring evidence. That is particularly relevant to the Christian claim that Jesus rose from the dead.
 
 The point is to consider the arguments together. A life-permitting cosmos, our sense of justice, the intelligibility of the world and the person of Jesus are separate strands of inquiry. They don't all stand or fall on one argument.
 
@@ -61,3 +61,11 @@ At [Alpha](/alpha/) there's room for precisely these kinds of questions. You don
 Meaning, morality and the historical claims of Jesus offer starting points, not shortcuts around thinking. If you're considering these questions, [a Christian perspective on the meaning of life](/blog/what-is-the-meaning-of-life/) and [how faith and doubt can coexist](/blog/can-i-be-a-christian-and-have-doubts/) may help you explore them.
 
 Dan
+
+---
+
+## Further reading
+
+- [Five objections to the fine-tuning argument](https://www.questioningchristianity.com/library/5-objections-to-the-fine-tuning-argument) · Dan Paterson, Questioning Christianity
+- [Does science disprove God?](https://www.questioningchristianity.com/library/does-science-disprove-god) · Dave Deane, Questioning Christianity
+- [Can you rationally believe in miracles?](https://www.questioningchristianity.com/library/rationally-believe-in-miracles) · Dan Paterson, Questioning Christianity

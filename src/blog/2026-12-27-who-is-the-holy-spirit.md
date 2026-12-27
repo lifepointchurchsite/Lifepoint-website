@@ -27,8 +27,6 @@ There's a thread running through the whole Bible here. God dwells with his peopl
 
 The Spirit helps us see Jesus more clearly, gives us courage to follow him, empowers us to serve others and forms his character in us. Galatians 5 describes the fruit of the Spirit, including love, patience and self-control. These are not marks of spiritual performance; they are signs of God transforming people over time.
 
-Tim Keller's [The Fruit of the Spirit: The Character of Christ](https://gospelinlife.com/series/the-fruit-of-the-spirit-the-character-of-christ/) explores that kind of transformation.
-
 Christians also believe the Spirit gives gifts to build up the church (1 Corinthians 12). Christians take different views on some of these gifts, but the purpose is clear: loving and serving others, rather than making ourselves look impressive.
 
 ## How do I begin?
@@ -38,3 +36,9 @@ You don't need to manufacture a particular experience. Ask God honestly to help 
 If you'd like to pray with someone or explore what this means in practice, our [prayer ministry](/prayer/) is a good next step.
 
 Dan
+
+---
+
+## Further reading
+
+- [The Fruit of the Spirit: The Character of Christ](https://gospelinlife.com/series/the-fruit-of-the-spirit-the-character-of-christ/) · Tim Keller, Gospel in Life

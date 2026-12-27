@@ -27,7 +27,7 @@ If you're caring for children, teaching, running a business, working a trade, cl
 
 It's possible to go to the opposite extreme and make career success the thing that gives life meaning. But then your work has to convince you that you matter, every single day. That's a heavy load.
 
-Tim Keller and Katherine Leary Alsdorf's *Every Good Endeavour* (2012, US title *Every Good Endeavor*) explores the Christian story of creation, fall and redemption in relation to work. The gospel gives us an identity that allows work to be significant without making it ultimate.
+The gospel gives us an identity that allows work to be significant without making it ultimate.
 
 ## What might faith change on Monday?
 
@@ -38,3 +38,9 @@ And it changes the way we rest. We are human beings, not machines. God doesn't n
 Your work can be an expression of love for God and neighbour. It is one of the ordinary places where following Jesus happens. Explore more about [God's purpose for our lives](/blog/what-is-the-meaning-of-life/) or connect with a [small group](/small-groups/).
 
 Dan
+
+---
+
+## Further reading
+
+- Tim Keller and Katherine Leary Alsdorf, *Every Good Endeavour* (2012; US title *Every Good Endeavor*)

@@ -25,7 +25,7 @@ But the New Testament doesn't promise that every Christian will be healed immedi
 
 ## Faith is not a technique for controlling God
 
-We pray because God is good, able to act and welcomes us to bring our needs to him. Faith means trusting him, not mastering a formula to guarantee a particular outcome. Questioning Christianity's Dave Deane explores this directly in [Will God heal me if I have enough faith?](https://www.questioningchristianity.com/library/will-god-heal-me-if-i-have-enough-faith).
+We pray because God is good, able to act and welcomes us to bring our needs to him. Faith means trusting him, not mastering a formula to guarantee a particular outcome.
 
 Sometimes well-meaning Christians say things that place an unbearable burden on the person who is already suffering. We need to avoid making promises on God's behalf that Scripture doesn't make.
 
@@ -38,3 +38,9 @@ The church has a responsibility to walk alongside people regardless of the outco
 You are welcome to ask our [Lifepoint care team](/care/) for support or [ask for prayer](/prayer/). We want you to know that your suffering isn't something you need to face alone.
 
 Dan
+
+---
+
+## Further reading
+
+- [Will God heal me if I have enough faith?](https://www.questioningchristianity.com/library/will-god-heal-me-if-i-have-enough-faith) · Dave Deane, Questioning Christianity

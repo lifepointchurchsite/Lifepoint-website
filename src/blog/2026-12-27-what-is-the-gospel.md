@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 seriesDay: 4
 author: dan
 label: Questions about faith
-img: pg-baptism-04
+img: blog-what-is-the-gospel
 excerpt: "The gospel is the good news that Jesus died for our sins and rose as King to reconcile us to God, renew creation and make his home with us."
 evergreen: true
 related:
@@ -30,7 +30,7 @@ In Genesis, God creates a beautiful world and places human beings within it, mad
 
 Even when humanity turns away, God doesn't give up on that purpose. He calls Abraham and promises to bless all the families of the earth through him. When he rescues Israel from slavery in Egypt, he tells them to build a sanctuary so he can live among them ([Exodus 25:8](https://www.bible.com/bible/111/EXO.25.NIV)). Later, the temple in Jerusalem becomes a sign of his presence among his people. But there is still a problem. How can a holy God dwell with people who keep turning from him?
 
-This is one of the themes I find particularly helpful in the work of New Testament scholar N. T. Wright. The temple points to something far greater: God's intention to fill his creation with his presence. Wright develops this idea in [Preaching the Cross in Dark Times](https://www.ntwrightonline.org/wp-content/uploads/2021/02/Preaching-the-Cross-V1-1.pdf). If you'd like to trace that theme from Genesis to Revelation, I've written more about it in [what the Bible is all about](/blog/what-is-the-bible-all-about/).
+The temple points to something far greater: God's intention to fill his creation with his presence. If you'd like to trace that theme from Genesis to Revelation, I've written more about it in [what the Bible is all about](/blog/what-is-the-bible-all-about/).
 
 ## What's gone wrong?
 
@@ -50,9 +50,7 @@ This is why Christians talk about grace. In Ephesians 2:8–10, Paul explains th
 
 We may wonder why God couldn't simply forgive everybody without the cross. Forgiveness is more than deciding that the damage never mattered. If someone destroys something precious to you, restoring the relationship involves somebody bearing the cost.
 
-Dan Paterson explores this tension in [Why couldn't God just forgive us without Jesus dying?](https://ymi.today/2023/04/why-couldnt-god-just-forgive-us-without-jesus-dying/), adapted from Questioning Christianity. The cross brings God's justice and mercy together. Jesus willingly lays down his life (John 10:17–18); God doesn't ignore evil, but in Christ bears its cost and opens the way for reconciliation.
-
-For another introduction, Questioning Christianity's [What is the Gospel? video](https://www.questioningchristianity.com/new-here) is a helpful way to explore the message of Jesus.
+The cross brings God's justice and mercy together. Jesus willingly lays down his life (John 10:17–18); God doesn't ignore evil, but in Christ bears its cost and opens the way for reconciliation.
 
 ## News, not just advice
 
@@ -72,7 +70,7 @@ Read the final pages of the Bible. In [Revelation 21:1–5](https://www.bible.co
 
 That is where this story has been heading all along. The God who walked in the garden, dwelt among his people and came to us in Jesus will one day make his home with us in a world made new. In the meantime, the Holy Spirit lives in believers (Romans 8:9–11). We aren't simply waiting for the day when God will be present. By his Spirit, he is with us now.
 
-As N. T. Wright explains in [Resurrection and the Renewal of Creation](https://ntwrightonline.org/wp-content/uploads/2020/03/Resurrection-eBook-Updated.pdf), the bodily resurrection of Jesus is the beginning and guarantee of the renewal of creation. That means our relationships, our work, our bodies and the way we treat our neighbours matter. As we follow Jesus, we get to live in light of the future he has promised. We don't bring that future about by our own efforts; we get to participate in what God is doing.
+The bodily resurrection of Jesus is the beginning and guarantee of the renewal of creation. That means our relationships, our work, our bodies and the way we treat our neighbours matter. As we follow Jesus, we get to live in light of the future he has promised. We don't bring that future about by our own efforts; we get to participate in what God is doing.
 
 If I think of the gospel only as forgiveness, I can end up treating salvation as a transaction. But forgiveness is the way God brings me back into relationship with himself. The gift he wants me to receive is not merely a clean record. It's life with him.
 
@@ -87,3 +85,12 @@ If you'd like to explore further, [how to become a Christian](/blog/how-to-becom
 If you want to follow the story behind that good news, read [what the Bible is all about](/blog/what-is-the-bible-all-about/). And if the language of sin is unfamiliar, [what is sin in the Bible?](/blog/what-is-sin/) explains why Christians believe we need God's grace. [Christian Foundations](/christian-foundations/) can help you take the next step.
 
 Dan
+
+---
+
+## Further reading
+
+- [Preaching the Cross in Dark Times](https://www.ntwrightonline.org/wp-content/uploads/2021/02/Preaching-the-Cross-V1-1.pdf) · N.T. Wright
+- [Why couldn't God just forgive us without Jesus dying?](https://ymi.today/2023/04/why-couldnt-god-just-forgive-us-without-jesus-dying/) · Dan Paterson, YMI
+- [An introduction to Christianity](https://www.questioningchristianity.com/new-here) · Questioning Christianity
+- [Resurrection and the Renewal of Creation](https://ntwrightonline.org/wp-content/uploads/2020/03/Resurrection-eBook-Updated.pdf) · N.T. Wright

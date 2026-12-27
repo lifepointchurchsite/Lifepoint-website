@@ -6,7 +6,7 @@ modifiedDate: "2026-12-27"
 author: dan
 label: Questions about faith
 topic: "Following Jesus"
-img: lp-about-04
+img: blog-can-a-christian-lose-their-salvation
 excerpt: "Explore Christian assurance, biblical promises and warnings, and why struggling believers can keep turning towards Jesus."
 evergreen: true
 related:
@@ -27,7 +27,7 @@ Our confidence isn't meant to come from measuring how impressive our faith feels
 
 Passages like Hebrews 3 and 6 warn readers against hardening their hearts or turning away from Christ. Christians have different understandings of how these warnings fit with God's promises of perseverance. Some believe genuinely saved people will be sustained by God to the end; others believe a believer can deliberately turn away. Both take the warnings seriously.
 
-Dan Paterson explains these perspectives in [Can a Christian lose their salvation?](https://www.questioningchristianity.com/library/once-saved). It's a useful resource because this debate deserves more than a slogan.
+This debate deserves more than a slogan.
 
 ## What if I'm struggling right now?
 
@@ -40,3 +40,9 @@ If you're struggling, come towards Jesus honestly. Tell him what's going on. Ask
 [Explore what grace means](/blog/what-is-grace/) or contact our [pastoral team](/connect/).
 
 Dan
+
+---
+
+## Further reading
+
+- [Can a Christian lose their salvation?](https://www.questioningchristianity.com/library/once-saved) · Dan Paterson, Questioning Christianity

@@ -26,7 +26,7 @@ A typical Alpha session includes food or a cuppa, a short video or talk, and a d
 
 Alpha isn't a test of your Bible knowledge. You don't have to agree with the video or with the people at your table. You don't have to commit to the whole course before you've tried it.
 
-[Alpha Australia](https://alpha.org.au/try/) describes Alpha as open conversations offered without cost or pressure. Local details vary, so have a look at our current Alpha information for dates and arrangements.
+Alpha is an open conversation with no cost or pressure. Local details vary, so have a look at our current Alpha information for dates and arrangements.
 
 ## Why make space for this conversation?
 
@@ -34,7 +34,7 @@ There are not many places where people can discuss their deepest convictions wit
 
 The Gospels often record Jesus speaking with people over meals. In Luke 19 he goes to the home of Zacchaeus, a man others would have rather avoided. In John 4 he has a long conversation with a Samaritan woman whose questions take some surprising turns. Jesus is willing to engage actual people, not just abstract arguments.
 
-[Alpha Australia](https://alpha.org.au/what-is-alpha/) describes its approach as three elements: a chance to connect, a presentation of Christian ideas, and an open conversation. Alpha is not an attempt to reproduce those conversations exactly. It is a practical way to give people time and space to consider Christian claims, listen to each other's experiences and ask questions about Jesus, prayer, faith and the Holy Spirit.
+Alpha is built around a chance to connect, a presentation of Christian ideas and an open conversation. It's a practical way to give people time and space to consider Christian claims, listen to each other's experiences and ask questions about Jesus, prayer, faith and the Holy Spirit.
 
 You can come if you've never been in a church, if you've walked away from one, or if you've been a Christian for years but would like to revisit what it's all about. You don't have to agree with the person sitting next to you. A willingness to listen is a good place to begin.
 
@@ -49,3 +49,10 @@ If you're in the City of Moreton Bay, [find out about Alpha at Lifepoint](/alpha
 If you're wondering what questions you can bring, try [who is Jesus?](/blog/who-is-jesus/) or [can I have doubts and still be a Christian?](/blog/can-i-be-a-christian-and-have-doubts/). If you've never visited a church, see [what to expect at church](/blog/what-to-expect-at-church/).
 
 Dan
+
+---
+
+## Further reading
+
+- [Try Alpha](https://alpha.org.au/try/) · Alpha Australia
+- [What is Alpha?](https://alpha.org.au/what-is-alpha/) · Alpha Australia
