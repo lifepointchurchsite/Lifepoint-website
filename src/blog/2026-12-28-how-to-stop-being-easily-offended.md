@@ -19,8 +19,6 @@ Start by slowing down the time between feeling offended and deciding what the ot
 
 “No offence” is a funny phrase, isn’t it? It’s usually a little courtesy announcement to let you know you’re about to be offended.
 
-And sometimes the person doesn’t even have to say anything. You send a message. They read it. Three hours later you’ve received precisely zero replies and written an entire biography of this incredibly selfish individual.
-
 ## The cordless vacuum incident
 
 A few years ago I needed to get a power cord through the side of a cupboard so I could charge my cordless vacuum. I didn’t have the right drill bit to cut a hole big enough for the plug.
@@ -32,6 +30,26 @@ I’d just drill lots of little holes in a circle.
 It would be fair to say the cupboard suffered.
 
 James says something quite specific about human anger. It doesn’t produce the righteousness God desires. You might be absolutely right about the hole you need to make and be doing an extraordinary amount of damage with the tool you’ve chosen to make it.
+
+## How long did it take you to write their biography?
+
+Somebody walks straight past you on Sunday. You say hello. Nothing.
+
+By the time you get to the car you’ve got a reasonably comprehensive understanding of their character, their motives and the sort of people they’re interested in talking to now they’ve got a bit of responsibility around the place.
+
+What do you actually know?
+
+You said hello and didn’t hear anything back.
+
+One of the things anger does extraordinarily well is simplify the world. There are good people and bad people and, in a remarkable coincidence, I’m nearly always one of the good ones.
+
+Keep reading James 1. A few verses after he tells us to be quick to listen, James describes a bloke having a good look at himself in the mirror, walking away and immediately forgetting what he looks like.
+
+Imagine reading that chapter in the morning and thinking, “Gee, I hope so-and-so reads this.” How quickly have I walked away from the mirror?
+
+What if I let James finish his sentence about me before I start composing one about you? If I walked straight past you because I’d just heard some awful news and was trying to get to the car without bursting into tears, how would I hope you’d interpret my silence?
+
+What would it cost me to allow you that same possibility?
 
 ## What am I trying to achieve?
 

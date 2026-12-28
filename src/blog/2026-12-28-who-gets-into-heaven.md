@@ -33,6 +33,22 @@ In Titus 3 Paul makes a list of the sorts of people you’d imagine God might ha
 
 The most uncomfortable word in that paragraph is *we*. Paul includes himself. And these are the very people he says God saved because of his mercy.
 
+## How confident a flyer are you?
+
+Imagine two people on a plane out of Brisbane. One’s asleep before they’ve finished the safety demonstration. The other one’s sitting bolt upright, gripping both armrests, praying quite a bit more enthusiastically than they’ve prayed in years.
+
+Which one’s going to get there first?
+
+We can give people the impression that the thing that gets you to heaven is how much faith you’ve managed to generate. Which is pretty ordinary news if you’re the bloke hanging onto the armrests.
+
+One of Paul’s favourite ways of describing a Christian is someone who’s *in Christ*. Have a look at 1 Corinthians 1:30. Paul’s writing to a church full of people who’ve been comparing themselves with each other. He tells them who’s responsible for them being in Christ in the first place. God is. And where do they get the right standing with God they so desperately need? From Jesus himself.
+
+In Romans 6:3–5 Paul uses baptism to explain how closely our lives have become joined to Jesus. His death counts for us. His resurrection tells us where we’re headed.
+
+There’s a world of difference between standing at the window at Brisbane Airport agreeing that planes can fly and actually getting on one. You can get on with your knees knocking.
+
+If you’ve been spending a fair bit of time lately examining the quality of your faith, can I encourage you to spend some of that time having a good look at the person you’re trusting?
+
 ## Thomas wants directions
 
 The night before he dies, Jesus tells his friends he’s going to prepare a place for them in his Father’s house. Thomas points out that they don’t even know where he’s going. How on earth are they going to know the way?
@@ -53,3 +69,4 @@ Dan
 
 - [John 14:1–7](https://www.bible.com/bible/111/JHN.14.NIV)
 - [Titus 3:3–8](https://www.bible.com/bible/111/TIT.3.NIV)
+- [Romans 6:3–5](https://www.bible.com/bible/111/ROM.6.NIV)

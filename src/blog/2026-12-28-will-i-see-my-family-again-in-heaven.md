@@ -31,6 +31,22 @@ Jesus says that when people rise they won’t marry or be given in marriage. Tha
 
 I wonder if some of the very best things I experience in my family now will be opened up to people who’ve never had a family like that.
 
+## Why does Jesus bring up three names?
+
+It’s easy to get so caught up in what Jesus says about marriage that we miss the second half of his answer.
+
+Jesus takes these men back to the burning bush, where God introduces himself to Moses as the God of Abraham, the God of Isaac and the God of Jacob (Mark 12:26–27).
+
+How long have those three blokes been dead by the time Moses comes along?
+
+And God’s still introducing himself by telling people about his relationship with them.
+
+Jesus’ point is that the Sadducees have badly underestimated the power of God. Death hasn’t brought those relationships to an end. The God who made promises to Abraham, Isaac and Jacob is quite capable of raising them.
+
+I find it incredibly moving that we get their names. When you’re grieving you’re rarely sitting around wondering about the future of the human race in general. You want to know about one particular person. You’d love to hear the way they say your name when they pick up the phone.
+
+I can’t get a detailed picture of a family reunion out of the burning bush. But I can see why Jesus thought it mattered that God was still happy to be known as their God. And there’s another passage where the very question worrying a group of Christians is whether the people they love are going to miss out.
+
 ## One little word I’d hang onto
 
 In 1 Thessalonians 4 the church is worried that the Christians who’ve died will miss out when Jesus returns. Paul says the dead in Christ will rise first. Then those still alive will be caught up *together* with them to meet Jesus.

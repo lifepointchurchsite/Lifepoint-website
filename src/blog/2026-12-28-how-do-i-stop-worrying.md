@@ -31,6 +31,24 @@ I love that Jesus includes the sleeping. He could have gone straight from planti
 
 Jesus is describing the kingdom of God. How much of my worry comes from quietly assuming that everything God wants to do in my family, my church and the lives of the people I love depends on me being awake and onto it?
 
+## What would you do to the seed?
+
+Imagine heading out into the veggie garden before work, digging up the seed you planted yesterday, having a good look at it and popping it back in. Then doing it again when you get home.
+
+Any luck?
+
+I reckon my phone lets me do that about thirty times a day. Has the email been read? Have they replied? When were they last online?
+
+There’s a lovely little sequence in Mark 4:28. First the stalk, then the head, then the full grain. If you went out looking for grain on the day the stalk appeared you could come back inside and quite honestly report that there was absolutely nothing to harvest.
+
+You’d be right. You’d also have missed the very thing you went out to see.
+
+Think of someone you’ve been praying for. Maybe you’re desperate for a relationship to be put back together. You’ve apologised. For the first time in months they’ve been willing to sit down and have a coffee with you. It’d be very easy to spend the whole coffee trying to get them to promise that everything’s OK now.
+
+What would it look like to be grateful for the coffee?
+
+Jesus is telling us how God’s kingdom grows. He hasn’t promised me that every relationship will end up the way I want it to. He has given me a very good reason to stop confusing what I can see with everything God is doing.
+
 ## Pack a pillow
 
 Keep reading Mark 4. Now there’s a storm, the boat’s filling up and somebody’s asleep on a cushion.

@@ -33,6 +33,24 @@ He says the thorn keeps that experience from going to his head. That’s somethi
 
 What he discovers next is something I’d love us all to know. Jesus tells him his grace is sufficient. How do you find out whether Jesus really is enough? Usually at the point where you’ve run out of whatever else you were counting on.
 
+## Which key would you try last?
+
+Imagine I put a locked box on a stool in front of you. Inside is the thing Paul’s been talking about. The power of Christ at work in your life.
+
+I hand you a bunch of keys. There’s one for everything you’ve learnt over the years. One for your natural ability. A very shiny one for that extraordinary experience of God you had on camp when you were seventeen.
+
+And there’s an ugly old bent one you’re fairly sure you could throw out.
+
+What if that’s the one that opens the box?
+
+I find it very easy to imagine how much more useful I’d be to God if he’d sort out this one thing in my life. Paul asked three times for his thorn to go. I think we sometimes rush past those prayers because we know how the story ends. Paul wanted it gone badly enough to keep asking.
+
+Read the answer Jesus gives him in 2 Corinthians 12:9. Whose power is it? Whose weakness is it?
+
+If it’s *my* power we’re talking about, my weakness is a fairly significant problem. If it’s the power of Jesus, there’s a possibility I’ve been ruling myself out on the basis of the one thing that’s finally got me asking him for help.
+
+That’s something I can explore with God about my own pain. I’d be very slow to hand somebody else a rusty key and tell them I’d worked out what their suffering was for.
+
 ## Somewhere to pitch a tent
 
 Paul uses a beautiful expression in verse 9. He wants the power of Christ to rest on him. The picture behind that word is of pitching a tent.

@@ -35,6 +35,20 @@ I reckon sometimes we’d like to skip that bit. We’ve got a job offer and we�
 
 Try turning the volume down on some of the other voices for ten minutes. [Read a bit of a Gospel](/blog/how-to-read-the-bible/). Pay attention to what Jesus gets excited about, who he makes time for, what makes him angry. Ask him where your life is out of step with his.
 
+## What if Friday comes and I haven’t heard anything?
+
+When my kids are little I’m very happy to tell them to put their socks on. There does come a point in their development where I’m hoping they’ll be able to look at their feet, look at their shoes and work a few things out for themselves.
+
+If one of my adult kids rang me every morning for permission to put their socks on, I’d be a bit concerned about how the parenting had gone.
+
+I wonder whether sometimes what we experience as God’s silence is room to exercise the wisdom he’s been growing in us.
+
+Take the job offer. Could you do the work honestly? What would those hours mean for the people you’ve made commitments to? Is there somebody who knows you well enough to ask why the title on the business card matters quite so much to you?
+
+You might pray, talk those questions through, read James 1:5, ask God for wisdom and end up with two perfectly good options.
+
+You’re allowed to make a decision. You can even tell people, “I’ve prayed about it and I reckon this is a good idea.” That leaves a fair bit more room for a friend to say, “Have you thought about this?”
+
 ## What if I get it wrong?
 
 There’s a world of difference between “I wonder if God might be saying this” and “God told me you should marry me.”
@@ -53,3 +67,4 @@ Dan
 
 - [John 10:1–30](https://www.bible.com/bible/111/JHN.10.NIV)
 - [1 Thessalonians 5:19–22](https://www.bible.com/bible/111/1TH.5.NIV)
+- [James 1:5](https://www.bible.com/bible/111/JAS.1.NIV)

@@ -39,6 +39,22 @@ After they’ve eaten, Jesus asks Peter three times whether he loves him. By the
 
 And each time Peter says he loves Jesus, Jesus gives him someone to love. Look after my sheep.
 
+## Have you put yourself on the bench?
+
+There are a couple of ways I reckon we can get stuck after we’ve failed.
+
+One is to quietly relegate ourselves. I believe Jesus forgives me. If you asked me whether Jesus could use someone who’d done what I’ve done, I’d probably say yes. I just happen to know a bit more about me than you do.
+
+The other is to spend the rest of my life trying to pay him back. You can get an awful lot done for a church that way. You can also be absolutely exhausted and terrified of letting anyone down.
+
+Have a look at Isaiah 6. Isaiah finds himself in the presence of God and the thing he’s desperately conscious of is his mouth. He’s a man of unclean lips. A coal from the altar touches those lips and he’s told his guilt has been taken away. Then God asks who’ll go and speak for him.
+
+What part of Isaiah do you reckon he’s going to use?
+
+A coal from the altar for Isaiah. A charcoal fire on the beach for Peter. And in both stories God deals with the guilt before he gives the bloke a job.
+
+Get that order around the wrong way and every time you serve somebody you’ll be wondering how much you’ve still got left to pay.
+
 ## Whose sheep are they?
 
 That little word *my* matters. The people Peter will care for belong to Jesus. They’re precious to him. They don’t exist to help Peter feel better about himself.
@@ -61,3 +77,4 @@ Dan
 
 - [John 18:15–27](https://www.bible.com/bible/111/JHN.18.NIV)
 - [John 21:1–19](https://www.bible.com/bible/111/JHN.21.NIV)
+- [Isaiah 6:1–8](https://www.bible.com/bible/111/ISA.6.NIV)

@@ -35,6 +35,20 @@ I understand why I’d need Jesus to help me go hungry. Why would I need him to 
 
 Maybe because when there’s plenty in the fridge and money in the bank it’s incredibly easy to go for days without the slightest awareness that I need Jesus at all. Then the circumstances change and I discover what I’ve actually been depending on.
 
+## I’d have left these two names out
+
+If you were putting together a talk on how to be happy, where would you start?
+
+Paul starts this bit of his letter by asking two women in the church to sort out a disagreement. He names them. Euodia and Syntyche. Imagine being there the Sunday somebody read that out.
+
+And he asks a third person to help them. These are women who’ve worked alongside Paul telling people about Jesus. Apparently you can do that and still need a hand to get along.
+
+A couple of verses later he tells the whole church to rejoice in the Lord. Then he tells them to let everyone see how gentle they are. I wonder who’d be in the best position to tell whether Euodia was getting any gentler?
+
+I find it very appealing to skip down to verse 8, find something lovely to think about and go for a walk along the waterfront. Quite often the thing I’m trying to stop thinking about on my walk is the conversation I need to have with somebody.
+
+Paul goes on to say, in verse 9, to put into practice what we’ve seen and heard from him. You can learn a fair bit about contentment on a walk. You might learn a bit more by asking the person you’ve fallen out with to come along.
+
 ## Don’t stop at verse 13
 
 In the very next breath Paul tells his friends how good it was of them to share in his trouble.

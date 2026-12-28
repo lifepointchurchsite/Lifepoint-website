@@ -39,6 +39,22 @@ There’s a whole community of people somewhere outside those barns. You’d nev
 
 ## A different way to spend
 
+When I preached on this I used ten pineapples. Let’s say they represent everything that came in on payday. You might be looking at the bloke next to you thinking his pineapples are considerably larger than yours. Fair enough.
+
+Take one of yours and put it to one side.
+
+That’s the idea behind a tithe. A tenth. And there’s a lovely old Bible word, *firstfruits*, that gets at the question of when you do it. When the first bit of the crop comes in, before you’ve had a chance to spend the lot, you give some back to God.
+
+Is God worth one pineapple?
+
+Of course he isn’t. He’s worth all ten.
+
+That’s where I reckon I can miss the point of generosity even when I’m giving regularly. I can give God his pineapple and then be quite offended if he has an opinion about the other nine.
+
+Go back and read Matthew 6:21 carefully. Which way round does Jesus put it? I’d have said, “Show me where your heart is and I’ll tell you where your money will go.” Jesus says your heart will follow your treasure.
+
+Ever put some money towards helping somebody do something and found yourself suddenly very interested in how it was going? You’ve sent a little bit of your heart ahead of you.
+
 What would change if, before deciding what to do with your next pay, you asked God, “Who else did you have in mind when you gave me this?”
 
 If you’re struggling to put food on the table, you might be the very person he’s got in mind when someone else asks that question. [Let us know](/care/).
@@ -55,3 +71,4 @@ Dan
 
 - [Luke 12:13–34](https://www.bible.com/bible/111/LUK.12.NIV)
 - [Matthew 6:19–34](https://www.bible.com/bible/111/MAT.6.NIV)
+- [Proverbs 3:9–10](https://www.bible.com/bible/111/PRO.3.NIV)

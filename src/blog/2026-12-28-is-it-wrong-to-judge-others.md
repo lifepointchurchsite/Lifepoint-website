@@ -37,6 +37,22 @@ So before you post a comment about the character of somebody you’ve never met,
 
 Where does the thing I’m about to challenge in them show up in me?
 
+## Can I borrow your measuring tape?
+
+There’s a line just before the bit about the plank that I find even more confronting. Jesus says the measure you use for other people will be used for you (Matthew 7:2).
+
+How do I measure someone else’s parenting? I can quite comfortably do it in about forty seconds in the checkout queue at Woolies.
+
+How would I like you to assess my parenting? Well, you’ll need a bit of background. How much sleep we got last night, what happened at school yesterday, what I’ve already tried. Ideally you’d come and live with us for a few years before forming too strong an opinion.
+
+Could I borrow some of that very generous measuring tape for the family in front of me?
+
+Here’s the thing I keep coming back to. If my sense of being OK with God depends on how I measure up, it’s going to be incredibly difficult for me to give up measuring you. I need somebody to come in behind me.
+
+What happens if I take my own plank to Jesus and discover he knows the full extent of it, has gone to the cross for me and is willing to forgive me?
+
+For a start, I can afford to tell the truth about myself. And I’m finally free to help you without needing you to be worse than me.
+
 ## Try going first
 
 Imagine the difference between “You’re always on your phone when I’m talking to you” and “I realised last night you were telling me about your day and I was answering emails. I’m sorry. Could we both leave our phones off the table tonight?”

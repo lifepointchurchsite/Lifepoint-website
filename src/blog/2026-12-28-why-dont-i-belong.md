@@ -33,6 +33,22 @@ In Galatians 3 and 4 Paul writes to people who’ve been given very good reasons
 
 Paul says that through faith in Jesus they’re already God’s children. God has sent the Spirit of his Son into their hearts so they can call him Dad. And if they’re children, they’re heirs. They get the family inheritance.
 
+## What would you give yourself out of ten?
+
+Terrible question, isn’t it? Out of ten for what?
+
+Exactly. We all pick something. How good am I at my job? How many people would call me a close friend? What do my kids think of me? And then we take our mark for that one thing and use it to work out how much we’re worth.
+
+The trouble with getting a nine is you’ve got to get up tomorrow and do it again.
+
+Have a look at the order of events in Galatians 4:4–7. God sends his Son to bring us into his family. Then, because we’re his children, he sends the Spirit of his Son into our hearts.
+
+I’d have been tempted to put that the other way round. When I finally feel close to God, when praying comes naturally and I’ve got a bit of evidence that I’m getting the hang of this Christianity business, I’ll be able to say with some confidence that I’m one of his kids.
+
+Paul reckons one of the first things the Spirit helps us do is cry out to our Father. When do kids cry out for Dad? Usually when they’ve got themselves into something they can’t get themselves out of.
+
+What if the very moment you feel least qualified to belong is a really good time to call out to him?
+
 ## A family ought to feel like one
 
 It’d be pretty ordinary to tell someone they belong to God’s family and then leave them standing on their own every Sunday.
