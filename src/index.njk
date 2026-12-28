@@ -41,23 +41,93 @@ steps:
 </section>
 
 {% set latestNews = [] %}
-{% for p in collections.posts %}{% if latestNews.length < 3 %}{% set latestNews = (latestNews.push(p), latestNews) %}{% endif %}{% endfor %}
+{% for p in collections.posts %}{% if latestNews.length < 5 %}{% set latestNews = (latestNews.push(p), latestNews) %}{% endif %}{% endfor %}
 {% if latestNews.length %}
+<style>
+  .latest-track { display:contents }
+  .latest-dots { display:none }
+  .latest-head h2, .latest-head a, .latest-item, .latest-item small { font-weight:400 }
+  @media not all and (max-width:650px) { .latest-item:nth-child(n+4) { display:none } }
+  .latest-item { justify-content:flex-end; padding-top:3.25rem; min-height:150px; }
+  .latest-item time { position:absolute; top:.8rem; left:1rem; padding:.28rem .65rem; border-radius:2rem; background:#10181ddb; color:white; font:400 .75rem/1.3 var(--body); }
+  .latest-item:before { background:linear-gradient(0deg,#05090df5,rgba(5,9,13,.72) 42%,transparent 86%) }
+  @media(max-width:650px) {
+    .latest { padding:0 }
+    .latest-inner { display:block; padding:1rem 0 .35rem }
+    .latest-head { margin:0 4vw .75rem }
+    .latest-track {
+      display:flex; gap:3vw; padding:0 4vw; overflow-x:auto;
+      scroll-snap-type:x mandatory; scroll-padding-inline:4vw; scrollbar-width:none;
+    }
+    .latest-track::-webkit-scrollbar { display:none }
+    .latest-item {
+      flex:0 0 62vw; min-width:0; min-height:62vw;
+      padding:4rem 1rem 1rem; gap:.35rem; scroll-snap-align:start;
+      font-size:clamp(1.08rem,4.85vw,1.32rem); line-height:1.16; font-weight:400;
+      overflow-wrap:anywhere; text-wrap:pretty;
+    }
+    .latest-item img { object-position:50% 50% }
+    .latest-item:before { background:linear-gradient(0deg,#04070bf7,rgba(4,7,11,.68) 34%,transparent 70%) }
+    .latest-item:last-child { scroll-snap-align:end }
+    .latest-item:only-child { flex-basis:92vw }
+    .latest-item:after { content:none }
+    .latest-item:focus-visible { outline-offset:-3px }
+    .latest-item small { font-size:.61rem }
+    .latest-dots { display:flex; justify-content:center }
+    .latest-dots button { width:2.75rem; height:2.75rem; padding:0; border:none; background:none; cursor:pointer }
+    .latest-dots button:before { content:""; display:block; width:7px; height:7px; margin:auto; border-radius:8px; background:#ffffff77 }
+    .latest-dots [aria-current=true]:before { width:20px; background:white }
+    .latest-dots button:focus-visible { outline:2px solid white }
+    @media(prefers-reduced-motion:no-preference) { .latest-track { scroll-behavior:smooth } }
+  }
+</style>
 <section class="latest" id="latest" aria-labelledby="latest-title">
   <div class="latest-inner">
     <div class="latest-head">
       <h2 id="latest-title">The Latest</h2>
       <a href="{{ '/blog/' | url }}">All posts <span aria-hidden="true">→</span></a>
     </div>
+    <div class="latest-track">
     {% for p in latestNews %}
     <a class="latest-item" href="{{ p.url | url }}">
       {% if p.data.img %}<span aria-hidden="true">{{ m.photo(p.data.img, "latest-photo", false, p.data.imgPos, "(max-width: 760px) 95vw, 30vw") }}</span>{% endif %}
+      {% set published = p.data.publishedDate or p.date %}
+      <time datetime="{{ published | isoDate }}">{{ published | readableDate }}</time>
       <small>{{ p.data.label }}</small>
       <span>{{ p.data.title }}</span>
     </a>
     {% endfor %}
+    </div>
   </div>
 </section>
+<script>
+(() => {
+  const track = document.querySelector('#latest .latest-track');
+  const cards = [...track.children];
+  if (cards.length < 2) return;
+  const dots = document.createElement('div');
+  dots.className = 'latest-dots';
+  track.after(dots);
+  const position = card => Math.min(card.offsetLeft - cards[0].offsetLeft, track.scrollWidth - track.clientWidth);
+  const buttons = cards.map((card, index) => {
+    const dot = document.createElement('button');
+    dot.type = 'button';
+    dot.setAttribute('aria-label', 'Show article ' + (index + 1) + ' of ' + cards.length + ', ' + card.lastElementChild.textContent);
+    dot.onclick = () => track.scrollTo({ left: position(card) });
+    dots.append(dot);
+    return dot;
+  });
+  function update() {
+    const distances = cards.map(card => Math.abs(position(card) - track.scrollLeft));
+    const active = distances.indexOf(Math.min(...distances));
+    buttons.forEach((button, i) => button.setAttribute('aria-current', String(i === active)));
+  }
+  track.addEventListener('scroll', update, { passive:true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
 {% endif %}
 
 <section class="sec sec--linen" id="first-sunday">
