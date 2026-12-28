@@ -27,6 +27,21 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter("readableDate", (d) =>
     new Date(d).toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }));
   eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString().slice(0, 10));
+  // Reorder listings only. Never change publication dates, URLs or the feed.
+  eleventyConfig.addFilter("withFeaturedQuestion", (posts, rotation) => {
+    const current = rotation?.history?.at(-1);
+    if (!current) return posts;
+    const pick = posts.find(p => p.fileSlug === current.slug &&
+      p.data.label === "Questions about faith" && p.data.evergreen === true &&
+      !p.data.draft && !p.data.video && p.date <= new Date());
+    if (!pick) return posts;
+    const rest = posts.filter(p => p !== pick);
+    // Leave the lead position for a newer release.
+    const slot = rest[0]?.date.toISOString().slice(0, 10) > current.date ? 1 : 0;
+    rest.splice(slot, 0, { ...pick, featuredQuestion: true });
+    return rest;
+  });
+
   eleventyConfig.addCollection("posts", (api) =>
     api.getFilteredByGlob("src/blog/*.md").sort((a, b) => b.date - a.date));
 

@@ -41,7 +41,7 @@ steps:
 </section>
 
 {% set latestNews = [] %}
-{% for p in collections.posts %}{% if latestNews.length < 5 %}{% set latestNews = (latestNews.push(p), latestNews) %}{% endif %}{% endfor %}
+{% for p in collections.posts | withFeaturedQuestion(questionRotation) %}{% if latestNews.length < 5 %}{% set latestNews = (latestNews.push(p), latestNews) %}{% endif %}{% endfor %}
 {% if latestNews.length %}
 <style>
   .latest-track { display:contents }
@@ -93,7 +93,7 @@ steps:
       {% if p.data.img %}<span aria-hidden="true">{{ m.photo(p.data.img, "latest-photo", false, p.data.imgPos, "(max-width: 760px) 95vw, 30vw") }}</span>{% endif %}
       {% set published = p.data.publishedDate or p.date %}
       <time datetime="{{ published | isoDate }}">{{ published | readableDate }}</time>
-      <small>{{ p.data.label }}</small>
+      <small>{% if p.featuredQuestion %}Featured · Big Questions{% else %}{{ p.data.label }}{% endif %}</small>
       <span>{{ p.data.title }}</span>
     </a>
     {% endfor %}
