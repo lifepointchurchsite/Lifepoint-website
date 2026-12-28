@@ -1,78 +1,63 @@
 ---
-title: Make 2027 Quieter
-date: 2026-12-25
+title: "The Quiet Place: Join me for 21 days on the Bible App"
+date: 2026-12-29
+publishedDate: "2026-12-29"
+modifiedDate: "2026-12-29"
 author: dan
 label: From the team
 img: blog-quiet-place
-excerpt: "Ever feel like you can’t hear yourself think? Join us for four Sundays in January as we explore ancient practices for peace in a loud world."
+excerpt: "Join Dan Sweetman and Lifepoint for The Quiet Place, a free 21-day YouVersion Bible reading plan to help you make time for Jesus in a loud world."
 ---
 
 Hey Lifepoint,
 
-Have you ever felt like you can’t hear yourself think?
+I’ve written a reading plan for your phone. One of the first things I’m going to ask you to do is put your phone face down and leave it alone.
 
-You finally get a few days off over Christmas. You’ve been hanging out for a break for weeks. Then you sit down somewhere quiet and discover that, apparently, nobody told your brain you’re on holidays.
+I appreciate the irony.
 
-You’re exhausted and somehow still wired. And the last thing you need is someone like me giving you another six things to do in the new year!
+It’s called *The Quiet Place*, it’s just gone live on the YouVersion Bible App and I’d love you to do it with me.
 
-So let me give you one verse.
+**[Start The Quiet Place on the Bible App](https://www.bible.com/en/reading-plans/83078)**
 
-> “Be still, and know that I am God.”
->
-> Psalm 46:10 (NIV)
+It’s free and it goes for 21 days. If you’d like to do it together, let’s start on **Sunday 3 January**. If you’re reading this three weeks later, start today. Jesus will be there too.
 
-Do you know what’s going on in the rest of that psalm? Mountains are falling into the sea. Nations are in uproar. There’s a war going on. Have a read of the whole thing. It’s possibly the loudest psalm you could have picked to put on a bookmark with a picture of a peaceful lake!
+## When did you last forget to eat?
 
-And right there in the middle of all that noise, God speaks. The reason we can be still is right there in verse 1. God is our refuge and strength. He’s here, and we can trust him.
+There’s a little detail in Mark 6 that I reckon tells you quite a bit about Jesus.
 
-## What if 2027 was the year you did something different?
+His mates have just come back from a trip he sent them on. They’ve got heaps to tell him about everything they’ve done and taught. But there are so many people coming and going that they haven’t even had a chance to eat.
 
-I’ve been reading John Mark Comer’s book *Into the Quiet: Following Jesus in a World of Noise* over the break. One of the things that made me smile was his account of going away on retreat. He’d been teaching people about solitude for years. Then he realised how often he’d taken enough books and writing projects along to keep himself occupied the whole time.
+Now, if I’d sent a team of people out to do ministry and they came back with all these great stories, I’d be pretty keen to work out how we could do it again. Who else could we send? Where could we go next?
 
-You can even keep yourself busy doing things for God when you’ve set aside time to be with him. I reckon that’s a particular occupational hazard for pastors!
+Jesus notices they haven’t had lunch.
 
-Comer explores three practices Christians have returned to for centuries. Solitude gives us time alone with God. Silence gives us space to listen. And stillness? Well, you can be alone in a perfectly quiet room and spend the whole time mentally composing an email to somebody who’s annoyed you. That one might take some practice.
+> “Come with me by yourselves to a quiet place and get some rest.”  
+> Mark 6:31 (NIV)
 
-Have a look at Mark 1:32–39. Jesus spends the evening healing people. The whole town turns up at the door. Early the next morning, while it’s still dark, he finds a quiet place to pray.
+I wonder which bit of that invitation you need most at the moment. I reckon a lot of us would put our hand up for *get some rest*. The bit I keep coming back to is *with me*.
 
-When Simon and his mates finally track him down, they tell him everyone’s looking for him. I love what happens next. Jesus says it’s time to go somewhere else. There are people in the nearby towns who need to hear the good news too.
+You can get a few days off over Christmas, go somewhere beautiful, sit down in a perfectly quiet spot and discover nobody told your brain you were on holidays. And you can spend the whole time thinking about what you’ve got to do for God next year without once talking to him about it.
 
-I wonder how often I let the people looking for me decide what I’m going to do with my day.
+That last one’s a bit of an occupational hazard for pastors!
 
-Luke tells us that as the crowds grew, Jesus regularly slipped away to pray (Luke 5:15–16). If Jesus needed time alone with his Father when life got busy, what makes me think I can get by without it?
+## Here’s what we’ll actually do
 
-## The Quiet Place
+On Day 1, you’ll read about that invitation from Jesus. Then I’ll ask you a question. What’s worrying you most right now?
 
-**Ancient practices for peace in a loud world**
+Set a timer for two minutes, put your phone face down and sit with God.
 
-On **3, 10, 17 and 24 January** we’re going to spend four Sundays together at Lifepoint exploring how ordinary people like you and me can experience the reality of God.
+If you spend the entire two minutes thinking about the thing you’re worried about, tell him about it. There you go. You’re praying.
 
-Think about the person in Psalm 1 who keeps coming back to God’s words, turning them over day and night. Or Daniel, who opens his windows and prays three times a day, even when it could cost him his life (Daniel 6:10). My favourite detail is that he was already in the habit of praying. When the crisis came, Daniel did what he always did.
+Over the next three weeks we’ll try reading a small passage of Scripture slowly, listening, praying and making room for Sabbath rest. Towards the end I’ll ask you to choose something you’d actually like to keep doing when February rolls around.
 
-It makes me wonder. When life gets difficult in August, what will I be glad I started doing in January?
+And because I know what happens to my brilliant January intentions, Days 7 and 14 are for rest and catching up. Miss a day? Just pick it up again.
 
-## Try this with me for a week
+## Let’s do it together
 
-Before you fill up the calendar for 2027, pick one moment that already happens every day. Maybe it’s your first cuppa, your lunch break or the few minutes after the kids go to bed.
+We’re kicking off 2027 with *The Quiet Place: Ancient practices for peace in a loud world*. [Join us at Lifepoint Rothwell](/sundays/rothwell/) for four Sundays together on **3, 10, 17 and 24 January**.
 
-Read Psalm 46 slowly. When you get to verse 10, stop. Give yourself five minutes to be quiet with God. If all you can think about is that email, talk to him about it.
+I’d love us to get to that last Sunday and hear what happened when we gave this a go at home. So here’s my suggestion. Send the plan to one other person and ask, “Want to do this with me?” Then next week, over a cuppa, ask them which bit they found hardest. I reckon you’ll have a great conversation.
 
-Then come back to the same place tomorrow.
-
-I’d love us to start the year together like this. [Join us at Rothwell on Sunday 3 January](/sundays/rothwell/). Bring a friend who could use a bit of quiet too.
+**[Join me in reading The Quiet Place](https://www.bible.com/en/reading-plans/83078)**
 
 Dan
-
-## Watch The Case for Quiet
-
-If you’re curious, here’s the full documentary from John Mark Comer and Practicing the Way.
-
-<div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/HKFIdkqZ2es" title="The Case for Quiet with John Mark Comer" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
-
-[Watch on YouTube](https://www.youtube.com/watch?v=HKFIdkqZ2es)
-
-## Read or listen to Into the Quiet
-
-- [Find the book at Koorong](https://koorong.com/products/into-the-quiet-following-jesus-in-a-world-of-noise-675137)
-- [Listen to the audiobook on Spotify](https://open.spotify.com/show/1S6UF7TjTIYNHIOY9ZTOO7). If that edition is unavailable in your region, [search Spotify for the book](https://open.spotify.com/search/Into%20the%20Quiet%20John%20Mark%20Comer).
-- [Read about the book and Comer's retreat](https://www.penguinrandomhouse.com/books/673401/into-the-quiet-by-john-mark-comer/) · Publisher's website

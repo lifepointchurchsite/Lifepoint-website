@@ -1,8 +1,8 @@
 {
   "_note": "Every photo on the site is listed here. To swap a photo, put the new file in src/assets/img/ and change its 'file'. An empty 'file' shows a placeholder.",
   "blog-quiet-place": {
-    "file": "blog/the-quiet-place.jpg",
-    "alt": "The Quiet Place, Sundays at Lifepoint in January. A mountain lake reflects the morning light."
+    "file": "blog/the-quiet-place-plan.webp",
+    "alt": "The Quiet Place. Ancient practices for peace in a loud world. Mountains reflected in a still lake."
   },
   "sundays-hero": {
     "file": "sundays-hero.jpg",
