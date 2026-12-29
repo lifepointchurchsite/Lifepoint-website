@@ -1255,3 +1255,12 @@ html:not(.launched) .post-launch { display: none !important; }
   letter-spacing: .055em;
 }
 .kids-page main .sec .eyebrow::before { width: 1.25em; height: 2px; margin-right: .55em; }
+
+.sec--dark .vid h3, .sec--dark .vid p { color: var(--white); }
+
+@media (max-width: 759px) {
+  .hero--simple .hero__img[src$="/youngadults/08.webp"] {
+    top: -48%;
+    height: 150%;
+  }
+}
