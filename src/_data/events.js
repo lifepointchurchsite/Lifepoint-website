@@ -206,6 +206,11 @@ module.exports = async function () {
     const listed = visible.map(item => ({ item, categoryName: categories.get(String(item.category_id)) }));
     return {
       selectionScript, ok: true,
+      foundationsUrl: feedUrl(visible.find(e =>
+        /^(?:the\s+)?(?:christian\s+)?foundations\b/i.test(e.name.trim()) &&
+        !/\b(?:week|session|part)\s*(?:[2-9]|two|three|four)\b/i.test(e.name) &&
+        feedUrl(e.url)
+      )?.url),
       homeHtml: home.map((e, i) => homeItem(e, i, "/events/")).join(""),
       homeSchema: schema(home),
       listHtml: listed.map(({ item, categoryName }) => card(item, categoryName)).join(""),

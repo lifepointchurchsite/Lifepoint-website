@@ -8,7 +8,7 @@ layout: layouts/base.njk
   Any "url" starting with "/" is a page on this site.
 #}
 {% import "macros.njk" as m with context %}
-{% macro btn(b, style) %}{% if b %}<a class="pill pill--{{ b.style or style }}" href="{{ b.url | url }}">{{ b.label }} <span class="pill__arrow" aria-hidden="true">→</span></a>{% endif %}{% endmacro %}
+{% macro btn(b, style) %}{% if b %}<a class="pill pill--{{ b.style or style }}" href="{% if b.foundations and events.foundationsUrl %}{{ events.foundationsUrl | escape }}{% else %}{{ b.url | url }}{% endif %}">{{ b.label }} <span class="pill__arrow" aria-hidden="true">→</span></a>{% endif %}{% endmacro %}
 {% macro head(s, centre) %}
   {% if s.eyebrow %}{{ m.eyebrow(s.eyebrow) }}{% endif %}
   {% if s.heading %}<h2>{{ s.heading | safe }}</h2>{% endif %}
