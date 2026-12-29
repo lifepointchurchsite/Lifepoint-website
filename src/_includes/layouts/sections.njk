@@ -121,7 +121,7 @@ layout: layouts/base.njk
     {%- set acts = [] -%}
     {%- if c.url %}{% set acts = acts.concat([{ label: c.link or "Find out more", url: c.url }]) %}{% endif -%}
     {%- if c.links %}{% set acts = acts.concat(c.links) %}{% endif -%}
-    {%- set one = acts.length == 1 and not c.video and not c.instagram -%}
+    {%- set one = acts.length == 1 and not c.video and not c.instagram and permalink != "/our-team/" -%}
     <article class="gcard{% if c.img %} gcard--img{% endif %}{% if one %} gcard--link{% endif %}">
       {% if c.instagram %}
       <iframe class="instagram-profile" src="https://www.instagram.com/{{ c.instagram | escape }}/embed/" title="Instagram posts from @{{ c.instagram | escape }}" loading="lazy" referrerpolicy="no-referrer"></iframe>
