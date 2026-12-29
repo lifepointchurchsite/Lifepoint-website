@@ -1272,3 +1272,18 @@ html:not(.launched) .post-launch { display: none !important; }
     aspect-ratio: 5 / 3;
   }
 }
+
+#rothwell-groups .gcard { border: 0; background: transparent; text-align: center; }
+#rothwell-groups .gcard__media { border-radius: var(--radius); overflow: hidden; }
+#rothwell-groups .gcard__img { display: block; aspect-ratio: 1; }
+#rothwell-groups .group-mark {
+  position: absolute; inset: 0; margin: 0;
+  display: grid; place-items: end center;
+  background: linear-gradient(transparent 38%, rgb(0 0 0 / .62) 78%, rgb(0 0 0 / .78));
+}
+#rothwell-groups .group-mark img {
+  width: 53%; filter: brightness(0) invert(1) drop-shadow(0 1px 4px #0008);
+  transform: translateY(6%);
+}
+#rothwell-groups .gcard__body { padding: .85rem 0 0; }
+#rothwell-groups .gcard__meta { margin: 0; font-size: 1.125rem; }

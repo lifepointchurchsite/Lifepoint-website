@@ -127,10 +127,10 @@ layout: layouts/base.njk
       <iframe class="instagram-profile" src="https://www.instagram.com/{{ c.instagram | escape }}/embed/" title="Instagram posts from @{{ c.instagram | escape }}" loading="lazy" referrerpolicy="no-referrer"></iframe>
       {% endif %}
       {% if c.video %}<div class="embed embed--card"><iframe src="https://www.youtube-nocookie.com/embed/{{ c.video }}" title="{{ c.title }}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>{% endif %}
-      {% if c.img %}<div class="gcard__media">{{ m.photo(c.img, "gcard__img") }}{% if c.badge %}<p class="badge">{{ c.badge }}</p>{% endif %}</div>{% endif %}
+      {% if c.img %}<div class="gcard__media">{{ m.photo(c.img, "gcard__img") }}{% if c.mark %}<h3 class="group-mark">{{ m.photo(c.mark, "") }}</h3>{% endif %}{% if c.badge %}<p class="badge">{{ c.badge }}</p>{% endif %}</div>{% endif %}
       <div class="gcard__body">
         {% if c.eyebrow %}<p class="gcard__eyebrow">{{ c.eyebrow | safe }}</p>{% endif %}
-        <h3>{{ c.title | safe }}</h3>
+        {% if not c.mark %}<h3>{{ c.title | safe }}</h3>{% endif %}
         {% if c.meta %}<p class="gcard__meta">{{ c.meta | safe }}</p>{% endif %}
         {% for p in c.text %}<p>{{ p | safe }}</p>{% endfor %}
         {% if c.bullets %}<ul class="stars">{% for b in c.bullets %}<li>{{ b | safe }}</li>{% endfor %}</ul>{% endif %}

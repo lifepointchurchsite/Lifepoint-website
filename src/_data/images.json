@@ -1,4 +1,16 @@
 {
+  "kids-tots-group": {
+    "file": "pages/kids/tots-group.webp",
+    "alt": ""
+  },
+  "kids-junior-group": {
+    "file": "pages/kids/junior-group.webp",
+    "alt": ""
+  },
+  "kids-crew-group": {
+    "file": "pages/kids/crew-group.webp",
+    "alt": ""
+  },
   "youngadults-5pm": {
     "file": "pages/youngadults/5pm.webp",
     "alt": "Young adults worshipping together at the 5pm service at Rothwell"
