@@ -1,0 +1,283 @@
+[
+  {
+    "id": "sundays",
+    "label": "Serve on a Sunday",
+    "title": "Help people connect with God and each other",
+    "roles": [
+      {
+        "name": "Production - Audio",
+        "description": "Create clear, distraction-free sound that helps people engage with worship, teaching and the gospel.",
+        "image": "https://media.thechurchcoassets.com/accounts/3836/9aba3f42-3167-45ab-9570-8ce84ddc49da-/lifepoint-new-team-photos/lifepoint-teams-production-audio__largepreview__.webp",
+        "time": "One Sunday a month, about 5 hours (morning or evening)",
+        "campus": "Rothwell",
+        "badges": [
+          "Training provided"
+        ],
+        "when": "sun-am sun-pm",
+        "freq": "monthly"
+      },
+      {
+        "name": "Production - Multimedia",
+        "description": "Support worship and communication through accurate, well-timed lyrics, visuals and lighting.",
+        "image": "https://media.thechurchcoassets.com/accounts/3836/9a7b27ea-8143-4b96-bc75-54cbb43cb2f7-/lifepoint-new-team-photos/lifepoint-teams-production-multimedia__largepreview__.webp",
+        "time": "One Sunday a month, about 5 hours (morning or evening)",
+        "campus": "Rothwell",
+        "badges": [
+          "Training provided"
+        ],
+        "when": "sun-am sun-pm",
+        "freq": "monthly"
+      },
+      {
+        "name": "Production - Livestream Team",
+        "description": "Create an engaging online worship experience by selecting and directing the best visual moments of the service.",
+        "image": "https://media.thechurchcoassets.com/accounts/3836/e7717159-fa07-41ce-8541-770f04bd7360-/Screenshot-2026-10-19-at-6.13.45-pm.png",
+        "time": "One Sunday a month, about 5 hours (morning or evening)",
+        "campus": "Rothwell",
+        "badges": [
+          "Training provided"
+        ],
+        "when": "sun-am sun-pm",
+        "freq": "monthly"
+      },
+      {
+        "name": "Music Teams",
+        "description": "Use musical gifts to help the church worship Jesus together with excellence and authenticity.",
+        "image": "https://media.thechurchcoassets.com/accounts/3836/db2a7b48-39f7-4ab9-abd3-0e85b716628e-/will.jpg",
+        "time": "One Sunday a month, about 4 to 5 hours (morning or evening), plus rehearsals",
+        "campus": "Rothwell",
+        "badges": [
+          "Experience required"
+        ],
+        "when": "sun-am sun-pm",
+        "freq": "monthly"
+      },
+      {
+        "name": "Guest Host Team",
+        "description": "Help every person feel seen, welcomed and comfortable from the moment they arrive.",
+        "image": "https://media.thechurchcoassets.com/accounts/3836/f0a1f31a-7ff5-41a8-92b0-d8905786fd28-/MVS34947-Large.jpeg",
+        "time": "One Sunday a month, about 2 hours at one service",
+        "campus": "Rothwell",
+        "badges": [
+          "Great first team",
+          "No experience needed"
+        ],
+        "when": "sun-am sun-pm",
+        "freq": "monthly"
+      },
+      {
+        "name": "Ushers",
+        "description": "Help every person feel welcomed and comfortable by helping them find a seat.",
+        "image": "https://media.thechurchcoassets.com/accounts/3836/af8397ec-3077-499f-971b-02db2416ec8b-/lifepoint-new-team-photos/lifepoint-teams-ushers__largepreview__.webp",
+        "time": "One Sunday a month, about 2 hours at one service",
+        "campus": "Rothwell",
+        "badges": [
+          "Great first team",
+          "No experience needed"
+        ],
+        "when": "sun-am sun-pm",
+        "freq": "monthly"
+      },
+      {
+        "name": "Coffee Cart Team",
+        "description": "Create a warm, relaxed environment where guests can connect over coffee and conversation.",
+        "image": "https://media.thechurchcoassets.com/accounts/3836/f6397ea2-d0b9-4e8f-911e-76730ffe8cc0-/lifepoint-new-team-photos/lifepoint-teams-coffee-cart__largepreview__.webp",
+        "time": "One Sunday a month, about 2 hours at a morning service",
+        "campus": "Rothwell",
+        "badges": [
+          "No experience needed",
+          "Training provided"
+        ],
+        "when": "sun-am",
+        "freq": "monthly"
+      },
+      {
+        "name": "Tea and Coffee Team",
+        "description": "Like the coffee cart, create a warm, relaxed environment where guests can connect over tea, coffee and conversation.",
+        "image": "https://media.thechurchcoassets.com/accounts/3836/37cfe06f-fc4b-4fcf-beb0-cef199d05d78-/_DSF1470-Large.jpeg",
+        "time": "One Sunday a month, about 2 hours at a morning service",
+        "campus": "Rothwell",
+        "badges": [
+          "Great first team",
+          "No experience needed"
+        ],
+        "when": "sun-am",
+        "freq": "monthly"
+      },
+      {
+        "name": "Carpark Hosts",
+        "description": "Help people arrive and leave safely while creating a warm first impression.",
+        "image": "https://media.thechurchcoassets.com/accounts/3836/fce7c62f-53d1-4579-9f91-ac667397de0a-/lifepoint-new-team-photos/lifepoint-teams-carpark-hosts__largepreview__.webp",
+        "time": "One Sunday a month, about 1 hour before a morning service",
+        "campus": "Rothwell",
+        "badges": [
+          "Great first team",
+          "No experience needed"
+        ],
+        "when": "sun-am",
+        "freq": "monthly"
+      },
+      {
+        "name": "Room Host Team",
+        "description": "Prepare excellent, welcoming spaces so ministry can happen without unnecessary distractions.",
+        "image": "https://media.thechurchcoassets.com/accounts/3836/074a39dc-93ed-474b-840b-82e7e2402116-/Screenshot-2026-10-28-at-9.25.14-pm.png",
+        "time": "One Sunday a month, 1 to 3 hours setting up or packing down",
+        "campus": "Rothwell",
+        "badges": [
+          "Great first team",
+          "No experience needed"
+        ],
+        "when": "sun-am sun-pm",
+        "freq": "monthly"
+      },
+      {
+        "name": "Photography Team",
+        "description": "Capture authentic moments that tell the story of what God is doing through Lifepoint.",
+        "image": "https://images.pexels.com/photos/18999581/pexels-photo-18999581.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "time": "One Sunday a month, about 4 to 5 hours, plus the odd event",
+        "campus": "Rothwell",
+        "badges": [
+          "Experience required"
+        ],
+        "when": "sun-am sun-pm",
+        "freq": "monthly"
+      }
+    ]
+  },
+  {
+    "id": "weekdays",
+    "label": "Serve during the week",
+    "title": "Help with community, care and practical needs",
+    "roles": [
+      {
+        "name": "Small Group Leader",
+        "description": "Help people move from attending church to meaningful Christian community, discipleship and mission.",
+        "image": "https://media.thechurchcoassets.com/accounts/3836/fb38e2bb-5745-4d75-b276-81cac6576f3b-/IMG_9198.jpg",
+        "time": "Weekly or fortnightly, 2 to 3 hours a session (times vary by group)",
+        "campus": "Rothwell",
+        "badges": [
+          "Training provided"
+        ],
+        "when": "week",
+        "freq": "weekly fortnightly"
+      },
+      {
+        "name": "Care Team",
+        "description": "Walk alongside people with prayer, practical care and the hope of Jesus through significant seasons of life.",
+        "image": "https://media.thechurchcoassets.com/accounts/3836/3e2db96f-8d6c-4635-92d6-d28c772f8cc1-/community.png",
+        "time": "When needed, as much as you have capacity for",
+        "campus": "All campuses",
+        "badges": [
+          "Training provided"
+        ],
+        "when": "flex",
+        "freq": "asneeded"
+      },
+      {
+        "name": "Christian Mentors",
+        "description": "Walk alongside people through the early stages of their faith journey.",
+        "image": "https://media.thechurchcoassets.com/accounts/3836/fdfafed9-5cb9-4bf3-b7dd-fba2cdef42bd-/lifepoint-new-team-photos/lifepoint-teams-christian-mentors__largepreview__.webp",
+        "time": "About an hour, weekly or fortnightly, at a time that suits you both",
+        "campus": "All campuses",
+        "badges": [
+          "Training provided"
+        ],
+        "when": "flex",
+        "freq": "weekly fortnightly"
+      },
+      {
+        "name": "COACH Life Mentors",
+        "description": "Walk alongside people through the challenges of life, setting and achieving goals together.",
+        "image": "https://media.thechurchcoassets.com/accounts/3836/74eb8802-cebb-487a-a1cb-c85c78182980-/care__largepreview__.webp",
+        "time": "About an hour, weekly or fortnightly, at a time that suits you both",
+        "campus": "All campuses",
+        "badges": [
+          "Training provided"
+        ],
+        "when": "flex",
+        "freq": "weekly fortnightly"
+      },
+      {
+        "name": "Religious Instruction (RI)",
+        "description": "Teach primary school students about Jesus in local state schools.",
+        "image": "https://su.org.au/wp-content/uploads/2023/09/sre-ri-02.jpg",
+        "time": "About an hour a week, during school hours",
+        "campus": "All campuses",
+        "badges": [
+          "Training provided"
+        ],
+        "when": "week",
+        "freq": "weekly"
+      },
+      {
+        "name": "Lifepoint Hub Grounds Team",
+        "description": "Maintain beautiful and functional facilities for effective ministry.",
+        "image": "https://media.thechurchcoassets.com/accounts/3836/bb85b641-2bfb-482c-b66e-1e1c1a4ba291-./182b8fbf-efb3-4841-b61a-fa96b14b727a__largepreview__.webp",
+        "time": "About 2 hours a month (times vary)",
+        "campus": "Rothwell",
+        "badges": [
+          "Great first team",
+          "No experience needed"
+        ],
+        "when": "flex",
+        "freq": "monthly"
+      },
+      {
+        "name": "Lifepoint Hub Cleaning Team",
+        "description": "Maintain beautiful and functional facilities for effective ministry.",
+        "image": "https://images.pexels.com/photos/6684752/pexels-photo-6684752.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "time": "About 2 hours a month (times vary)",
+        "campus": "Rothwell",
+        "badges": [
+          "Great first team",
+          "No experience needed"
+        ],
+        "when": "flex",
+        "freq": "monthly"
+      },
+      {
+        "name": "Lifepoint Hub Reception Team",
+        "description": "Foster a welcoming and effectively run Lifepoint Hub.",
+        "image": "https://images.pexels.com/photos/4269203/pexels-photo-4269203.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "time": "One weekday morning a week, 9am to 1pm",
+        "campus": "Rothwell",
+        "badges": [
+          "Training provided"
+        ],
+        "when": "week",
+        "freq": "weekly"
+      }
+    ]
+  },
+  {
+    "id": "nextgen",
+    "label": "Serve the next generation",
+    "title": "Help kids and teens become faith-filled followers of Jesus",
+    "roles": [
+      {
+        "name": "Lifepoint Kids",
+        "description": "Create safe, fun and faith-filled environments where children can know Jesus, grow in faith and belong to the church family.",
+        "image": "https://media.thechurchcoassets.com/accounts/3836/dca52019-1e1d-445d-9407-e35a9fa08067-/lifepoint-new-team-photos/lifepoint-teams-lifepoint-kids__largepreview__.webp",
+        "time": "Sundays, about 1.5 hours during the 8.30am or 10am service",
+        "campus": "Rothwell",
+        "badges": [
+          "Training provided"
+        ],
+        "when": "sun-am",
+        "freq": "weekly"
+      },
+      {
+        "name": "Lifepoint Youth",
+        "description": "Help young people find belonging, explore Jesus and become his faith-filled followers.",
+        "image": "https://media.thechurchcoassets.com/accounts/3836/be19cee3-360a-4482-af86-ca01a7b206d0-/lifepoint-teams-youth-leaders.jpg",
+        "time": "Friday nights during term, 6 to 10pm",
+        "campus": "Rothwell",
+        "badges": [
+          "Training provided"
+        ],
+        "when": "week",
+        "freq": "weekly"
+      }
+    ]
+  }
+]

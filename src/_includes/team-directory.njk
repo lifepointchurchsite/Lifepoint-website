@@ -1,0 +1,85 @@
+{% import "macros.njk" as td %}
+<style>
+.team-finder [hidden]{display:none!important}
+.team-finder .sec{padding-block:clamp(2rem,5vw,4rem)}
+.team-finder .steps{grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));margin:0 auto;max-width:var(--wrap)}
+.team-finder summary{cursor:pointer;text-decoration:underline;text-underline-offset:.2em}
+.team-finder details p{margin-top:.8rem}
+.team-filter{background:var(--linen);padding:2rem 1.25rem;text-align:center}
+.team-filter h2{font-size:clamp(1.8rem,4vw,3rem)}
+.team-options,.team-badges{display:flex;gap:.45rem;flex-wrap:wrap;align-items:center}
+.team-options{justify-content:center;margin:.85rem auto}
+.team-options strong,.team-badges span,.team-time b{font:600 .8rem/1.4 var(--head);letter-spacing:.07em;text-transform:uppercase}
+.team-options strong{margin-right:.5rem}
+.team-options button,.team-reset{font:inherit;color:inherit;background:none;cursor:pointer;border:1px solid #aaa69e;border-radius:2rem;padding:.4rem 1rem;min-height:44px}
+.team-options [aria-pressed=true],.team-options button:hover{background:var(--charcoal);color:white;border-color:var(--charcoal)}
+.team-filter p{margin:1.25rem 0 0}
+.team-reset{border:0;text-decoration:underline}
+.team-badges span{color:#294b58;background:#e4eef1;border-radius:2rem;padding:.28rem .7rem;font-size:.71rem}
+.team-badges{margin:.2rem 0 .7rem}
+.team-time{margin-top:auto;border-top:1px solid #ddd;padding-top:.9rem}
+.team-time b{display:block;color:var(--charcoal)}
+.team-finder .gcard__acts{margin-top:.35rem}
+.team-finder .gcard__body h3{font-size:1.55rem}
+.team-finder .eyebrow{font-size:1rem;letter-spacing:.1em}
+@media(max-width:600px){.team-options strong{width:100%;margin:.5rem 0 0}.team-options button{padding:.35rem .8rem}}
+</style>
+<div class="team-finder" id="team-finder">
+<div class="sec"><ol class="steps">
+<li class="step"><span class="room__num">01</span><h3>Pick a team</h3><p>See what each team does and the time it takes.</p></li>
+<li class="step"><span class="room__num">02</span><h3>Meet the leader</h3><p>They'll be in touch, usually within the week, with next steps.</p></li>
+<li class="step"><span class="room__num">03</span><h3>Get ready</h3><p>Everyone does basic ChildSafe training and applies for a Blue Card.</p>
+<details><summary>Read more</summary><p>We love our kids and do our best to create safe spaces for them to thrive, on any team! To do that as best we can, everyone coming onto Team Lifepoint goes through some basic ChildSafe training and applies for a Blue Card. Once you're on the team, certain teams will have relevant role training that will help you gain confidence in your new role.</p></details></li>
+</ol></div>
+<section class="team-filter" aria-label="Filter teams" hidden>
+<h2>How would you like to serve?</h2>
+{% macro choices(key,label,options) %}
+<div class="team-options" role="group" aria-label="{{ label }}" data-key="{{ key }}"><strong>{{ label }}</strong>
+{% for value, name in options %}<button type="button" data-value="{{ value }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ name }}</button>{% endfor %}
+</div>
+{% endmacro %}
+{{ choices("area","Area",{"all":"All","sundays":"Sundays","weekdays":"Weekdays","nextgen":"Next Generations"}) }}
+{{ choices("when","Time",{"all":"Any","sun-am":"Sunday morning","sun-pm":"Sunday evening","week":"During the week","flex":"Flexible"}) }}
+{{ choices("freq","How often",{"all":"Any","weekly":"Weekly","fortnightly":"Fortnightly","monthly":"Monthly","asneeded":"As needed"}) }}
+<p role="status"></p><button type="button" class="team-reset" hidden>Clear filters</button>
+</section>
+{% for group in teamDirectory %}
+<section class="sec team-section{% if loop.index == 2 %} sec--linen{% endif %}">
+<div class="centre-head">{{ td.eyebrow(group.label) }}<h2>{{ group.title }}</h2></div>
+<div class="gcards gcards--3">
+{% for role in group.roles %}
+<article class="gcard gcard--img" data-area="{{ group.id }}" data-when="{{ role.when }}" data-freq="{{ role.freq }}">
+<img class="gcard__img" alt="{{ role.name }} at Lifepoint" src="{{ role.image | escape }}" loading="lazy" referrerpolicy="no-referrer">
+<div class="gcard__body"><p class="gcard__eyebrow">{{ role.campus }}</p><h3>{{ role.name }}</h3>
+<div class="team-badges">{% for badge in role.badges %}<span>{{ badge }}</span>{% endfor %}</div>
+<p>{{ role.description }}</p><p class="team-time"><b>Time</b>{{ role.time }}</p>
+<div class="gcard__acts"><a class="pill pill--dark" aria-label="I'm interested in {{ role.name }}" href="https://lifepointchurchrothwell.churchsuite.com/-/forms/h0qoh3ui">I'm interested <span class="pill__arrow" aria-hidden="true">→</span></a></div></div>
+</article>
+{% endfor %}
+</div></section>
+{% endfor %}
+</div>
+<script>
+(function(){
+ const root=document.getElementById('team-finder');
+ const panel=root.querySelector('.team-filter'), reset=panel.querySelector('.team-reset');
+ const groups=Array.from(panel.querySelectorAll('[data-key]'));
+ const cards=Array.from(root.querySelectorAll('article'));
+ function update(){
+   const filters=groups.map(g=>[g.dataset.key,g.querySelector('[aria-pressed=true]').dataset.value]).filter(pair=>pair[1]!=='all');
+   let count=0;
+   cards.forEach(card=>{
+     card.hidden=!filters.every(([key,value])=>card.dataset[key].split(' ').includes(value));
+     if(!card.hidden)count++;
+   });
+   root.querySelectorAll('.team-section').forEach(s=>s.hidden=!s.querySelector('article:not([hidden])'));
+   panel.querySelector('[role=status]').textContent=!count?'No teams match these filters. Try another time or area.':count===cards.length?'Showing all '+count+' teams':'Showing '+count+' of '+cards.length+' teams';
+   reset.hidden=!filters.length;
+ }
+ function select(g,b){g.querySelectorAll('button').forEach(el=>el.setAttribute('aria-pressed',String(el===b)))}
+ groups.forEach(g=>g.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{select(g,b);update()})));
+ reset.addEventListener('click',()=>{groups.forEach(g=>select(g,g.querySelector('button')));update();groups[0].querySelector('button').focus()});
+ root.querySelectorAll('img').forEach(img=>{if(img.complete&&!img.naturalWidth&&img.loading!=='lazy')img.hidden=true;img.addEventListener('error',()=>img.hidden=true)});
+ update();panel.hidden=false;
+})();
+</script>
