@@ -2,7 +2,7 @@
 <html lang="en-AU"{% if launch.done %} class="launched"{% endif %}>
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   {% if not launch.done %}<script>if(Date.now()>={{ launch.ts }})document.documentElement.classList.add("launched")</script>{% endif %}
   <title>{{ title }}{% if page.url.startsWith("/blog/") and page.url != "/blog/" %} | Lifepoint Church{% endif %}</title>
   {% if description %}<meta name="description" content="{{ description | replace("&amp;", "&") }}">{% endif %}
@@ -31,6 +31,22 @@
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Lato:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
   {% if page.url == "/" %}<link rel="preload" as="image" href="{{ '/assets/img/responsive-home-hero-poster-1280.webp' | url }}" fetchpriority="high">{% endif %}
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | url }}?v={{ buildId }}">
+  <style>
+    /* Keep the browser canvas charcoal and controls clear of display cutouts. */
+    @supports (padding: env(safe-area-inset-top)) {
+      :root {
+        --edge-x: max(env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+        --edge-top: env(safe-area-inset-top, 0px);
+      }
+      body { background: var(--charcoal); padding-inline: var(--edge-x); }
+      #main { background: var(--white); }
+      .hdr { padding-top: calc(1.1rem + var(--edge-top)); }
+      .hdr--over, body.menu-open .hdr, .menu { left: var(--edge-x); right: var(--edge-x); }
+      @media (min-width: 1024px) {
+        .hdr { padding-top: calc(1.4rem + var(--edge-top)); }
+      }
+    }
+  </style>
   <link rel="icon" href="{{ '/assets/logo/lifepoint-badge-grey.svg' | url }}" type="image/svg+xml">
   {% if not noindex or page.url == '/404.html' %}
   <script defer src="{{ '/assets/js/analytics.js' | url }}?v={{ buildId }}"></script>
