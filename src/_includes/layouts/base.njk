@@ -46,7 +46,18 @@
         .hdr { padding-top: calc(1.4rem + var(--edge-top)); }
       }
     }
+    /* Blend the hero into the iPhone status bar without moving the navigation. */
+    .iphone body:not(.menu-open) .hdr--over::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto;
+      height: 96px;
+      z-index: -1;
+      pointer-events: none;
+      background: linear-gradient(var(--charcoal), rgba(51,51,51,.38) 48%, rgba(51,51,51,0));
+    }
   </style>
+  <script>if (/\biPhone\b/i.test(navigator.userAgent)) document.documentElement.classList.add("iphone")</script>
   <link rel="icon" href="{{ '/assets/logo/lifepoint-badge-grey.svg' | url }}" type="image/svg+xml">
   {% if not noindex or page.url == '/404.html' %}
   <script defer src="{{ '/assets/js/analytics.js' | url }}?v={{ buildId }}"></script>
