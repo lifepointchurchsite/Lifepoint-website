@@ -1246,3 +1246,12 @@ html:not(.launched) .post-launch { display: none !important; }
 .social-links__buttons a:focus-visible { outline: 2px solid var(--white); outline-offset: 4px; }
 
 .instagram-profile { display: block; width: 100%; max-width: 540px; height: clamp(395px, 110vw, 540px); margin: 0 auto; border: 0; background: var(--white); }
+
+/* Kids page section labels */
+.kids-page main .sec .eyebrow {
+  font-size: clamp(1.125rem, 1rem + .55vw, 1.5rem);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: .055em;
+}
+.kids-page main .sec .eyebrow::before { width: 1.25em; height: 2px; margin-right: .55em; }
