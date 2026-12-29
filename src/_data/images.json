@@ -1,4 +1,9 @@
 {
+  "foundations-hero": {
+    "file": "foundations.webp",
+    "alt": "Three people chatting outside at Lifepoint",
+    "pos": "center 46%"
+  },
   "baptism-friends": {
     "file": "pages/baptism/dsc01605.webp",
     "alt": "Friends gathered around a woman at her baptism"
