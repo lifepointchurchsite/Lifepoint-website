@@ -1264,3 +1264,11 @@ html:not(.launched) .post-launch { display: none !important; }
     height: 150%;
   }
 }
+
+/* Young Adults gallery: finish the two-column layout with a landscape photo. */
+@media (max-width: 899.98px) {
+  .livegallery__grid--even > img[src$="/youngadults/11.webp"]:nth-child(3):last-child {
+    grid-column: 1 / -1 !important;
+    aspect-ratio: 5 / 3;
+  }
+}
