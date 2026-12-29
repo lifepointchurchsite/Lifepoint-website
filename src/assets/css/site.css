@@ -1287,3 +1287,7 @@ html:not(.launched) .post-launch { display: none !important; }
 }
 #rothwell-groups .gcard__body { padding: .85rem 0 0; }
 #rothwell-groups .gcard__meta { margin: 0; font-size: 1.125rem; }
+
+#from-zac { padding-block: 0; }
+#from-zac .centre-head { max-width: 40rem; margin: 0 auto; }
+#from-zac p:last-child { margin-bottom: 0; }
