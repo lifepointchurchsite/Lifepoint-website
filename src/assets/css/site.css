@@ -1303,3 +1303,16 @@ html:not(.launched) .post-launch { display: none !important; }
   background: #171717;
   color: #fff;
 }
+
+.baptism-page .hero--simple .hero__img { object-position: center 46%; }
+.baptism-page .hero--simple::after { background: linear-gradient(#0006, transparent 28%, #0002 45%, #000d 78%); }
+.baptism-page .hero--simple .hero__inner { padding-block: clamp(20rem, 88vw, 28rem) 2rem; }
+.baptism-page .sec--white { background: var(--white); color: var(--charcoal); }
+#baptism-course .plan { max-width: 58rem; margin-inline: auto; }
+#baptism-course .plan__img { width: min(100%, 14rem); aspect-ratio: auto; justify-self: center; }
+@media (min-width: 850px) {
+  #baptism-course .plan { grid-template-columns: 14rem 1fr; gap: 3rem; }
+  .baptism-page .hero--simple .hero__img { width: 55%; left: auto; right: 0; }
+  .baptism-page .hero--simple::after { background: linear-gradient(90deg, var(--charcoal) 45%, transparent 64%), linear-gradient(#0006, transparent 32%); }
+  .baptism-page .hero--simple .hero__inner { width: 48%; padding-block: 10rem 6rem; }
+}
