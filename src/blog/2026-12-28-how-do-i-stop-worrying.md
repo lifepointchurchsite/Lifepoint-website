@@ -2,12 +2,12 @@
 title: "How do I stop worrying about things I can’t control?"
 date: 2026-12-28
 publishedDate: "2026-12-28"
-modifiedDate: "2026-12-28"
+modifiedDate: "2026-12-30"
 author: dan
 label: Questions about faith
 topic: "Following Jesus"
 img: blog-how-do-i-stop-worrying
-excerpt: "A sleeping farmer and a cushion in a storm offer a way to trust God with the things that keep you awake at night."
+excerpt: "Four practical ways to trust God with what you can’t control, from Jesus’ story of a sleeping farmer and a boat in a storm."
 evergreen: true
 related:
   - /blog/how-to-pray/
@@ -23,7 +23,7 @@ I don’t know what’s on your list. I do know you can get through a fair bit o
 
 And in the morning you’ve still got the whole list.
 
-## What does the farmer do at night?
+## 1. Work out what is yours to do
 
 Jesus says a bloke scatters seed on the ground. Night and day, whether he sleeps or gets up, the seed sprouts and grows. He hasn’t got a clue how.
 
@@ -31,13 +31,15 @@ I love that Jesus includes the sleeping. He could have gone straight from planti
 
 Jesus is describing the kingdom of God. How much of my worry comes from quietly assuming that everything God wants to do in my family, my church and the lives of the people I love depends on me being awake and onto it?
 
-## What would you do to the seed?
+## 2. Stop digging up the seed
 
 Imagine heading out into the veggie garden before work, digging up the seed you planted yesterday, having a good look at it and popping it back in. Then doing it again when you get home.
 
 Any luck?
 
 I reckon my phone lets me do that about thirty times a day. Has the email been read? Have they replied? When were they last online?
+
+## 3. Notice the small signs of growth
 
 There’s a lovely little sequence in Mark 4:28. First the stalk, then the head, then the full grain. If you went out looking for grain on the day the stalk appeared you could come back inside and quite honestly report that there was absolutely nothing to harvest.
 
@@ -49,7 +51,7 @@ What would it look like to be grateful for the coffee?
 
 Jesus is telling us how God’s kingdom grows. He hasn’t promised me that every relationship will end up the way I want it to. He has given me a very good reason to stop confusing what I can see with everything God is doing.
 
-## Pack a pillow
+## 4. Bring your worry to Jesus
 
 Keep reading Mark 4. Now there’s a storm, the boat’s filling up and somebody’s asleep on a cushion.
 
@@ -62,6 +64,8 @@ Tonight, pick one thing that’s keeping you awake. Is there a seed you can plan
 Then [tell Jesus](/blog/how-to-pray/) what you desperately want to grow and how frightened you are that it won’t.
 
 The farmer gets to go to bed before he sees a single green shoot.
+
+And if anxiety is making everyday life difficult, please talk with someone you trust and consider getting professional support. Trusting God doesn’t mean you need to carry it on your own.
 
 Dan
 

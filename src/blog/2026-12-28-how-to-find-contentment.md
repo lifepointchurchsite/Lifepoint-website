@@ -2,12 +2,12 @@
 title: "How do I find contentment in difficult circumstances?"
 date: 2026-12-28
 publishedDate: "2026-12-28"
-modifiedDate: "2026-12-28"
+modifiedDate: "2026-12-30"
 author: dan
 label: Questions about faith
 topic: "Following Jesus"
 img: blog-how-to-find-contentment
-excerpt: "What Paul learnt about depending on Jesus in prison, and why being content still leaves room to ask for help."
+excerpt: "Four things Paul learnt about contentment in prison, and how to depend on Jesus even when life isn’t going the way you hoped."
 evergreen: true
 related:
   - /blog/why-am-i-never-satisfied/
@@ -23,7 +23,7 @@ Good. There’s a fairly significant problem with the bloke I’ve asked to teac
 
 And apparently he’s worked out how to be content.
 
-## What can I do through Christ?
+## 1. Learn to depend on Jesus in every circumstance
 
 Philippians 4:13 would have to be one of the most popular verses to put on a gym wall. I can do all things through Christ who gives me strength.
 
@@ -35,7 +35,7 @@ I understand why I’d need Jesus to help me go hungry. Why would I need him to 
 
 Maybe because when there’s plenty in the fridge and money in the bank it’s incredibly easy to go for days without the slightest awareness that I need Jesus at all. Then the circumstances change and I discover what I’ve actually been depending on.
 
-## I’d have left these two names out
+## 2. Make peace where you can
 
 If you were putting together a talk on how to be happy, where would you start?
 
@@ -49,13 +49,15 @@ I find it very appealing to skip down to verse 8, find something lovely to think
 
 Paul goes on to say, in verse 9, to put into practice what we’ve seen and heard from him. You can learn a fair bit about contentment on a walk. You might learn a bit more by asking the person you’ve fallen out with to come along.
 
-## Don’t stop at verse 13
+## 3. Let other people help you
 
 In the very next breath Paul tells his friends how good it was of them to share in his trouble.
 
 Imagine if they’d sent him a lovely card with Philippians 4:13 on it and kept the money.
 
 Sometimes the way Jesus gives you strength is through a friend who turns up with dinner. You’re allowed to say yes. And if your friend’s struggling, take the dinner.
+
+## 4. Practise gratitude without pretending everything is fine
 
 Earlier in the chapter Paul gives us something to practise. Bring the thing you’re [worried about](/blog/how-do-i-stop-worrying/) to God. Ask him for what you actually need. While you’re there, thank him for something you’ve already received.
 
