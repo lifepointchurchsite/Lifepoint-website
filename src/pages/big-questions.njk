@@ -33,8 +33,15 @@ ogImage: pg-alpha-07
           {% set topic = p.data.topic or faithTopics.bySlug[p.fileSlug] %}
           {% if topic == category %}
           <li class="faith-question" data-topic="{{ category }}">
-            <a href="{{ p.url | url }}">{{ p.data.title }} <span aria-hidden="true">→</span></a>
-            <p>{{ p.data.excerpt }}</p>
+            <a class="faith-question__link{% if p.data.img and images[p.data.img] and images[p.data.img].file %} faith-question__link--photo{% endif %}" href="{{ p.url | url }}" aria-label="{{ p.data.title }}">
+              {% if p.data.img and images[p.data.img] and images[p.data.img].file %}
+              <span class="faith-question__thumb">{{ m.photo(p.data.img, "faith-question__img", false, p.data.imgPos, "(max-width: 650px) 88px, 128px") }}</span>
+              {% endif %}
+              <span class="faith-question__body">
+                <span class="faith-question__title">{{ p.data.title }} <span aria-hidden="true">→</span></span>
+                <span class="faith-question__excerpt">{{ p.data.excerpt }}</span>
+              </span>
+            </a>
           </li>
           {% endif %}
         {% endfor %}
@@ -49,7 +56,19 @@ ogImage: pg-alpha-07
   </div>
 </section>
 <style>
-.faith-library{max-width:1160px;margin:auto}.faith-intro{max-width:760px;margin-bottom:2rem}.faith-intro a,.faith-question a,.faith-next a:not(.pill){color:#3d6270;text-decoration:underline;text-underline-offset:.2em}.faith-search{display:grid;grid-template-columns:2fr 1fr;gap:1rem;margin:1.5rem 0}.faith-search label{display:block;font-weight:700;margin-bottom:.45rem}.faith-search input,.faith-search select{width:100%;min-width:0;min-height:48px;padding:.7rem .85rem;background:white;color:#333;border:1px solid #71806d;border-radius:5px;font:inherit}.faith-search input:focus,.faith-search select:focus,.faith-question a:focus-visible{outline:3px solid #3d6270;outline-offset:3px}.faith-count{font-size:.95rem;color:#515151;margin-block:1rem}.faith-group{margin:2.3rem 0}.faith-group h3{font-size:clamp(1.4rem,2.5vw,2rem);margin:0 0 .8rem}.faith-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem}.faith-question{border:1px solid #d3d5cb;background:#fffdf7;padding:1.1rem 1.25rem;border-radius:6px}.faith-question a{display:block;font-weight:700;font-size:1.05rem;text-decoration:none}.faith-question a:hover{text-decoration:underline}.faith-question a span{white-space:nowrap}.faith-question p{margin:.6rem 0 0;line-height:1.5}.faith-next{border-top:1px solid #71806d;margin-top:2.5rem;padding-top:2rem;max-width:760px}.faith-library [hidden]{display:none!important}@media(max-width:650px){.faith-search,.faith-list{grid-template-columns:1fr}.faith-next .arrow-link{display:block;margin:1rem 0 0}}
+.faith-library{max-width:1160px;margin:auto}.faith-intro{max-width:760px;margin-bottom:2rem}.faith-intro a,.faith-question a,.faith-next a:not(.pill){color:#3d6270;text-decoration:underline;text-underline-offset:.2em}.faith-search{display:grid;grid-template-columns:2fr 1fr;gap:1rem;margin:1.5rem 0}.faith-search label{display:block;font-weight:700;margin-bottom:.45rem}.faith-search input,.faith-search select{width:100%;min-width:0;min-height:48px;padding:.7rem .85rem;background:white;color:#333;border:1px solid #71806d;border-radius:5px;font:inherit}.faith-search input:focus,.faith-search select:focus,.faith-question a:focus-visible{outline:3px solid #3d6270;outline-offset:3px}.faith-count{font-size:.95rem;color:#515151;margin-block:1rem}.faith-group{margin:2.3rem 0}.faith-group h3{font-size:clamp(1.4rem,2.5vw,2rem);margin:0 0 .8rem}.faith-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem}.faith-question{border:1px solid #d3d5cb;background:#fffdf7;border-radius:10px;min-width:0;transition:border-color .15s,box-shadow .15s}
+.faith-question:hover{border-color:#71806d;box-shadow:0 3px 12px rgba(51,51,51,.06)}
+.faith-question .faith-question__link{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;gap:1rem;height:100%;box-sizing:border-box;padding:.85rem;color:#333;text-decoration:none;border-radius:9px}
+.faith-question .faith-question__link--photo{grid-template-columns:clamp(88px,11vw,128px) minmax(0,1fr)}
+.faith-question__thumb{display:block;width:100%;aspect-ratio:1;overflow:hidden;border-radius:7px;background:#e9e7dd}
+.faith-question__img{display:block;width:100%;height:100%;object-fit:cover}
+.faith-question__body{display:block;min-width:0;padding:.1rem 0}
+.faith-question__title{display:block;color:#3d6270;font-size:1.05rem;line-height:1.3;font-weight:700}
+.faith-question__title span{white-space:nowrap}
+.faith-question__link:hover .faith-question__title{text-decoration:underline;text-underline-offset:.2em}
+.faith-question__excerpt{display:block;font-size:.95rem;line-height:1.45;margin-top:.45rem;color:#515151;overflow-wrap:break-word}
+@media(max-width:650px){.faith-question .faith-question__link{gap:.75rem;padding:.7rem}.faith-question .faith-question__link--photo{grid-template-columns:88px minmax(0,1fr)}.faith-question__title{font-size:1rem}.faith-question__excerpt{font-size:.9rem}}
+@media(max-width:355px){.faith-question .faith-question__link--photo{grid-template-columns:72px minmax(0,1fr)}}.faith-next{border-top:1px solid #71806d;margin-top:2.5rem;padding-top:2rem;max-width:760px}.faith-library [hidden]{display:none!important}@media(max-width:650px){.faith-search,.faith-list{grid-template-columns:1fr}.faith-next .arrow-link{display:block;margin:1rem 0 0}}
 .faith-intro .pill--alpha { background: #d71920; color: #fff; text-decoration: none; font-size: .9rem; padding: .4rem .55rem .4rem 1rem; gap: .55rem; min-height: 44px; box-sizing: border-box; }
 .faith-intro .pill--alpha .pill__arrow { background: #fff; color: #d71920; width: 1.45rem; height: 1.45rem; }
 .faith-intro .pill--alpha:hover { background: #b31017; }
