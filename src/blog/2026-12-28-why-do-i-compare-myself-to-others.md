@@ -1,6 +1,7 @@
 ---
 title: "Why do I keep comparing myself to others?"
-date: 2026-12-28
+date: 2026-12-23
+seriesDate: true
 publishedDate: "2026-12-28"
 modifiedDate: "2026-12-28"
 author: dan

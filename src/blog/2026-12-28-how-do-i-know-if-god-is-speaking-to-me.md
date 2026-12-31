@@ -1,6 +1,7 @@
 ---
 title: "How do I know if God is speaking to me?"
-date: 2026-12-28
+date: 2026-12-01
+seriesDate: true
 publishedDate: "2026-12-28"
 modifiedDate: "2026-12-30"
 author: dan

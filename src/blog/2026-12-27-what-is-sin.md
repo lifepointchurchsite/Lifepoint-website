@@ -1,6 +1,7 @@
 ---
 title: "What is sin in the Bible?"
-date: 2026-12-05
+date: 2026-09-14
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 seriesDay: 5

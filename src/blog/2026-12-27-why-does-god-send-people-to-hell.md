@@ -1,6 +1,7 @@
 ---
 title: "How can a loving God send people to hell?"
-date: 2026-12-27
+date: 2026-11-19
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 author: dan

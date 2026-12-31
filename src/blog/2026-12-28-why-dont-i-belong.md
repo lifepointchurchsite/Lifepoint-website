@@ -1,6 +1,7 @@
 ---
 title: "Why do I feel like I don’t belong anywhere?"
-date: 2026-12-28
+date: 2026-12-27
+seriesDate: true
 publishedDate: "2026-12-28"
 modifiedDate: "2026-12-28"
 author: dan

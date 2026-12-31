@@ -1,6 +1,7 @@
 ---
 title: "How do I find a church near me in Moreton Bay?"
-date: 2026-12-18
+date: 2026-10-10
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 seriesDay: 18

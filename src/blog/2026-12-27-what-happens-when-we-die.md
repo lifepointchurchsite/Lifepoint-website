@@ -1,6 +1,7 @@
 ---
 title: "What happens when we die? The Christian hope after death"
-date: 2026-12-10
+date: 2026-09-24
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-28"
 seriesDay: 10

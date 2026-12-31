@@ -1,6 +1,7 @@
 ---
 title: "Does God exist? Where can I begin looking?"
-date: 2026-12-01
+date: 2026-09-06
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-28"
 seriesDay: 1

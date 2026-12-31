@@ -1,6 +1,7 @@
 ---
 title: "Can I be a Christian and still have doubts?"
-date: 2026-12-08
+date: 2026-09-20
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-28"
 seriesDay: 8

@@ -1,6 +1,7 @@
 ---
 title: "What is the gospel? The good news of Jesus explained"
-date: 2026-12-04
+date: 2026-09-12
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 seriesDay: 4

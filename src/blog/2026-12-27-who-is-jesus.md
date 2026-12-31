@@ -1,6 +1,7 @@
 ---
 title: "Who is Jesus and why does he matter?"
-date: 2026-12-03
+date: 2026-09-10
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 seriesDay: 3

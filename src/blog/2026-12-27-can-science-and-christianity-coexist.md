@@ -1,6 +1,7 @@
 ---
 title: "Can science and Christianity coexist?"
-date: 2026-12-27
+date: 2026-10-24
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-28"
 author: dan

@@ -1,6 +1,7 @@
 ---
 title: "Can a Christian lose their salvation? How can I know God still loves me?"
-date: 2026-12-27
+date: 2026-10-20
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 author: dan

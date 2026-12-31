@@ -1,6 +1,7 @@
 ---
 title: "Is the Bible reliable? Can I trust it?"
-date: 2026-12-06
+date: 2026-09-16
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 seriesDay: 6

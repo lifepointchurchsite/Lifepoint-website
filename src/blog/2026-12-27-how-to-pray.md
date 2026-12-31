@@ -1,6 +1,7 @@
 ---
 title: "How do I pray if I've never prayed before?"
-date: 2026-12-12
+date: 2026-09-28
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-28"
 seriesDay: 12

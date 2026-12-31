@@ -1,6 +1,7 @@
 ---
 title: "How can I find peace with God in a noisy world?"
-date: 2026-12-14
+date: 2026-10-02
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 seriesDay: 14

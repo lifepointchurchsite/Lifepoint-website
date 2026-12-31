@@ -1,6 +1,7 @@
 ---
 title: "How do I forgive someone who has hurt me?"
-date: 2026-12-15
+date: 2026-10-04
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 seriesDay: 15

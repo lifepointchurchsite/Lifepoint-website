@@ -1,6 +1,7 @@
 ---
 title: "What is the Alpha course and who is it for?"
-date: 2026-12-19
+date: 2026-10-12
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 seriesDay: 19

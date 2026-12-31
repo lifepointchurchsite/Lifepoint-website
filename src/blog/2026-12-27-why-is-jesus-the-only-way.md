@@ -1,6 +1,7 @@
 ---
 title: "Do all religions lead to God? Why do Christians believe Jesus is the only way?"
-date: 2026-12-27
+date: 2026-11-21
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-30"
 author: dan

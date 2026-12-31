@@ -1,6 +1,7 @@
 ---
 title: "Does my work matter to God?"
-date: 2026-12-27
+date: 2026-10-30
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 author: dan

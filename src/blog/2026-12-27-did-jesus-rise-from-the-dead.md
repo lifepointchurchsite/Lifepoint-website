@@ -1,6 +1,7 @@
 ---
 title: "Did Jesus really rise from the dead?"
-date: 2026-12-27
+date: 2026-10-28
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-28"
 author: dan

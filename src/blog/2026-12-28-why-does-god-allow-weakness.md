@@ -1,6 +1,7 @@
 ---
 title: "Why does God allow me to struggle with weakness?"
-date: 2026-12-28
+date: 2026-12-25
+seriesDate: true
 publishedDate: "2026-12-28"
 modifiedDate: "2026-12-28"
 author: dan

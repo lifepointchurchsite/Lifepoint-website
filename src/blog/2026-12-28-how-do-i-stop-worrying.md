@@ -1,6 +1,7 @@
 ---
 title: "How do I stop worrying about things I can’t control?"
-date: 2026-12-28
+date: 2026-12-05
+seriesDate: true
 publishedDate: "2026-12-28"
 modifiedDate: "2026-12-30"
 author: dan

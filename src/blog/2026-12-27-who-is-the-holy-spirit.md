@@ -1,6 +1,7 @@
 ---
 title: "Who is the Holy Spirit, and what does he do?"
-date: 2026-12-27
+date: 2026-11-13
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 author: dan

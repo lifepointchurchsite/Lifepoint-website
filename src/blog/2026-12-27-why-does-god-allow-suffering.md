@@ -1,6 +1,7 @@
 ---
 title: "Why does God allow suffering and evil?"
-date: 2026-12-09
+date: 2026-09-22
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 seriesDay: 9

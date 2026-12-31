@@ -1,6 +1,7 @@
 ---
 title: "Can God still use me after I’ve messed up?"
-date: 2026-12-28
+date: 2026-11-27
+seriesDate: true
 publishedDate: "2026-12-28"
 modifiedDate: "2026-12-28"
 author: dan

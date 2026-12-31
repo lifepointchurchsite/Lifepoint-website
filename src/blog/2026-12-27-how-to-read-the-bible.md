@@ -1,6 +1,7 @@
 ---
 title: "How do I start reading the Bible?"
-date: 2026-12-07
+date: 2026-09-18
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 seriesDay: 7

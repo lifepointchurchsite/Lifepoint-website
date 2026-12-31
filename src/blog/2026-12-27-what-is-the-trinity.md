@@ -1,6 +1,7 @@
 ---
 title: "What is the Trinity? Do Christians believe in three gods?"
-date: 2026-12-27
+date: 2026-11-11
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 author: dan

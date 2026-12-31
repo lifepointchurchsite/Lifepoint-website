@@ -1,6 +1,7 @@
 ---
 title: "Will my pets be in heaven?"
-date: 2026-12-28
+date: 2026-12-31
+seriesDate: true
 publishedDate: "2026-12-28"
 modifiedDate: "2026-12-28"
 author: dan

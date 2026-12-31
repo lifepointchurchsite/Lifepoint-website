@@ -1,6 +1,7 @@
 ---
 title: "Will God heal me if I have enough faith?"
-date: 2026-12-27
+date: 2026-11-25
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 author: dan

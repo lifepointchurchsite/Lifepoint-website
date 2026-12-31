@@ -1,6 +1,7 @@
 ---
 title: "Is Christian faith reasonable? Do you have to switch off your brain?"
-date: 2026-12-28
+date: 2026-12-11
+seriesDate: true
 publishedDate: "2026-12-28"
 modifiedDate: "2026-12-28"
 author: dan

@@ -1,6 +1,7 @@
 ---
 title: "Why did Jesus have to die on the cross?"
-date: 2026-12-27
+date: 2026-11-17
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-28"
 author: dan

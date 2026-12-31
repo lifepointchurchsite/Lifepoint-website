@@ -1,6 +1,7 @@
 ---
 title: "What is the meaning of life? A Christian perspective"
-date: 2026-12-02
+date: 2026-09-08
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-28"
 seriesDay: 2

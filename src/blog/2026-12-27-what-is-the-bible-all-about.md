@@ -1,6 +1,7 @@
 ---
 title: "What is the Bible all about? From the garden to the city"
-date: 2026-12-21
+date: 2026-10-16
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 seriesDay: 21

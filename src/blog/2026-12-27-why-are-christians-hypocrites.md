@@ -1,6 +1,7 @@
 ---
 title: "Why are Christians hypocrites? What about harm done by the church?"
-date: 2026-12-27
+date: 2026-11-15
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 author: dan

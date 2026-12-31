@@ -1,6 +1,7 @@
 ---
 title: "What is grace? Can I earn God's love by being good?"
-date: 2026-12-27
+date: 2026-11-09
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 author: dan

@@ -1,6 +1,7 @@
 ---
 title: "Is it wrong to judge other people?"
-date: 2026-12-28
+date: 2026-12-13
+seriesDate: true
 publishedDate: "2026-12-28"
 modifiedDate: "2026-12-28"
 author: dan

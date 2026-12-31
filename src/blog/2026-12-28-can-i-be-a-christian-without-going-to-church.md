@@ -1,6 +1,7 @@
 ---
 title: "Can I be a Christian without going to church?"
-date: 2026-12-28
+date: 2026-11-29
+seriesDate: true
 publishedDate: "2026-12-28"
 modifiedDate: "2026-12-28"
 author: dan

@@ -1,6 +1,7 @@
 ---
 title: "How do I become a Christian?"
-date: 2026-12-11
+date: 2026-09-26
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 seriesDay: 11

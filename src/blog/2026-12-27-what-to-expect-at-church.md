@@ -1,6 +1,7 @@
 ---
 title: "What happens at church? A guide for first-time visitors"
-date: 2026-12-17
+date: 2026-10-08
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 seriesDay: 17

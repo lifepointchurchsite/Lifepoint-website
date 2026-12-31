@@ -1,6 +1,7 @@
 ---
 title: "What is baptism and why do Christians get baptised?"
-date: 2026-12-20
+date: 2026-10-14
+seriesDate: true
 publishedDate: "2026-12-27"
 modifiedDate: "2026-12-27"
 seriesDay: 20

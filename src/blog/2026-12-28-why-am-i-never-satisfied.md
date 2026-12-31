@@ -1,6 +1,7 @@
 ---
 title: "Why am I never satisfied, even when life is good?"
-date: 2026-12-28
+date: 2026-12-21
+seriesDate: true
 publishedDate: "2026-12-28"
 modifiedDate: "2026-12-28"
 author: dan
