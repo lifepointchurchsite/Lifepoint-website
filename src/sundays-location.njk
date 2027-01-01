@@ -79,13 +79,22 @@ beyond:
       {{ m.eyebrow("Every generation") }}
       <h2>One family, every age.</h2>
     </div>
-    <p>We're a multigenerational church. On any Sunday you'll see babies and kids, teenagers, young families, single and married adults, and seniors. Everyone has a place here.</p>
+    <p>{% if loc.communityImgs %}Lifepoint is for every generation. Whether you're bringing little ones, coming on your own or visiting with friends, there's a place for you here.{% else %}We're a multigenerational church. On any Sunday you'll see babies and kids, teenagers, young families, single and married adults, and seniors. Everyone has a place here.{% endif %}</p>
   </div>
+  {% if loc.communityImgs %}
+  <div class="cw-community">
+    {% for img in loc.communityImgs %}
+    {{ m.photo(img, "cw-community__img") }}
+    {% endfor %}
+  </div>
+  <p class="cw-community__caption">From our Caboolture West community gatherings before launch.</p>
+  {% else %}
   <div class="ages">
     {% for a in ages %}
     <figure class="age">{{ m.photo(a.img, "age__img") }}<figcaption>{{ a.label }}</figcaption></figure>
     {% endfor %}
   </div>
+  {% endif %}
 </section>
 
 <section class="sec sec--linen">
@@ -93,10 +102,10 @@ beyond:
     {{ m.eyebrow("Your first Sunday") }}
     <h2>Here's how it flows.</h2>
   </div>
-  <ol class="steps">
+  <ol class="steps{% if loc.communityImgs %} steps--local-guide{% endif %}">
     {% for s in loc.steps %}
     <li class="step">
-      <div class="step__media">{{ m.photo(s.img, "step__img") }}<span class="step__num">0{{ loop.index }}</span></div>
+      {% if s.img %}<div class="step__media">{{ m.photo(s.img, "step__img") }}<span class="step__num">0{{ loop.index }}</span></div>{% else %}<span class="local-step__num" aria-hidden="true">{{ loop.index }}</span>{% endif %}
       <h3>{{ s.title }}</h3>
       <p>{{ s.text }}</p>
     </li>
@@ -136,7 +145,7 @@ beyond:
   </div>
 </section>
 
-<section class="sec sec--nextgen kids">
+<section class="sec sec--nextgen kids{% if not loc.kids.imgs.length %} kids--local-info{% endif %}">
   <div class="kids__text">
     {{ m.eyebrow("Lifepoint Kids · " + loc.name) }}
     <h2>Your kids will love it here.</h2>
@@ -148,9 +157,11 @@ beyond:
     <ul class="stars">{% for p in loc.kids.points %}<li>{{ p }}</li>{% endfor %}</ul>
     {{ m.pill("Pre-register your kids", site.kidsRego, "dark") }}
   </div>
+  {% if loc.kids.imgs.length %}
   <div class="kids__collage">
     {% for i in loc.kids.imgs %}{{ m.photo(i, "collage__img") }}{% endfor %}
   </div>
+  {% endif %}
 </section>
 
 <section class="sec sec--dark">
@@ -180,7 +191,7 @@ beyond:
 </section>
 
 <section class="sec sec--dark beyond">
-  {{ m.photo("sundays-beyond-bg", "beyond__bg") }}
+  {{ m.photo(loc.beyondImg or "sundays-beyond-bg", "beyond__bg") }}
   <div class="centre-head">
     {{ m.eyebrow("Beyond Sunday") }}
     <h2>Can't make it? Want more?</h2>

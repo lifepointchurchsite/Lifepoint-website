@@ -1356,3 +1356,19 @@ html:not(.launched) .post-launch { display: none !important; }
   #lifepoint-events-listing .lp-actions { flex-wrap: wrap; }
   #lifepoint-events-listing .lp-action { flex: 1 1 120px; }
 }
+
+/* Caboolture West: show the real local community, not imagery from another campus. */
+.cw-community { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(.5rem,1.4vw,1rem); }
+.cw-community__img { display: block; width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: var(--radius); }
+.cw-community__caption { color: var(--muted); font-size: .9rem; margin-top: .75rem; text-align: center; }
+.steps--local-guide { gap: 1rem; }
+.steps--local-guide .step { color: var(--charcoal); background: var(--white); border-radius: var(--radius); padding: clamp(1.1rem,2vw,1.6rem); }
+.local-step__num { display: inline-grid; place-items: center; width: 2.4rem; height: 2.4rem; margin-bottom: .85rem; border-radius: 50%; font-family: var(--head); font-weight: 700; background: var(--charcoal); color: var(--white); }
+.kids.kids--local-info { grid-template-columns: minmax(0,1fr); }
+.kids--local-info .kids__text { width: 100%; max-width: 42rem; margin-inline: auto; text-align: center; }
+.kids--local-info .stars { display: table; margin-inline: auto; text-align: left; max-width: 100%; }
+@media(max-width: 650px) {
+  .cw-community { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .cw-community__img:first-child { grid-column: 1/-1; aspect-ratio: 16/10; }
+  .steps--local-guide { grid-template-columns: 1fr; }
+}

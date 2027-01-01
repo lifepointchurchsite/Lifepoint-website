@@ -141,22 +141,18 @@
   "steps": [
    {
     "title": "Arrive",
-    "img": "cw-step-arrive",
     "text": "Aim for about 10 minutes early. Look for the Lifepoint signs and our welcome team at the door."
    },
    {
     "title": "If you have kids",
-    "img": "cw-step-kids",
     "text": "Our Lifepoint Kids team will get your children checked in and settled, then show you where to pick them up."
    },
    {
     "title": "Gather",
-    "img": "cw-step-gather",
     "text": "We sing, pray and hear a message from the Bible. The whole service runs for about 65 minutes."
    },
    {
     "title": "Stay for a coffee",
-    "img": "cw-step-coffee",
     "text": "Stick around after the service for a coffee. It's the easiest way to meet a few people."
    }
   ],
@@ -175,11 +171,7 @@
     "Every leader holds a Blue Card and completes child-safe training",
     "Pre-register online to skip the forms on the day"
    ],
-   "imgs": [
-    "cw-kids-1",
-    "cw-kids-2",
-    "cw-kids-3"
-   ]
+   "imgs": []
   },
   "practical": [
    {
@@ -210,7 +202,13 @@
    }
   ],
   "kidsFaq": "Lifepoint Kids runs during the 9.30am service.",
-  "planImg": "cw-plan",
-  "venueImg": "venue-caboolture-west"
+  "planImg": "pg-waraba-09",
+  "venueImg": "venue-caboolture-west",
+  "communityImgs": [
+   "pg-waraba-01",
+   "pg-waraba-06",
+   "pg-waraba-08"
+  ],
+  "beyondImg": "home-caboolture-west"
  }
 ]
