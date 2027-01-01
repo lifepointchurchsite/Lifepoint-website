@@ -32,7 +32,7 @@ layout: layouts/base.njk
     {% endif %}
     {% if publishedDate %}<p class="post__credit">Published <time datetime="{{ publishedDate }}">{{ publishedDate | readableDate }}</time>{% if modifiedDate and modifiedDate != publishedDate %} · Updated <time datetime="{{ modifiedDate }}">{{ modifiedDate | readableDate }}</time>{% endif %}.</p>{% endif %}
     {% if ai and label == "Sermon" %}<p class="post__ai">This sermon summary was prepared with the help of AI.</p>{% endif %}
-    {% if img and images[img] and images[img].credit %}<p class="post__credit">Photo: <a href="{{ images[img].creditUrl }}">{{ images[img].credit }}</a> on Unsplash</p>{% endif %}
+    {% if img and images[img] and images[img].credit %}<p class="post__credit">Photo: <a href="{{ images[img].creditUrl }}">{{ images[img].credit }}</a>{% if images[img].creditUrl and "unsplash.com" in images[img].creditUrl %} on Unsplash{% elif images[img].creditUrl and "pexels.com" in images[img].creditUrl %} on Pexels{% endif %}</p>{% endif %}
   </div>
 
   <footer class="post__foot">

@@ -135,7 +135,7 @@ There are some fantastic free resources to help you. BibleProject creates short 
 
 But there's something particularly helpful about exploring the Bible with other people. Ask a Christian friend if they would read a Gospel with you. Meet for coffee and talk about what you've been reading. You might be surprised by how much you learn simply by hearing someone else's questions.
 
-And if you're still exploring Christianity, you don't need to pretend you've got it all figured out. That's why we run [Alpha](/alpha/) at Lifepoint. If you're ready to go a little deeper, [Foundations](/christian-foundations/) and our [small groups](/small-groups/) are other places to learn alongside people.
+And if you're still exploring Christianity, you don't need to pretend you've got it all figured out. That's why we run [Alpha](/alpha/) at Lifepoint. If you're ready to go a little deeper, [Foundations](/foundations/) and our [small groups](/small-groups/) are other places to learn alongside people.
 
 ## Want a simple reading plan to get started?
 

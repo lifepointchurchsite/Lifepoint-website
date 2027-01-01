@@ -130,7 +130,7 @@ I find that the more I think of myself as a child of God, the less I need to thi
 
 Jesus' invitation in [Mark 8:35](https://www.bible.com/bible/111/MRK.8.35.NIV) is wonderfully counterintuitive: in giving our lives to him, we find them.
 
-If you aren't sure what it means to belong to Jesus, you might like to read [How do I become a Christian?](/blog/how-to-become-a-christian/) or come along to [Alpha](/alpha/). If you're already following him, [Christian Foundations](/christian-foundations/) is another opportunity to rediscover what he's done for you.
+If you aren't sure what it means to belong to Jesus, you might like to read [How do I become a Christian?](/blog/how-to-become-a-christian/) or come along to [Alpha](/alpha/). If you're already following him, [Foundations](/foundations/) is another opportunity to rediscover what he's done for you.
 
 You don't need to make yourself somebody before you come to God. He invites you into his family.
 

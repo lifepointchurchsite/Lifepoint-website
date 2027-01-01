@@ -75,7 +75,7 @@ You aren't being invited to add a little religion to an already overcrowded life
 
 If you're new to the Bible, start reading John's Gospel (see [our guide to reading the Bible](/blog/how-to-read-the-bible/)). Look for the way Jesus brings the presence of God to ordinary people. Or come and explore these questions with us at [Alpha](/alpha/).
 
-To explore how that story changes our lives, read [what is the gospel?](/blog/what-is-the-gospel/) and [who is Jesus?](/blog/who-is-jesus/). [What happens when we die?](/blog/what-happens-when-we-die/) looks more closely at Christian hope, and [Christian Foundations](/christian-foundations/) is a way to explore Scripture with others.
+To explore how that story changes our lives, read [what is the gospel?](/blog/what-is-the-gospel/) and [who is Jesus?](/blog/who-is-jesus/). [What happens when we die?](/blog/what-happens-when-we-die/) looks more closely at Christian hope, and [Foundations](/foundations/) is a way to explore Scripture with others.
 
 Dan
 

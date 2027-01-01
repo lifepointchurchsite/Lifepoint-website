@@ -83,7 +83,7 @@ Perhaps you've always imagined Christianity as a religion for people who've got 
 
 If you'd like to explore further, [how to become a Christian](/blog/how-to-become-a-christian/) is a practical next step, or join a conversation at [Alpha](/alpha/).
 
-If you want to follow the story behind that good news, read [what the Bible is all about](/blog/what-is-the-bible-all-about/). And if the language of sin is unfamiliar, [what is sin in the Bible?](/blog/what-is-sin/) explains why Christians believe we need God's grace. [Christian Foundations](/christian-foundations/) can help you take the next step.
+If you want to follow the story behind that good news, read [what the Bible is all about](/blog/what-is-the-bible-all-about/). And if the language of sin is unfamiliar, [what is sin in the Bible?](/blog/what-is-sin/) explains why Christians believe we need God's grace. [Foundations](/foundations/) can help you take the next step.
 
 Dan
 

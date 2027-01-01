@@ -120,5 +120,5 @@ Dan
 
 - [Five Ways to Doubt Your Doubts](https://www.thegospelcoalition.org/article/5-ways-to-doubt-your-doubts/) · Tim Keller
 - [Can you rationally believe in miracles?](https://www.questioningchristianity.com/library/rationally-believe-in-miracles) · Dan Paterson, Questioning Christianity
-- [Does science disprove God?](https://www.questioningchristianity.com/watch-and-read/does-science-disprove-god) · Dave Deane, Questioning Christianity
+- [Does science disprove God?](https://www.questioningchristianity.com/library/does-science-disprove-god) · Dave Deane, Questioning Christianity
 - Tim Keller, *The Reason for God* and *Making Sense of God*

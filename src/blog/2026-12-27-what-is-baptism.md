@@ -135,6 +135,6 @@ If you've chosen to follow Jesus and haven't been baptised, I'd love you to cons
 
 You don't need to be good enough. You don't need to have every question answered. And you don't have to do it on your own.
 
-Visit our [baptism page](/baptism/) to start a conversation with our team. If you're looking for a way to explore these questions in more depth, our [Christian Foundations](/christian-foundations/) course is a great place to start.
+Visit our [baptism page](/baptism/) to start a conversation with our team. If you're looking for a way to explore these questions in more depth, our [Foundations](/foundations/) course is a great place to start.
 
 Dan

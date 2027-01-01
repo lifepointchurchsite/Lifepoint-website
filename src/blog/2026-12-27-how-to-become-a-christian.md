@@ -55,7 +55,7 @@ Then begin living out that trust. Read a Gospel, make prayer part of your life, 
 
 At Lifepoint we'd love to help you take that first step, whether you've prayed for years or aren't sure what you believe yet. [Find your next step](/next-steps/) or [come along on a Sunday](/sundays/). If you need more time, [Alpha](/alpha/) is a great place to keep asking questions.
 
-If you've begun to follow Jesus, learn [how to pray](/blog/how-to-pray/), [how to read the Bible](/blog/how-to-read-the-bible/) and [what baptism means](/blog/what-is-baptism/). You can also explore [Christian Foundations](/christian-foundations/) at Lifepoint.
+If you've begun to follow Jesus, learn [how to pray](/blog/how-to-pray/), [how to read the Bible](/blog/how-to-read-the-bible/) and [what baptism means](/blog/what-is-baptism/). You can also explore [Foundations](/foundations/) at Lifepoint.
 
 Dan
 

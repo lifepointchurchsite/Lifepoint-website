@@ -133,11 +133,11 @@ Dan
 
 ## Further reading
 
-- [Does science disprove God?](https://www.questioningchristianity.com/watch-and-read/does-science-disprove-god) · Dave Deane, Questioning Christianity
+- [Does science disprove God?](https://www.questioningchristianity.com/library/does-science-disprove-god) · Dave Deane, Questioning Christianity
 - [Scientists and Belief](https://www.pewresearch.org/religion/2009/11/05/scientists-and-belief/) · Pew Research Center, 2009
-- [Francis Collins](https://www.nih.gov/about-nih/nih-almanac/francis-s-collins-md-phd) · National Institutes of Health; his book *The Language of God* explores his own journey to Christian faith
+- [Francis Collins](https://www.nih.gov/about-nih/nih-almanac/francis-s-collins-md-phd?page=2) · National Institutes of Health; his book *The Language of God* explores his own journey to Christian faith
 - [William D. Phillips on science and religious belief](https://users.manchester.edu/Facstaff/SSNaragon/Online/texts/201/Phillips%2C%20Science%20and%20Religion.pdf)
-- [Science, Evolution, and Creationism](https://www.nationalacademies.org/publications/11876) · National Academy of Sciences
+- [Science, Evolution, and Creationism](https://www.nationalacademies.org/read/11876) · National Academy of Sciences
 - [Creation, Evolution, and Christian Laypeople](https://biologos.org/articles/creation-evolution-and-christian-laypeople) · Tim Keller
 - C.S. Lewis, *Miracles*, chapter 13
 - [Fine-Tuning](https://plato.stanford.edu/entries/fine-tuning/) · Stanford Encyclopedia of Philosophy
