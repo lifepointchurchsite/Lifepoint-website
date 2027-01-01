@@ -45,7 +45,7 @@ When you've finished a Gospel, here are a few suggestions for what to read next:
 
 Eventually, you'll want to explore the whole Bible, including the Old Testament. But it's helpful to meet Jesus first because Christians understand the rest of Scripture in light of who he is.
 
-[Start reading Mark chapter 1 for free](https://www.bible.com/bible/111/MRK.1.NIV).
+<p><a class="pill pill--dark" href="https://www.bible.com/bible/111/MRK.1.NIV">Read Mark on the Bible App <span class="pill__arrow" aria-hidden="true">→</span></a></p>
 
 ## 2. Find a Bible translation you can understand
 
