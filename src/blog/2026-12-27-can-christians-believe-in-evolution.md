@@ -3,7 +3,7 @@ title: "Can Christians believe in evolution?"
 date: 2026-10-22
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-27"
+modifiedDate: "2027-01-01"
 author: dan
 label: Questions about faith
 topic: "God, science & reason"
@@ -26,13 +26,25 @@ Christians disagree about genre and chronology. Some read the creation days as a
 
 ## What does evolution explain?
 
-Biological evolution describes change in populations over generations, supported by evidence from genetics, fossils and other fields. It doesn't by itself answer whether God exists or whether human beings have a God-given purpose. Some Christians understand evolution as a process through which God creates. That's one Christian interpretation, not the only one.
+Biological evolution describes changes in populations over generations. We can observe things like bacteria developing resistance to antibiotics. The term macroevolution refers to larger-scale changes, including the emergence of new species and the history of major groups of organisms.
 
-There are serious theological questions about human origins, sin and death. Accepting a scientific account doesn't make those questions disappear, and dismissing science isn't a satisfying way to answer them.
+There is substantial evidence for common ancestry from genetics and the fossil record, but that doesn't mean every detail has been worked out. Critics of the Darwinian model raise questions about how complex cellular systems developed, the relatively rapid appearance of major animal groups in the fossil record and the difficulty of reconstructing parts of life's family tree. Evolutionary biologists have proposed explanations for many of these things, and they continue to investigate them. These are questions worth exploring, even though the broad scientific consensus supports evolution.
 
-## Keep the centre clear
+There's also the fascinating question of how life began in the first place. That's distinct from biological evolution, which describes what happens once life exists, and it's still an open area of scientific research.
 
-God's purpose is not simply that we understand where life came from. It's that we become the people we were created to be, in relationship with him and caring for his world. You can investigate the details while keeping Jesus at the centre. Read [what the Bible is all about](/blog/what-is-the-bible-all-about/) for that bigger story.
+Evolution on its own doesn't tell us whether God is behind life or whether our lives have a God-given purpose. Some Christians understand evolution as a process through which God creates. Others have significant reservations about that view. There are also important theological questions about human origins, sin and death. We don't need to pretend those questions are easy.
+
+## Start with Jesus
+
+Whether God created suddenly or slowly, I think the best place to start is Jesus.
+
+Who is he? Is he who he said he was? Can I trust him?
+
+If Jesus really is who he claimed to be, and if he really rose from the dead, that changes everything. I'd encourage you to investigate those claims first. You don't have to have settled every question about Genesis or evolution before you can take Jesus seriously.
+
+A great place to start is by reading one of the Gospels for yourself. You might also like to explore [who Jesus is](/blog/who-is-jesus/) and [the evidence for his resurrection](/blog/did-jesus-rise-from-the-dead/).
+
+Keep asking your questions about science. Just don't let them stop you from asking the biggest question of all: what if Jesus really is Lord?
 
 Dan
 
@@ -40,5 +52,7 @@ Dan
 
 ## Further reading
 
+- [5 Areas of Science that Pose Problems for Evolution](https://www.thegospelcoalition.org/blogs/justin-taylor/5-areas-of-science-that-pose-problems-for-evolution/) · Justin Taylor, The Gospel Coalition (a critical perspective on Darwinian evolution)
+- [Evolution Resources](https://www.nationalacademies.org/evolution-resources) · National Academies of Sciences (the mainstream scientific perspective)
 - [What is evolutionary creation?](https://biologos.org/common-questions/what-is-evolutionary-creation) · BioLogos
 - [Science and faith resources](https://www.questioningchristianity.com/library/category/Science%20%26%20Faith) · Questioning Christianity
