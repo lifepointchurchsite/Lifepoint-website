@@ -242,18 +242,17 @@ layout: layouts/base.njk
   <div class="wr__cols">
     <div class="wr__col" id="watch">
       <h3 class="wr__label"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Watch online</h3>
+      {% if s.watchIntro %}<p class="wr__intro">{{ s.watchIntro }}</p>{% endif %}
       {% if messages and messages.length %}
-      {%- set v = messages[0] -%}
-      <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/{{ v.id }}?rel=0" title="{{ v.title }}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
-      <p class="wr__title">{{ v.title }}</p>
-      {% for p in collections.posts %}{% if p.data.video == v.id %}<a class="arrow-link" href="{{ p.url | url }}">Read the summary and group questions <span aria-hidden="true">→</span></a>{% endif %}{% endfor %}
-      <ul class="wr__list">
-        {% for x in messages %}{% if not loop.first %}
-        <li><a href="https://www.youtube.com/watch?v={{ x.id }}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/{{ x.id }}/mqdefault.jpg" alt="" loading="lazy" width="120" height="68"><span><strong>{{ x.title }}</strong>{% if x.date %}<small>{{ x.date }}</small>{% endif %}</span></a></li>
+        {% for v in messages %}{% if loop.index <= 2 %}
+          <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/{{ v.id }}?rel=0" title="{{ v.title }}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+          {% for p in collections.posts %}{% if p.data.video == v.id %}<a class="arrow-link" href="{{ p.url | url }}">Read the summary and group questions <span aria-hidden="true">→</span></a>{% endif %}{% endfor %}
         {% endif %}{% endfor %}
-      </ul>
       {% else %}
-      <div class="embed"><iframe src="{{ s.fallback }}" title="Latest messages" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+        <div class="embed"><iframe src="{{ s.fallback }}" title="Latest messages" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+      {% endif %}
+      {% if s.fallbackMessage and (not messages or messages.length == 0 or (messages.length == 1 and messages[0].id != s.fallbackMessage.id)) %}
+        <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/{{ s.fallbackMessage.id }}?rel=0" title="{{ s.fallbackMessage.title }}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
       {% endif %}
       <p class="btns">{{ btn({ label: "All messages on YouTube", url: s.youtube }, "dark") }}</p>
     </div>
