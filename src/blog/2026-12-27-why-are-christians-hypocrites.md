@@ -72,7 +72,7 @@ I hope churches are communities where you can raise difficult questions without 
 
 ## 6. Jesus is worth investigating for yourself
 
-If your experience of Christian people has made it hard to trust Jesus, I understand why. There is no deadline by which you have to feel ready to explore church again.
+If your experience of Christian people has made it hard to trust Jesus, I understand why. There is no deadline by which you have to feel ready to explore church again. I’ve written more for anyone who has [been hurt by church](/blog/hurt-by-church-how-do-i-come-back/).
 
 But I'd love you to consider whether Jesus might be very different from the people who have misrepresented him. Read his response to hypocrisy, the way he treats those who are overlooked, and the way he gives himself for others.
 

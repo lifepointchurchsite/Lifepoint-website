@@ -3,7 +3,7 @@ title: "How do I stop worrying about things I can’t control?"
 date: 2026-12-05
 seriesDate: true
 publishedDate: "2026-12-28"
-modifiedDate: "2026-12-30"
+modifiedDate: "2027-01-01"
 author: dan
 label: Questions about faith
 topic: "Following Jesus"
@@ -66,7 +66,7 @@ Then [tell Jesus](/blog/how-to-pray/) what you desperately want to grow and how 
 
 The farmer gets to go to bed before he sees a single green shoot.
 
-And if anxiety is making everyday life difficult, please talk with someone you trust and consider getting professional support. Trusting God doesn’t mean you need to carry it on your own.
+And if anxiety is making everyday life difficult, please talk with someone you trust and consider getting professional support. Trusting God doesn’t mean you need to carry it on your own. You might like to read [Is it a sin to be depressed or anxious?](/blog/is-it-a-sin-to-be-depressed-or-anxious/)
 
 Dan
 

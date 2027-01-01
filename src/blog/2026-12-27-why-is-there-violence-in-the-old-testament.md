@@ -64,7 +64,7 @@ The flood in Genesis, for instance, is presented as God's response to a world fi
 
 ## 5. The story leads us to Jesus
 
-It's sometimes suggested that the God of the Old Testament is angry and the God of the New Testament is loving. But the Old Testament repeatedly describes God as merciful and patient (Exodus 34:6–7), and Jesus speaks seriously about judgement. Christians believe we are dealing with the same God.
+It's sometimes suggested that the God of the Old Testament is angry and the God of the New Testament is loving. But the Old Testament repeatedly describes God as merciful and patient (Exodus 34:6–7), and Jesus speaks seriously about judgement. Christians believe we are dealing with the same God. I've written more about [why God can seem so angry in the Old Testament](/blog/why-does-god-seem-angry-in-the-old-testament/).
 
 In Jesus, God's character comes into focus. In Matthew 5:43–48 he commands his followers to love their enemies. In John 18:36 he explains that his kingdom is not established through the violence of his followers. At the cross he absorbs human hostility rather than taking revenge.
 

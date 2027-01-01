@@ -3,7 +3,7 @@ title: "Is the Bible reliable? Can I trust it?"
 date: 2026-09-16
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-27"
+modifiedDate: "2027-01-01"
 seriesDay: 6
 author: dan
 label: Questions about faith
@@ -39,7 +39,7 @@ We should distinguish whether we can recover what an author wrote from whether w
 
 ## What about contradictions?
 
-A genuine contradiction would mean that two claims cannot both be true in the same respect. Differences in emphasis, selection of details or literary style aren't necessarily contradictions.
+A genuine contradiction would mean that two claims cannot both be true in the same respect. Differences in emphasis, selection of details or literary style aren't necessarily contradictions. We work through some well-known examples in [Does the Bible contradict itself?](/blog/does-the-bible-contradict-itself/)
 
 For example, two people reporting an event may choose different details to include. That does not make every difference easy to resolve, but it gives us a reason to read the whole account and examine the context before making a judgement.
 

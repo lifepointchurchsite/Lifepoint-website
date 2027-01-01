@@ -3,7 +3,7 @@ title: "Do all religions lead to God? Why do Christians believe Jesus is the onl
 date: 2026-11-21
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-30"
+modifiedDate: "2027-01-01"
 author: dan
 label: Questions about faith
 topic: "God, science & reason"
@@ -39,6 +39,8 @@ I don't think the Bible gives us a neat answer for every person's situation. But
 - **Every one of us needs saving.** Christians aren't people who've somehow managed to be good enough for God.
 - **If anyone is saved, it's because of Jesus.** His death and resurrection make it possible for us to be reconciled to God.
 - **God will judge people fairly.** In Romans 2, Paul makes it clear that God takes into account what people have been given to know and understand. He knows every person's circumstances in a way that we never could.
+
+There's more on this in [What happens to people who never hear about Jesus?](/blog/what-happens-to-people-who-never-hear-about-jesus/)
 
 ## Can I trust God with the people I love?
 
