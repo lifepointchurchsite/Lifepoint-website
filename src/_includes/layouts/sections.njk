@@ -92,7 +92,7 @@ layout: layouts/base.njk
 </section>
 
 {% elif s.type == "ticker" %}
-<div class="ticker" aria-label="{{ s.items | join(', ') }}"><div class="ticker__track" aria-hidden="true">{% for round in [1, 2] %}{% for t in s.items %}<span>{{ t }} ✦</span>{% endfor %}{% endfor %}</div></div>
+<div class="ticker" role="group" aria-label="{{ s.items | join(', ') }}"><div class="ticker__track" aria-hidden="true">{% for round in [1, 2] %}{% for t in s.items %}<span>{{ t }} ✦</span>{% endfor %}{% endfor %}</div></div>
 
 {% elif s.type == "text" %}
 <section class="sec{{ bg }}" {% if s.id %}id="{{ s.id }}"{% endif %}>

@@ -37,7 +37,7 @@ beyond:
 ---
 {% import "macros.njk" as m with context %}
 
-<section class="hero">
+<section class="hero hero--campus{% if loc.slug == 'caboolture-west' %} hero--caboolture{% endif %}">
   {{ m.photo(loc.heroImg, "hero__img", true) }}
   <div class="hero__inner">
     {{ m.eyebrow("Lifepoint Church · " + loc.name) }}
@@ -52,7 +52,7 @@ beyond:
   </div>
 </section>
 
-<div class="ticker" aria-label="{{ loc.ticker | join(', ') }}">
+<div class="ticker" role="group" aria-label="{{ loc.ticker | join(', ') }}">
   <div class="ticker__track" aria-hidden="true">
     {% for round in [1, 2] %}{% for t in loc.ticker %}<span>{{ t }} ✦</span>{% if loop.first and loc.tickerLaunch and not launch.done %}<span class="pre-launch">{{ loc.tickerLaunch }} ✦</span>{% endif %}{% endfor %}{% endfor %}
   </div>

@@ -113,5 +113,75 @@
     "from": "/the-investment/",
     "to": "/lifepoint-community-hub/",
     "title": "The Community Hub project and giving"
+  },
+  {
+    "from": "/building-for-the-generations-pledge/",
+    "to": "/give/",
+    "title": "Giving"
+  },
+  {
+    "from": "/christiancompass/",
+    "to": "/resource-archive/",
+    "title": "Archived resources"
+  },
+  {
+    "from": "/values-compass/",
+    "to": "/resource-archive/",
+    "title": "Archived resources"
+  },
+  {
+    "from": "/connectcopy/",
+    "to": "/connect/",
+    "title": "Contact us"
+  },
+  {
+    "from": "/email_signatures/",
+    "to": "/resource-archive/",
+    "title": "Archived staff resources"
+  },
+  {
+    "from": "/episode/69a6ed3a-2028-402d-9dc5-408caa00e8c9/",
+    "to": "/watch--listen/",
+    "title": "Messages"
+  },
+  {
+    "from": "/fasting/",
+    "to": "/blog/christian-fasting/",
+    "title": "Christian fasting"
+  },
+  {
+    "from": "/join-a-team-test/",
+    "to": "/teams/",
+    "title": "Join a team"
+  },
+  {
+    "from": "/nba/",
+    "to": "/resource-archive/",
+    "title": "Archived resources"
+  },
+  {
+    "from": "/noteoutline/c514e5d1-93f6-44f5-9f8c-504fd61edbf9/",
+    "to": "/watch--listen/",
+    "title": "Messages"
+  },
+  {
+    "from": "/photos/",
+    "to": "/resource-archive/",
+    "title": "Archived resources"
+  },
+  {
+    "from": "/playgroup/",
+    "to": "/mama-village/",
+    "title": "Mama Village"
+  },
+  {
+    "from": "/relationship-survey/",
+    "to": "/resource-archive/",
+    "title": "Archived resources"
+  },
+  {
+    "from": "/young-person-registration/",
+    "to": "/next-gen-registration/",
+    "title": "Register your child or young person"
   }
 ]

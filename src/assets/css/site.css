@@ -1333,3 +1333,26 @@ html:not(.launched) .post-launch { display: none !important; }
 @media (min-width: 900px) {
   .hero--simple .hero__img[src$="/lp/lp-small-groups-01.jpg"] { object-position: center 10%; }
 }
+
+/* Pre-launch responsive refinements: keep portraits and faces in view. */
+.sec--nextgen .lede-block { color: var(--charcoal); }
+.new-page .hero--fade { min-height: clamp(340px, 58svh, 520px); }
+.hero--caboolture::after { background: linear-gradient(180deg, rgba(0,0,0,.62), rgba(0,0,0,.30) 34%, rgba(0,0,0,.72)); }
+@media (min-width: 768px) {
+  .kids-page .hero--simple .hero__img, .youth-page .hero--simple .hero__img { object-position: center 10% !important; }
+  .kids-page .hero--simple .hero__inner { padding-bottom: 5rem; }
+}
+@media (min-width: 1000px) {
+  .messages-page .hero--simple .hero__img, .mama-village-page .hero--simple .hero__img { width: 60%; left: auto; right: 0; object-position: center 34% !important; }
+  .messages-page .hero--simple::after, .mama-village-page .hero--simple::after { background: linear-gradient(90deg, var(--charcoal) 35%, rgba(51,51,51,.92) 41%, transparent 61%), linear-gradient(#0008, transparent 35%, #0002); }
+  .messages-page .hero--simple .hero__inner, .mama-village-page .hero--simple .hero__inner { width: 45%; padding: 9rem clamp(1.5rem,3vw,4rem) 4.5rem; }
+  .messages-page .hero--simple .hero__title, .mama-village-page .hero--simple .hero__title { font-size: clamp(2.5rem,4.5vw,3.75rem); }
+}
+@media (max-width: 767px) {
+  .new-page .hero--fade { min-height: min(65svh, 460px); }
+  .hero--caboolture .hero__intro { text-shadow: 0 1px 8px #000; }
+}
+@media (max-width: 360px) {
+  #lifepoint-events-listing .lp-actions { flex-wrap: wrap; }
+  #lifepoint-events-listing .lp-action { flex: 1 1 120px; }
+}
