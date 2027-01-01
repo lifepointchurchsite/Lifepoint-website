@@ -1328,3 +1328,8 @@ html:not(.launched) .post-launch { display: none !important; }
 }
 
 #explore.hrow { padding-top: clamp(3.5rem, 6vw, 5rem); }
+
+/* Desktop Groups hero: keep the faces in the shallow banner crop. */
+@media (min-width: 900px) {
+  .hero--simple .hero__img[src$="/lp/lp-small-groups-01.jpg"] { object-position: center 10%; }
+}
