@@ -3,7 +3,7 @@ title: "Why did Jesus have to die on the cross?"
 date: 2026-11-17
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-28"
+modifiedDate: "2027-01-01"
 author: dan
 label: Questions about faith
 topic: "Jesus & the gospel"
@@ -46,7 +46,7 @@ That’s the freedom of [grace](/blog/what-is-grace/).
 
 ## God wants to be with us
 
-At Jesus' death, the Gospel accounts describe the curtain of the temple tearing. The good news isn't merely that our mistakes are erased. It's that the way is opened for us to come into God's presence. The God from whom we've become separated has come to find us.
+At Jesus' death, the Gospel accounts describe the curtain of the temple tearing. Our sins are forgiven, and now the way is open for us to come to God. The God from whom we've become separated has come to find us.
 
 And the cross isn't the end of the story. Christians believe Jesus was raised, opening the way to a renewed creation. If you want to understand what this means personally, start with [the gospel](/blog/what-is-the-gospel/).
 

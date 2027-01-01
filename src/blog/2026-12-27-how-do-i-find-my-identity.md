@@ -3,7 +3,7 @@ title: "Where do I find my identity? What Christianity says about who you are"
 date: 2026-11-05
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-28"
+modifiedDate: "2027-01-01"
 author: dan
 label: Questions about faith
 topic: "Life, ethics & culture"
@@ -40,7 +40,7 @@ In more traditional or community-centred cultures, our family, community and pla
 
 If your dad is a blacksmith, there's a good chance you'll be a blacksmith. You don't have to spend your entire life inventing yourself. You belong somewhere. You have responsibilities to the people around you, even when you don't feel like fulfilling them.
 
-There is something quite beautiful about this. It can foster deep community, loyalty and the willingness to sacrifice for others. But the darker side is that the same expectations can be used to keep people in their place. They can become crushing if they leave no room for a person's gifts, dignity or circumstances.
+There is something quite beautiful about this. It can give you a strong community, loyalty and people who'll make sacrifices for each other. But the darker side is that the same expectations can be used to keep people in their place. They can become crushing if they leave no room for a person's gifts, dignity or circumstances.
 
 ### The identity you create for yourself
 
@@ -48,7 +48,7 @@ Modern Western culture tends to tell a very different story.
 
 Don't let anyone else define you. Look inside yourself. Discover what you want. Be true to yourself. And then go and become the person you want to be.
 
-There's genuine good in that shift. Greater personal freedom has helped people challenge oppressive expectations and social hierarchies.
+There's a lot of good in that. Greater personal freedom has helped people challenge oppressive expectations and social hierarchies.
 
 But here's the problem. When the responsibility for your identity sits entirely on your shoulders, you have to work incredibly hard to make yourself somebody.
 
@@ -128,7 +128,7 @@ What if your work, friendships, marriage, creativity and even your relationship 
 
 I find that the more I think of myself as a child of God, the less I need to think about myself. It gives me more room in my life for the people around me.
 
-Jesus' invitation in [Mark 8:35](https://www.bible.com/bible/111/MRK.8.35.NIV) is wonderfully counterintuitive: in giving our lives to him, we find them.
+Jesus' invitation in [Mark 8:35](https://www.bible.com/bible/111/MRK.8.35.NIV) sounds back to front: when we give our lives to him, we find them.
 
 If you aren't sure what it means to belong to Jesus, you might like to read [How do I become a Christian?](/blog/how-to-become-a-christian/) or come along to [Alpha](/alpha/). If you're already following him, [Foundations](/foundations/) is another opportunity to rediscover what he's done for you.
 

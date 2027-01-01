@@ -3,7 +3,7 @@ title: "How do I find a church near me in Moreton Bay?"
 date: 2026-10-10
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-27"
+modifiedDate: "2027-01-01"
 seriesDay: 18
 author: dan
 label: Questions about faith
@@ -19,11 +19,11 @@ ai: true
 
 If you've just moved to the area, you're coming back to church after a long break, or you've never been at all, finding a local church can be a little overwhelming.
 
-I'd encourage you to visit a church where Jesus is central, the Bible is opened and explained, people are welcomed without pretending, and there are practical ways to belong. It's worth looking beyond how polished a Sunday feels.
+I'd encourage you to visit a church where Jesus is central, the Bible is opened and explained, people are welcomed without pretending, and there are practical ways to belong. Don't worry too much about how polished the Sunday is.
 
 ## What should I look for?
 
-Does the church help you understand Jesus and respond to him? Are leaders willing to answer honest questions? Do people make room for those who aren't already part of the community? Is there appropriate care and accountability, particularly when working with children?
+Does the church help you understand Jesus and respond to him? Are leaders willing to answer honest questions? Do people make room for those who aren't already part of the community? Do they take looking after children seriously?
 
 Think about the practicalities too. Where does the church meet? What are the service times? Is there a suitable kids program? Can you connect with others outside a Sunday?
 
@@ -31,13 +31,13 @@ There's no such thing as a perfect church. But a healthy Christian community sho
 
 ## Go beyond choosing the most convenient option
 
-Convenience matters, especially when you're managing work, kids and a busy weekend. But because a church can shape your understanding of God, relationships and the habits of your life, it's worth considering a few deeper questions.
+Convenience matters, especially when you're managing work, kids and a busy weekend. But because a church can shape your understanding of God, relationships and the habits of your life, there are a few bigger questions to ask.
 
-Does the church handle Scripture carefully and point you to Jesus? Do leaders make room for honest questions and operate with appropriate accountability? Is there a healthy culture around children and vulnerable people? Are people encouraged to serve their actual community rather than simply build the organisation?
+Does the church handle Scripture carefully and point you to Jesus? Do leaders make room for honest questions and operate with appropriate accountability? Is there a healthy culture around children and vulnerable people? Do people serve the community around them, or just keep the church running?
 
 Visit more than once if you can. A sermon can tell you something about a church's beliefs, but conversations over coffee and the way people respond to one another tell you something about its culture. If you are new to faith, ask what opportunities there are to explore your questions without unnecessary pressure.
 
-In Moreton Bay, your church community can become the people you know beyond Sunday: someone to pray with you when life is difficult, share a meal with, or work alongside for the good of your neighbourhood. That's a significant part of what you're looking for.
+In Moreton Bay, your church community can become the people you know beyond Sunday: someone to pray with you when life is difficult, share a meal with, or work alongside for the good of your neighbourhood. That's a big part of what you're looking for.
 
 ## Visiting Lifepoint in Moreton Bay
 

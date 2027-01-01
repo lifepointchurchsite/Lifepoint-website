@@ -3,7 +3,7 @@ title: "Can I be a Christian and still have doubts?"
 date: 2026-09-20
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-28"
+modifiedDate: "2027-01-01"
 seriesDay: 8
 author: dan
 label: Questions about faith
@@ -25,7 +25,7 @@ Having questions is not the same as rejecting Jesus. Faith is trust in him, not 
 
 One of my favourite details about the Gospel of John is how it handles Thomas. In [John 20:24–29](https://www.bible.com/bible/111/JHN.20.NIV), Thomas says he needs to see the risen Jesus for himself. Jesus comes to the disciples again and addresses Thomas directly, inviting him to believe.
 
-Thomas ends up making a remarkable confession about who Jesus is. The Gospel doesn't erase his earlier uncertainty to make his story look more impressive.
+Thomas ends up calling Jesus his Lord and his God. And John leaves the doubting in. He could easily have tidied that up.
 
 Another man, in Mark 9, asks Jesus to help his unbelief while also expressing belief. That's a wonderfully honest prayer.
 
@@ -45,11 +45,11 @@ Jacob heads into the sunrise with a blessing and a limp. I love that the Bible l
 
 As Tim Keller observes, “Even skeptical doubt always contains an element of belief.” Often we're questioning one set of beliefs because we already hold another. It's worth asking what assumptions sit behind our doubts, not just what assumptions sit behind our faith.
 
-Take the question of suffering. If you can't reconcile a loving God with what has happened to someone you love, there is a conviction underneath that question: that suffering is genuinely wrong and that the world ought to be better. That conviction deserves to be examined as seriously as the religious belief you're questioning.
+Take the question of suffering. If you can't reconcile a loving God with what has happened to someone you love, there is a conviction underneath that question: that suffering is genuinely wrong and that the world ought to be better. Where did that come from? It's as good a question as the one you started with.
 
-The point isn't to turn doubt into a clever argument. It's to recognise that we're all approaching reality with assumptions, and all of us could benefit from asking where those assumptions come from.
+I'm not trying to win an argument with you. We've all got assumptions, me included, and it does us good to ask where they came from.
 
-And intellectual questions are not always the whole story. Someone who was hurt by a church may need a safe person to listen long before they need a book recommendation. The way Christians respond to honest questions matters. Jesus restored Peter after failure; he didn't treat him as disposable. We need communities where truth matters and people are treated with that same patience.
+And intellectual questions are not always the whole story. Someone who was hurt by a church may need a safe person to listen long before they need a book recommendation. The way Christians respond to honest questions matters. Jesus restored Peter after failure; he didn't treat him as disposable. I'd love our church to be that patient with people.
 
 ## Is faith just believing without evidence?
 

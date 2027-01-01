@@ -3,7 +3,7 @@ title: "How do I become a Christian?"
 date: 2026-09-26
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-27"
+modifiedDate: "2027-01-01"
 seriesDay: 11
 author: dan
 label: Questions about faith
@@ -31,9 +31,9 @@ You don't clean yourself up in order to earn that welcome. You come honestly.
 
 ## What are you actually saying yes to?
 
-In Mark 1, Jesus calls Simon and Andrew to follow him. They don't yet possess a sophisticated theological framework. In the following chapters we watch the disciples misunderstand things, make mistakes, ask questions and learn. The call starts a journey rather than marking the completion of one.
+In Mark 1, Jesus calls Simon and Andrew to follow him. They haven't got their theology sorted out. In the following chapters we watch the disciples misunderstand things, make mistakes, ask questions and learn. They were only just getting started.
 
-A Christian is someone who entrusts themselves to Jesus as Saviour and Lord. That word Lord is important. Our culture trains us to see independence as the ultimate good: nobody gets to tell us how to live. Jesus invites us to surrender the illusion that we are our own ultimate authority, and to discover life under his good leadership.
+A Christian is someone who entrusts themselves to Jesus as Saviour and Lord. That word Lord is important. We like being independent. Nobody gets to tell us how to live! Following Jesus means letting him lead, and finding out that he's very good at it.
 
 This isn't an invitation to be manipulated by a church leader or to ignore your conscience. Jesus treats people with dignity. Following him means taking his teaching seriously, learning to love the people you would rather avoid and allowing his grace to change the habits that have shaped you.
 

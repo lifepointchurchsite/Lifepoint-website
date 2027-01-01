@@ -3,7 +3,7 @@ title: "How do I forgive someone who has hurt me?"
 date: 2026-10-04
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-27"
+modifiedDate: "2027-01-01"
 seriesDay: 15
 author: dan
 label: Questions about faith
@@ -17,7 +17,7 @@ related:
 ai: true
 ---
 
-Forgiveness is easy to talk about until we have something serious to forgive. The Christian invitation to forgive is neither a demand to pretend nothing happened nor an instruction to put yourself back in harm's way.
+Forgiveness is easy to talk about until we have something serious to forgive. So let me say this first. Jesus isn't asking you to pretend nothing happened, and he isn't asking you to put yourself back in harm's way.
 
 Forgiveness means giving up our claim to personal revenge and entrusting justice to God. It doesn't make the wrongdoing acceptable. It doesn't automatically restore trust or require reconciliation with someone who remains unsafe.
 
@@ -25,7 +25,7 @@ Forgiveness means giving up our claim to personal revenge and entrusting justice
 
 In [Matthew 18:21–35](https://www.bible.com/bible/111/MAT.18.NIV), Peter asks Jesus how often he should forgive someone. Jesus tells a story about a servant whose enormous debt is cancelled and who then refuses to show mercy to another person.
 
-Jesus connects our willingness to extend mercy to the grace we've received. That doesn't turn forgiveness into a quick emotional achievement. It puts God's extraordinary mercy at the centre of the conversation.
+Jesus connects our willingness to extend mercy to the grace we've received. That doesn't make forgiving quick or easy. It does remind me how much I've been forgiven.
 
 Sometimes forgiving is a decision we have to come back to as the hurt resurfaces. Healing may take time, and wisdom may require boundaries.
 
@@ -35,7 +35,7 @@ If someone has taken something precious from you, forgiveness can sound like you
 
 As Tim Keller puts it, “In forgiving, rather than retaliating, you make a choice to bear the cost.”
 
-Think about Jesus on the cross. Forgiveness isn't achieved by pretending that injustice never happened. There is an extraordinary cost to God's mercy. This gives Christians a reason to resist the cycle in which one person's sin becomes the justification for another person's revenge.
+Think about Jesus on the cross. Forgiveness isn't achieved by pretending that injustice never happened. God's mercy cost him a great deal. That's why Christians try not to let one person's sin become an excuse for another person's revenge.
 
 Forgiveness and reconciliation aren't identical. Rebuilding trust may take time and requires appropriate accountability, genuine change and safety. Romans 12:18 recognises that living at peace with someone is not always entirely within your control. If you've experienced violence or abuse, involve appropriate support and don't feel obliged to meet the person responsible or place yourself at risk.
 

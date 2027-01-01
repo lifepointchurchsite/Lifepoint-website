@@ -42,11 +42,11 @@ Jesus says the Spirit will guide his followers into truth and glorify him (John 
 
 That doesn't mean every thought you have while praying is God speaking. We test spiritual impressions against the Bible, the character of Jesus and wise Christian counsel.
 
-But you can ask God to help you understand his Word and to make Jesus real to you. Knowing God isn't merely collecting information about him.
+But you can ask God to help you understand his Word and to make Jesus real to you. You can collect a lot of information about God without knowing him.
 
 ## 3. He changes who we are
 
-When Paul describes the fruit of the Spirit in Galatians 5:22–23, he describes qualities like love, joy, patience and self-control. Notice that these aren't primarily spectacular experiences. They're the kind of person God is forming in us over time.
+When Paul describes the fruit of the Spirit in Galatians 5:22–23, he describes qualities like love, joy, patience and self-control. None of those is particularly spectacular. They describe the sort of person God is slowly making you into.
 
 Just as fruit grows from a living tree, these things grow out of our relationship with God. We cooperate with the Spirit by turning from what damages us and learning to walk in his ways. But we don't manufacture Christlike character independently of him.
 
@@ -58,7 +58,7 @@ Yet Jesus entrusts his mission to them. In [Acts 1:4–8](https://www.bible.com/
 
 At Pentecost in Acts 2, that promise is fulfilled. The Holy Spirit gives believers power and courage to make Jesus known.
 
-In 1 Corinthians 12, Paul describes a variety of gifts given for the good of others. Christians understand some of those gifts differently, but the point isn't to make ourselves look unusually spiritual. It's to serve other people in love.
+In 1 Corinthians 12, Paul describes a variety of gifts given for the good of others. Christians understand some of those gifts differently, but they're all for serving other people. They're not there to make me look spiritual.
 
 ## 5. He helps us in our weakness
 
@@ -66,11 +66,11 @@ Romans 8:26–27 says that the Spirit helps us in our weakness and intercedes ev
 
 That's wonderfully reassuring. We can bring God our exhaustion, confusion and inability to find the right words. He hasn't left us to sort ourselves out.
 
-In Foundations, I often talk about the gap between where we are and where God wants us to be. The answer isn't merely a longer list of religious activities. It's learning to depend on the one who lives in us.
+In Foundations, I often talk about the gap between where we are and where God wants us to be. A longer list of religious activities won't close it. We need to learn to depend on the one who lives in us.
 
 ## How can I be filled with the Holy Spirit?
 
-Paul encourages Christians in [Ephesians 5:15–20](https://www.bible.com/bible/111/EPH.5.NIV) to be filled with the Spirit. It's an invitation to ongoing dependence on God, not a requirement to produce a dramatic experience.
+Paul encourages Christians in [Ephesians 5:15–20](https://www.bible.com/bible/111/EPH.5.NIV) to be filled with the Spirit. He means something you keep coming back for. You don't have to produce a dramatic experience.
 
 You might begin by making some quiet time, confessing what's getting in the way of your relationship with God, and asking him to fill you afresh. Offer him whatever you're facing that day.
 

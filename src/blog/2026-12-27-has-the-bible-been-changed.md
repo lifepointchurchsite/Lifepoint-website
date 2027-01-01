@@ -18,7 +18,7 @@ related:
 
 Sometimes people tell me the Bible has been translated so many times that nobody could possibly know what it originally said. It's a reasonable concern. If our confidence in the Bible depends on two thousand years of people faithfully copying every single letter, surely something must have gone wrong along the way?
 
-The good news is that the way modern Bible translations are produced is rather different from a game of telephone.
+The good news is that the way modern Bible translations are produced is nothing like a message being whispered around a circle.
 
 ## 1. Where did our Bibles come from?
 
@@ -36,7 +36,7 @@ For centuries Jewish scribes carefully transmitted the Hebrew Scriptures. One pa
 
 Then, beginning in 1947, ancient manuscripts were discovered in caves in the region of the Dead Sea. Among the Dead Sea Scrolls are copies and fragments of books found in the Hebrew Bible, dating from centuries before the medieval manuscripts used by scholars.
 
-This gave researchers an extraordinary opportunity to compare the textual traditions. Many passages show striking continuity; others demonstrate genuine differences between ancient copies. The scrolls also reveal that several textual forms circulated in the Second Temple period.
+Suddenly researchers could compare copies made centuries apart. Many passages are very close. Others have real differences, and the scrolls show that more than one version of some books was being read in the time before Jesus.
 
 These discoveries don't tell us that every letter was transmitted identically. They give us direct evidence against the idea that the Hebrew Bible was suddenly invented or entirely rewritten in the Middle Ages.
 
@@ -66,15 +66,15 @@ The surviving manuscripts come from different periods and communities. Early Chr
 
 Individual scribes did sometimes make intentional changes, and that's one of the reasons scholars compare the evidence. But the existence of identifiable changes is not evidence that an entire original message disappeared and was replaced without leaving a trace.
 
-The important question is what the actual manuscript evidence shows, not merely whether it's possible to imagine a conspiracy.
+You can always imagine a conspiracy. What matters is what the manuscripts show.
 
 ## 6. Does this prove the Bible is true?
 
-Not by itself. We need to distinguish whether we can establish what an author wrote from whether what they wrote is historically true and whether the Bible is God's inspired Word.
+Not by itself. Knowing what an author wrote is one question. Whether it's true is another. Whether the Bible is God's Word is another again.
 
 Those are related questions, but we shouldn't confuse them. Christians believe Scripture is trustworthy, and I don't think we need to fear examining how it has been transmitted.
 
-You can [read Mark's Gospel](https://www.bible.com/bible/111/MRK.1.NIV), look at the footnotes for yourself and investigate why the earliest Christians believed what they did. The real question is not simply whether we can know what the Bible says, but whether we're prepared to listen to what it says about Jesus.
+You can [read Mark's Gospel](https://www.bible.com/bible/111/MRK.1.NIV), look at the footnotes for yourself and investigate why the earliest Christians believed what they did. I think we can know what the Bible says. The harder question is whether we're prepared to listen to what it says about Jesus.
 
 For the wider historical and interpretive questions, read [Is the Bible reliable?](/blog/is-the-bible-reliable/).
 

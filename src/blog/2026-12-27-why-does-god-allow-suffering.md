@@ -3,7 +3,7 @@ title: "Why does God allow suffering and evil?"
 date: 2026-09-22
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-27"
+modifiedDate: "2027-01-01"
 seriesDay: 9
 author: dan
 label: Questions about faith
@@ -33,7 +33,7 @@ We see the consequences of that freedom every day. Oppression, abuse, dishonesty
 
 Could God intervene more often without taking away our freedom altogether? That's a fair question. Free will helps explain why moral evil is possible; it doesn't explain why every particular evil is permitted, nor does it explain an earthquake or a child's illness.
 
-## 2. We live in a good creation that is profoundly broken
+## 2. We live in a good creation that is badly broken
 
 Not all suffering is the result of someone's bad decision. The Bible describes a world that is no longer functioning as God intends. In [Romans 8:18–25](https://www.bible.com/bible/111/ROM.8.NIV), Paul pictures creation itself longing for liberation.
 
@@ -41,9 +41,9 @@ A world governed by dependable natural processes makes ordinary human life possi
 
 The important thing is that we must never assume a person's illness or loss reveals something about their spiritual character. In Luke 13:1–5 and John 9:1–3, Jesus challenges the instinct to blame the people who suffer.
 
-There is an important distinction between the broken condition of our world and the particular faith of the person experiencing pain. Sometimes faithful people pray and don't receive the healing they've asked for.
+The world is broken. That tells you nothing about the faith of the person who's hurting. Sometimes faithful people pray and don't receive the healing they've asked for.
 
-## 3. God can bring good out of what is genuinely bad
+## 3. God can bring good out of what is really bad
 
 There are some things we can only learn in a world where life is difficult. Courage involves facing fear. Compassion involves noticing someone else's pain. Perseverance involves continuing when things are hard.
 
@@ -71,7 +71,7 @@ How do we make sense of that conviction? People who don't believe in God can be 
 
 Christianity says that goodness has an objective foundation in God's character, and that human beings have dignity because they're made in his image.
 
-This doesn't make the problem of suffering disappear. But it is worth considering whether the very sense of justice which makes it difficult to believe in God also gives us a reason to take belief in him seriously. My [article on whether God exists](/blog/does-god-exist/) explores that further.
+This doesn't make the problem of suffering disappear. But the sense of justice that makes it hard to believe in God might also be a reason to take him seriously. My [article on whether God exists](/blog/does-god-exist/) explores that further.
 
 ## 6. We aren't in a position to see the whole story
 
@@ -79,7 +79,7 @@ The book of Job is unsettling precisely because Job's friends have an explanatio
 
 Sometimes we can identify reasons for suffering; sometimes we can't. If there is an eternal God who sees the whole of history, it seems entirely plausible that there are reasons we can't see. But our limited perspective is not evidence that any specific tragedy was necessary.
 
-Christians can admit that the amount and apparent pointlessness of suffering present a genuine challenge. Faith doesn't require us to pretend otherwise. A theology that leaves no room for the words of Psalm 13 has missed something essential about the Bible.
+Christians can admit that the amount and apparent pointlessness of suffering are a real challenge. You don't have to pretend otherwise to have faith. Read Psalm 13. David certainly didn't.
 
 ## 7. God doesn't stand outside our suffering
 
@@ -95,9 +95,9 @@ The cross doesn't tell me why every terrible thing happens. It tells me what God
 
 ## 8. Suffering is not the end of the story
 
-If Jesus stayed dead, Christianity would offer very little basis for its ultimate promise. But if he really rose, then there is a future beyond the worst thing that can happen to us.
+If Jesus stayed dead, we'd have very little to offer you. But if he really rose, then there is a future beyond the worst thing that can happen to us.
 
-Look at [Revelation 21:1–5](https://www.bible.com/bible/111/REV.21.NIV). God dwells with his people. Death and mourning are gone. That is the direction of the Christian story: not an escape from creation but its renewal.
+Look at [Revelation 21:1–5](https://www.bible.com/bible/111/REV.21.NIV). God dwells with his people. Death and mourning are gone. That's where the Christian story is going. God makes this world new.
 
 I don't think that future makes suffering insignificant. Quite the opposite. It means evil is an intruder, death is an enemy, and the things we love matter enough for God to restore his world.
 

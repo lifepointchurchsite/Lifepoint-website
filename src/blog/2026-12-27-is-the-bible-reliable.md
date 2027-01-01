@@ -17,31 +17,31 @@ related:
 ai: true
 ---
 
-If someone has told you to trust the Bible and stop asking questions, I can understand why you might be reluctant to give it a go. I don't believe we honour Scripture by being afraid of honest examination.
+If someone has told you to trust the Bible and stop asking questions, I can understand why you might be reluctant to give it a go. I don't think we honour the Bible by being scared of someone having a proper look at it.
 
-Christians regard the Bible as inspired by God and authoritative for faith and life. That conviction doesn't mean that we should read every book or passage in exactly the same way.
+Christians regard the Bible as inspired by God and authoritative for faith and life. That doesn't mean we read every part of it the same way.
 
 ## What kind of book is it?
 
 The Bible contains historical narratives, poetry, wisdom, letters, law and prophetic writing. When a psalmist uses imagery about mountains or trees, we shouldn't read it as a scientific report. When Luke introduces his Gospel, he says he's investigated the events and wants to write an orderly account ([Luke 1:1–4](https://www.bible.com/bible/111/LUK.1.NIV)). Different kinds of writing make different kinds of claims.
 
-There is a long history of studying biblical manuscripts, languages and historical contexts. Questions about textual transmission and interpretation are worth exploring carefully. I'd be wary of confident online claims that pretend every difficult issue is easily settled, whether they're attacking or defending the Bible.
+People have been studying the manuscripts, languages and history of the Bible for a very long time. So I'd be wary of anyone online who tells you every hard question is easily settled, whether they're attacking the Bible or defending it.
 
 ## Has the Bible been changed over time?
 
 The original physical copies of the New Testament books haven't survived. We have numerous handwritten copies, translations and quotations from early Christian writers. The copies differ in places, and there are genuine questions about the original wording of a few passages.
 
-That sounds alarming until you realise that competing copies allow scholars to compare readings. Differences in spelling, word order and occasional additions are precisely the things that textual criticism investigates. Modern Bible translations commonly mark major disputed passages, such as the longer ending of Mark.
+That sounds alarming until you realise that competing copies allow scholars to compare readings. Differences in spelling, word order and occasional additions are exactly what these scholars spend their time working through. Modern Bible translations commonly mark major disputed passages, such as the longer ending of Mark.
 
 The existence of variants doesn't mean our translations have passed through an endless chain of languages and become unrecognisable. Scholars work from early-language manuscript evidence, not a translation of a translation.
 
-We should distinguish whether we can recover what an author wrote from whether what that author claimed was true. Both matter. They are different historical questions.
+There are two questions here. Do we know what the author wrote? And was it true? Both matter, but they're not the same question.
 
 ## What about contradictions?
 
 A genuine contradiction would mean that two claims cannot both be true in the same respect. Differences in emphasis, selection of details or literary style aren't necessarily contradictions. We work through some well-known examples in [Does the Bible contradict itself?](/blog/does-the-bible-contradict-itself/)
 
-For example, two people reporting an event may choose different details to include. That does not make every difference easy to resolve, but it gives us a reason to read the whole account and examine the context before making a judgement.
+For example, two people reporting an event may choose different details to include. That doesn't make every difference easy to sort out, but it's a good reason to read the whole account before you make up your mind.
 
 Some passages remain difficult, and Christians don't always agree on their interpretation. Don't feel that you have to explain every problem immediately.
 

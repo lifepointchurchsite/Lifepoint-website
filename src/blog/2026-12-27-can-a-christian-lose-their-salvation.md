@@ -34,9 +34,9 @@ Your confidence isn't meant to rest on how impressively you are following Jesus 
 
 In [John 10:27–29](https://www.bible.com/bible/111/JHN.10.NIV), Jesus describes his followers as sheep in his care. He promises them eternal life and says that no one can snatch them out of his hand.
 
-In Romans 8:31–39, Paul lists an extraordinary range of circumstances, including hardship and death, and declares that none can separate believers from God's love in Christ.
+In Romans 8:31–39, Paul goes through just about everything he can think of, including hardship and death, and declares that none can separate believers from God's love in Christ.
 
-There are days when your grip on God might not feel particularly strong. The beautiful thing about these passages is that they direct our attention to God's grip on us.
+There are days when your grip on God might not feel particularly strong. What I love about these passages is that they're all about God's grip on you.
 
 ## 3. What about the warnings in the Bible?
 
@@ -73,7 +73,7 @@ Here are a few practical things I'd suggest if you're afraid you've lost your sa
 - Bring your questions to a mature Christian or pastor who can patiently help you work through them. If your fear is persistent or overwhelming, a qualified mental health professional can help too.
 - Keep taking the next step towards Jesus. Read his Word, receive his grace and seek the help of other Christians.
 
-Don't confuse the presence of a struggle with the absence of God's love. And don't confuse God's grace with permission to live however we want. The invitation of Jesus is a real relationship, not merely a statement about our future.
+Don't confuse the presence of a struggle with the absence of God's love. And don't confuse God's grace with permission to live however we want. Jesus wants a real relationship with you, starting now.
 
 I would love you to know the security of being loved by Jesus. If you're carrying these questions, you're welcome to [connect with us](/connect/) at Lifepoint. You don't have to work through them on your own.
 

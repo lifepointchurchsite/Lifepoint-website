@@ -3,7 +3,7 @@ title: "Can science and Christianity coexist?"
 date: 2026-10-24
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-28"
+modifiedDate: "2027-01-01"
 author: dan
 label: Questions about faith
 topic: "God, science & reason"
@@ -20,7 +20,7 @@ When I was a kid, I loved dinosaurs. My dad was a pastor, and I used to ask him 
 
 What I loved about my dad was that he didn't tell me to stop asking questions. He gave me books to read. He let me think.
 
-But when I got to the end of high school, university and my first job, I started encountering people who seemed genuinely surprised that I could be a thinking person and still believe in God. I remember a conversation with a friend at Channel Ten who couldn't understand how someone he considered reasonably intelligent could believe the Bible.
+But when I got to the end of high school, university and my first job, I started encountering people who seemed surprised that I could be a thinking person and still believe in God. I remember a conversation with a friend at Channel Ten who couldn't understand how someone he considered reasonably intelligent could believe the Bible.
 
 It felt like I was being asked to choose: science or God? Reason or faith?
 
@@ -79,7 +79,7 @@ You can explore that question in more depth in [Can Christians believe in evolut
 
 ## Science points to a Creator
 
-Here's where I think it gets really interesting. Science doesn't just coexist with Christian faith. I think there are features of the universe that make belief in a Creator remarkably reasonable.
+Here's where I think it gets really interesting. Science doesn't just coexist with Christian faith. I think there are features of the universe that make it very reasonable to believe in a Creator.
 
 Think about two things we rely on every time we do science.
 
@@ -89,13 +89,13 @@ We expect the world to behave in regular, discoverable ways. We can write mathem
 
 We can do science because the universe has order.
 
-But stop for a moment. Why should the universe be like that in the first place? Why should mathematics be so extraordinarily effective at describing the physical world?
+But stop for a moment. Why should the universe be like that in the first place? Why should maths be so good at describing the physical world?
 
 C.S. Lewis put it this way in *Miracles*:
 
 > “Men became scientific because they expected Law in Nature, and they expected Law in Nature because they believed in a Legislator.”
 
-That isn't the whole history of science, of course. People from many cultures and beliefs have contributed to scientific discovery. But Lewis's point is worth considering. If the world is the creation of a rational God, it makes sense that it has an underlying order.
+That isn't the whole history of science, of course. People from many cultures and beliefs have contributed to scientific discovery. But I think Lewis is onto something. If the world is the creation of a rational God, it makes sense that it has an underlying order.
 
 We might take it a step further. Physicists have discovered that the possibility of complex life depends on particular features of the universe, including the relative strengths of its fundamental forces. This is often called *fine-tuning*. There are competing explanations for it, including ideas about a multiverse, and the debate isn't settled.
 
@@ -103,13 +103,13 @@ But for me, the fact that we live in a universe whose order makes life possible 
 
 ### 2. Our minds can make sense of it
 
-The other remarkable thing is that we are capable of discovering that order.
+The other thing is that we're capable of discovering that order.
 
 We are creatures living on a tiny planet, yet we can reason about galaxies billions of light-years away. We can develop a theory, recognise when we're wrong and revise our understanding.
 
-Evolutionary accounts can help explain how reliable perceptions and other cognitive abilities develop and aid survival. That is compatible with an important philosophical question: why are our minds so well suited to discovering truths about the universe, even about things that have little to do with our immediate survival?
+Evolutionary accounts can help explain how reliable perceptions and other cognitive abilities develop and aid survival. But I've still got a question. Why are our minds so well suited to discovering truths about the universe, even about things that have little to do with our immediate survival?
 
-If the universe was made by a rational Creator, and we are made in his image, I find the connection between the order of nature and the capacity of our minds to comprehend it deeply compelling.
+If the universe was made by a rational Creator, and we are made in his image, it makes sense to me that our minds and the universe fit together so well.
 
 For me, God helps make sense of why science is possible in the first place.
 
@@ -121,7 +121,7 @@ None of these arguments is a laboratory experiment that establishes the truth of
 
 The question that interests me most isn't just whether something set the universe in motion. It's whether the One who made the universe knows me. Whether my life has a purpose. Whether there is any hope beyond my own short existence.
 
-That's where the Christian claim becomes astonishing. The God who made everything wants to be with us. In Jesus Christ, he stepped into our world and made himself known. And the claim that Jesus rose from the dead is one Christians invite people to investigate, rather than accept unthinkingly.
+And this is the part I love. The God who made everything wants to be with us. In Jesus Christ, he stepped into our world and made himself known. And the claim that Jesus rose from the dead is one Christians invite people to investigate, rather than accept unthinkingly.
 
 If you're curious, start with [who Jesus is](/blog/who-is-jesus/) or explore [the evidence for his resurrection](/blog/did-jesus-rise-from-the-dead/).
 

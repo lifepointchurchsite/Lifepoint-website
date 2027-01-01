@@ -18,7 +18,7 @@ related:
 
 If you could ask one question about Christianity that would change everything, I reckon this is it: did Jesus actually rise from the dead?
 
-Christianity isn't primarily a philosophy about how to live a better life. It's the announcement that something happened in history. The Apostle Paul says in [1 Corinthians 15:14–19](https://www.bible.com/bible/111/1CO.15.NIV) that if Jesus hasn't been raised, the Christian faith is pointless. That's an extraordinary thing to put on the line.
+Christianity starts with an announcement that something happened. The Apostle Paul says in [1 Corinthians 15:14–19](https://www.bible.com/bible/111/1CO.15.NIV) that if Jesus hasn't been raised, the Christian faith is pointless. That's a lot to put on the line.
 
 So how do you investigate an event that happened two thousand years ago? Here are five things I think are worth considering.
 
@@ -26,7 +26,7 @@ So how do you investigate an event that happened two thousand years ago? Here ar
 
 There is broad agreement among historians that Jesus of Nazareth was crucified under the Roman governor Pontius Pilate. The New Testament records it, and the Roman historian Tacitus refers to his execution in *Annals* 15.44. The Jewish historian Josephus also mentions Jesus, although one of his passages was altered in the course of transmission and needs to be handled carefully.
 
-Crucifixion was an execution, not an attempt to teach somebody a lesson. For the resurrection claim to be true, Jesus had to have actually died. The suggestion that he merely survived and recovered must overcome the historical evidence for his death, and explain why his followers came to believe he had defeated death itself rather than narrowly escaped it.
+Crucifixion was an execution, not an attempt to teach somebody a lesson. For the resurrection claim to be true, Jesus had to have actually died. Some people suggest he survived and recovered. But then you'd have to explain the evidence that he died, and why his friends looked at a badly injured man and decided he'd beaten death.
 
 ## 2. The resurrection claim was made very early
 
@@ -49,11 +49,11 @@ Paul's early list and the Gospel narratives are not all fully independent source
 There are several natural explanations people have proposed, and they're worth taking seriously.
 
 - **Maybe the body was removed.** That could explain an empty tomb, but by itself it doesn't explain the reported encounters with Jesus or the early proclamation that he had been raised.
-- **Maybe the disciples had experiences arising from grief.** Bereaved people can experience a powerful sense of someone's presence. That possibility deserves consideration. The historical question is how well it accounts for the range of reported experiences and the early bodily resurrection claim.
+- **Maybe the disciples had experiences arising from grief.** Bereaved people can experience a powerful sense of someone's presence. That's a fair suggestion. But does it explain so many different people saying they'd seen him, and saying so early on that he'd been raised bodily?
 - **Maybe the witnesses fabricated the story.** A sincere person can be mistaken, and suffering for a belief doesn't prove it true. But deliberate deception would need to explain why the movement maintained a message that exposed its members to opposition, and why people such as Paul, who had opposed it, came to embrace it.
 - **Maybe the story developed as a legend.** Some details could have developed as the accounts were told. But the early tradition Paul passes on means that the core resurrection belief was present very early.
 
-None of these observations is a mathematical proof of a miracle. I think the resurrection offers a coherent explanation of the evidence taken together, particularly if there is good reason to believe God exists. It's worth asking whether our conclusion is being shaped by the evidence or by a prior conviction that resurrection simply cannot happen.
+None of this is mathematical proof. But when I put it all together, especially if there's good reason to believe God exists, I think the resurrection makes the best sense of it. If you disagree, ask yourself whether the evidence got you there or whether you'd already decided it couldn't happen.
 
 ## 5. What exactly are Christians claiming?
 
@@ -67,9 +67,9 @@ That's why I find the end of Luke's Gospel so interesting. Jesus invites the dis
 
 ## Why it changes everything
 
-In my Easter message, I talked about two realities that we all experience: the extraordinary beauty of life and the pain of a world that is profoundly broken. If Jesus rose from the dead, those realities will not have equal weight forever. Death will not have the last word.
+In my Easter message, I talked about two realities that we all experience: how beautiful life is, and how much it hurts to live in a broken world. If Jesus rose from the dead, those two won't be evenly matched forever. Death doesn't get the last word.
 
-Hebrews 2:14–15 describes Jesus freeing people held in slavery by their fear of death. That's not merely good advice for coping with mortality. It's the claim that God has entered our world and defeated the thing none of us can defeat on our own.
+Hebrews 2:14–15 describes Jesus freeing people held in slavery by their fear of death. God has come into our world and beaten the thing none of us can beat on our own.
 
 I'd encourage you to read [John 20](https://www.bible.com/bible/111/JHN.20.NIV) for yourself. What would have persuaded you if you'd been there? And if the story is true, what does it mean for the way you live today?
 

@@ -18,7 +18,7 @@ related:
 
 If you're living with illness, or praying for somebody you love, this question probably isn't theoretical. Perhaps you've prayed for months or years and somebody has suggested that if you believed strongly enough, things would be different.
 
-I want to be particularly careful here. The last thing I want is for somebody carrying physical pain to be given the additional burden of believing they've caused it by not being spiritual enough.
+I want to be careful here. If you're in pain, the last thing you need is someone telling you it's your fault for not being spiritual enough.
 
 ## 1. Jesus really does care about our suffering
 
@@ -40,21 +40,21 @@ Faith matters. But turning faith into a measurement of how likely we are to get 
 
 ## 3. What about faithful people who aren't healed?
 
-The Apostle Paul is a particularly important example.
+Think about the Apostle Paul.
 
 In [2 Corinthians 12:7–10](https://www.bible.com/bible/111/2CO.12.NIV), Paul describes a painful affliction, the nature of which he doesn't tell us. He asks God three times to take it away.
 
 God could have removed it. Instead, Paul receives a different answer: Christ's grace will be sufficient, and his power will be made evident in weakness.
 
-Think about who is praying. Paul has spent his life serving Jesus, seen extraordinary answers to prayer and helped establish Christian communities. If the absence of healing were always proof of deficient faith, what would we do with Paul?
+Think about who is praying. Paul has spent his life serving Jesus, seen incredible answers to prayer and helped establish Christian communities. If the absence of healing were always proof of deficient faith, what would we do with Paul?
 
 In 2 Timothy 4:20, Paul also mentions leaving a coworker sick, and in 1 Timothy 5:23 he gives Timothy practical advice for his recurring health difficulties.
 
-The New Testament makes space both for extraordinary healing and for faithfully living with an unanswered prayer.
+The New Testament has room for people who are miraculously healed. It also has room for faithful people who are still waiting.
 
 ## 4. Why doesn't God heal everyone now?
 
-Jesus has inaugurated God's kingdom, but we haven't yet seen its complete fulfilment. Christians still experience the ageing, sickness and grief that belong to this present world.
+Jesus has started something that isn't finished yet. Christians still experience the ageing, sickness and grief that belong to this present world.
 
 Romans 8:22–25 describes creation groaning as we wait for the redemption of our bodies. Revelation 21:1–5 gives us a picture of the future when death and pain will be gone.
 

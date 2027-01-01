@@ -3,7 +3,7 @@ title: "What is church, and why do Christians go?"
 date: 2026-10-06
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-28"
+modifiedDate: "2027-01-01"
 seriesDay: 16
 author: dan
 label: Questions about faith
@@ -25,13 +25,13 @@ In the New Testament, the church is the community of people who belong to Jesus.
 
 [Acts 2:42–47](https://www.bible.com/bible/111/ACT.2.NIV) gives us a picture of the earliest Christian community. They devoted themselves to the apostles' teaching, fellowship, breaking bread and prayer. They shared what they had and spent time together.
 
-The details of how churches gather have changed over the centuries, but the need for those practices hasn't. Following Jesus is deeply personal, but it's never meant to be entirely private.
+The details of how churches gather have changed over the centuries, but the need for those practices hasn't. Following Jesus is personal, but it was never meant to be private.
 
 A Sunday gathering gives us space to remember who God is and who we are, with other people. During the week, faith continues in our homes, workplaces, neighbourhoods and relationships.
 
 ## The difference between attending and belonging
 
-A lot of our lives are organised around consuming experiences: choose the service that suits us, rate it, and replace it when a better option arrives. You can approach church that way too, but you'll miss a significant part of what Jesus intended.
+A lot of our lives are organised around consuming experiences: choose the service that suits us, rate it, and replace it when a better option arrives. You can approach church that way too, but you'll miss a lot of what Jesus had in mind.
 
 ## What did the first Christians actually do?
 
@@ -45,9 +45,9 @@ Here’s a question I find challenging. If I was in trouble financially, who in 
 
 That’s part of the answer to [whether you can follow Jesus on your own](/blog/can-i-be-a-christian-without-going-to-church/).
 
-Paul describes the church as a body in 1 Corinthians 12. A body needs all its members, including those who aren't prominent. The picture challenges both spectatorship and celebrity. A church isn't primarily a stage or a platform; it's people learning to serve Jesus and one another.
+Paul describes the church as a body in 1 Corinthians 12. A body needs all its members, including those who aren't prominent. There's no room in that picture for spectators, and there's no room for celebrities either. We're all learning to serve Jesus and one another.
 
-We aren't suggesting churches always live up to that calling. They don't. But the ideal is still worth pursuing. In an increasingly isolated culture, the invitation to belong to a community where you're known and where your contribution matters is genuinely countercultural.
+Churches don't always live up to that. But a lot of people are lonely, and a place where you're known and where you've got something to give is still worth working for.
 
 ## What if church hasn't been a good experience?
 
@@ -59,7 +59,7 @@ At Lifepoint, we want to be an inviting family, a house of prayer and a light to
 
 If you live around Rothwell or the surrounding suburbs, [join us on a Sunday](/sundays/rothwell/). You might also like our guide to [visiting church for the first time](/blog/what-to-expect-at-church/).
 
-If you're looking to find that kind of community, [how to find a church near you in Moreton Bay](/blog/how-to-find-a-church-near-me/) offers a starting point. At Lifepoint, [small groups](/small-groups/) and [the next steps pathway](/next-steps/) help Sunday connections grow into genuine relationships.
+If you're looking to find that kind of community, [how to find a church near you in Moreton Bay](/blog/how-to-find-a-church-near-me/) offers a starting point. At Lifepoint, [small groups](/small-groups/) and [the next steps pathway](/next-steps/) are good ways to turn a Sunday hello into a friendship.
 
 Dan
 

@@ -20,9 +20,9 @@ Yes, there are Christians who accept biological evolution and Christians who und
 
 ## What does Genesis tell us?
 
-Read [Genesis 1](https://www.bible.com/bible/111/GEN.1.NIV) carefully. Notice the repeated patterns, the order and goodness of creation, and the extraordinary declaration that human beings are made in God's image. In a world where people could worship the sun or treat ordinary humans as disposable, that was a radical claim.
+Read [Genesis 1](https://www.bible.com/bible/111/GEN.1.NIV) carefully. Notice the repeated patterns, the order and goodness of creation, and the announcement that human beings are made in God's image. In a world where people could worship the sun or treat ordinary humans as disposable, that was a radical claim.
 
-Christians disagree about genre and chronology. Some read the creation days as a chronological account of recent creation. Others understand them as a literary framework or a more extended unfolding. These views should be considered on their merits rather than caricatured.
+Christians disagree about genre and chronology. Some read the creation days as a chronological account of recent creation. Others understand them as a literary framework or a more extended unfolding. There are thoughtful people who hold each of those views, so let's not make fun of any of them.
 
 ## What does evolution explain?
 

@@ -26,15 +26,15 @@ I think the Bible has a much bigger view of our work than we sometimes realise.
 
 ## 1. Work was God's idea before anything went wrong
 
-The first thing we see God doing in Genesis is creating. He makes a world full of extraordinary potential, brings human beings into it and gives them responsibility for it.
+The first thing we see God doing in Genesis is creating. He makes a world full of potential, brings human beings into it and gives them responsibility for it.
 
 In [Genesis 2:15](https://www.bible.com/bible/111/GEN.2.NIV), before humanity's rebellion, God places the human in the garden to work it and take care of it. Work is not the curse. The frustration, exploitation and difficulty associated with it enter the story later.
 
 Psalm 8 captures something wonderful about our identity. In the vastness of the universe, we seem incredibly small. Yet God has given human beings dignity and responsibility over the works of his hands.
 
-We are both dust and people entrusted with something extraordinary.
+We're dust, and God has trusted us with his world.
 
-That means there is dignity in work that cultivates creation, serves others and contributes to human flourishing. You don't need to be a paid pastor to do something significant for God.
+That means there is dignity in work that cultivates creation, serves others and contributes to human flourishing. You don't need to be a paid pastor to do something that matters to God.
 
 ## 2. The work you do is an opportunity to love your neighbour
 
@@ -42,9 +42,9 @@ Imagine a community where nobody repaired the roads, cleaned the hospitals, deli
 
 The ordinary work done by people around us is one of the ways we experience God's provision. And our work can be one of the ways we express love for our neighbours.
 
-If you're a tradesperson, it might look like charging fairly and doing a job well even when nobody will see what's behind the wall. If you're a manager, it might mean treating someone fairly when doing so is inconvenient. If you look after children or an elderly family member, the work that takes place quietly at home has tremendous value.
+If you're a tradesperson, it might look like charging fairly and doing a job well even when nobody will see what's behind the wall. If you're a manager, it might mean treating someone fairly when doing so is inconvenient. If you look after children or an elderly family member, the work that takes place quietly at home matters just as much.
 
-The significance of work doesn't depend on whether it comes with a salary or an impressive title.
+It doesn't need a salary or an impressive title to count.
 
 ## 3. Work matters, but it isn't your identity
 
@@ -75,7 +75,7 @@ In Genesis, God's work of creation is followed by rest. In the Ten Commandments,
 
 We are not machines. God doesn't require us to be constantly productive to prove our usefulness.
 
-Healthy rest acknowledges that we are not the ones holding the universe together. It makes space for relationships, joy, worship and the things that cannot be measured on a spreadsheet.
+When I rest, I'm admitting that I'm not the one holding the universe together. Rest makes space for relationships, joy, worship and the things that cannot be measured on a spreadsheet.
 
 Sometimes the most faithful thing you can do is finish work, go home and be present with the people God has given you.
 
@@ -85,7 +85,7 @@ Before you start work, take a moment to pray. 'God, thank you for the people you
 
 Then choose one practical thing you can do differently.
 
-Your life with God doesn't pause when you leave church. It carries into the workshop, the office, the classroom and the kitchen. Ordinary work can be an extraordinary expression of love for God and others.
+Your life with God doesn't pause when you leave church. It carries into the workshop, the office, the classroom and the kitchen. You can love God and love people in every one of those places.
 
 Dan
 

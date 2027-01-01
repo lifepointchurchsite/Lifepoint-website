@@ -22,7 +22,7 @@ It's not a question we should brush aside. The transatlantic slave trade was a h
 
 That ought to disturb us.
 
-But I think there is a significant difference between recognising that the Bible speaks into a world where slavery existed and claiming that the Bible presents slavery as something good. In fact, when we follow the story of the Bible from beginning to end, I think we discover something remarkably revolutionary: every human being has equal dignity, power is given to serve rather than exploit others, and the person you once regarded as your slave is your brother.
+But the Bible speaking into a world full of slavery is one thing. The Bible telling us slavery is good is another. And when I follow the story from beginning to end, I find something revolutionary: every human being has equal dignity, power is given to serve rather than exploit others, and the person you once regarded as your slave is your brother.
 
 To see why, we need to start a long way back.
 
@@ -104,7 +104,7 @@ Jesus doesn't give an explicit command abolishing slavery in the Gospels. But ta
 
 This is where the New Testament becomes particularly interesting.
 
-In the ancient Roman household, the male head of the household held considerable authority over his wife, children and slaves. Into that world, the Apostle Paul writes this extraordinary instruction:
+In the ancient Roman household, the male head of the household held considerable authority over his wife, children and slaves. Into that world, the Apostle Paul writes this:
 
 > Submit to one another out of reverence for Christ.  
 > Ephesians 5:21 (NIV)
@@ -119,7 +119,7 @@ But Paul also tells masters to treat those they enslave in the same manner, to s
 
 Colossians 4:1 similarly instructs masters to treat their slaves with justice and fairness because they too answer to a Master.
 
-The slave owner is not the ultimate authority. In the eyes of God, the owner and the enslaved person stand on the same ground. The command to submit to one another and the call to treat others as equals fundamentally challenge the assumption that one person exists for another's benefit.
+The slave owner is not the ultimate authority. In the eyes of God, the owner and the enslaved person stand on the same ground. The command to submit to one another and the call to treat others as equals cut right across the idea that one person exists for another's benefit.
 
 And in 1 Corinthians 7:21–23, Paul encourages enslaved believers to take their freedom if they can obtain it, reminding Christians that they belong to Christ. In 1 Timothy 1:8–11, slave traders are listed alongside other serious wrongdoers.
 
@@ -127,7 +127,7 @@ None of these verses constitute a formal abolition law. But neither do they pres
 
 ## 7. The slave is your brother
 
-Perhaps the most remarkable example of the gospel's effect on slavery is found in a little letter in the New Testament called [Philemon](https://www.bible.com/bible/111/PHM.1.NIV). It's only one chapter long.
+My favourite example of what the gospel does to slavery is in a little letter in the New Testament called [Philemon](https://www.bible.com/bible/111/PHM.1.NIV). It's only one chapter long.
 
 Philemon is a Christian man associated with a church that meets in his home. Onesimus, an enslaved man connected to his household, has become a Christian through his encounter with Paul.
 
@@ -140,7 +140,7 @@ Paul goes further in verse 17: Philemon is to welcome Onesimus as he would welco
 
 Imagine what that would have meant in a Roman household. Here is a man with legal power over another human being, and an apostle is asking him to receive the person he enslaves as family, with the same welcome he would give one of the church's leaders.
 
-Paul doesn't explicitly tell us whether Philemon formally freed Onesimus. We can't claim to know the outcome. But the relational revolution Paul is proposing is unmistakable.
+Paul doesn't explicitly tell us whether Philemon formally freed Onesimus. We can't claim to know the outcome. But you can't miss what Paul is asking for.
 
 In Galatians 3:28, Paul teaches that ethnic background, social status and sex do not determine a person's standing in Christ. In 1 Corinthians 12:13, he describes slaves and free people as belonging to the same body of believers through the same Spirit.
 
@@ -160,11 +160,11 @@ The early church didn't command an empire or have a parliament through which it 
 
 Christianity didn't immediately end slavery. In fact, many Christians resisted the implications of their own faith for centuries. Yet the convictions that every person bears God's image and that those who follow Jesus are brothers and sisters provide powerful reasons for challenging the institution itself.
 
-It's a trajectory, not a claim that every biblical regulation was abolitionist. The ethical direction becomes clearer as we see these convictions expressed in Jesus and his kingdom.
+I'm not claiming every law in the Bible was against slavery. I'm saying the story is heading somewhere, and when you get to Jesus you can see where.
 
 ## 9. William Wilberforce and the Christian fight to abolish slavery
 
-That brings us to William Wilberforce, a British politician who became a committed evangelical Christian in the 1780s. His faith profoundly shaped his approach to public life and his opposition to the slave trade.
+That brings us to William Wilberforce, a British politician who became a committed evangelical Christian in the 1780s. His faith shaped everything he did in public life, including his fight against the slave trade.
 
 Wilberforce became the leading parliamentary voice in the British campaign against the trade. He faced immense opposition, including from people whose wealth depended on enslaved labour. Alongside a much larger abolitionist movement, he spent years pressing the issue in Parliament.
 
@@ -178,15 +178,15 @@ Nor should Christians conveniently forget those who went in the opposite directi
 
 But Wilberforce and his fellow Christian abolitionists didn't have to abandon their faith to fight this injustice. They drew on it. They recognised that the logic of the gospel calls us to defend the dignity and freedom of our neighbour, particularly when doing so comes at a cost to ourselves.
 
-## 10. Where does the Bible ultimately take us?
+## 10. Where does the Bible take us in the end?
 
 The final book of the Bible gives us a picture of God's future. Revelation 7:9–10 describes people from every nation and language worshipping together before the throne of God. Revelation 18:11–13 pictures the collapse of a corrupt and exploitative empire whose commerce even includes trafficking in human beings.
 
 The Bible begins with every person bearing God's image and ends with a renewed world where people from every nation belong before God's throne. At its centre is a Saviour who lays down his life for others rather than exploiting them.
 
-That's why I don't believe the Bible promotes slavery as a moral good. It contains genuinely difficult laws that permitted slavery in the ancient world, and the New Testament does not give us an immediate political programme of abolition. Those are things we have to honestly reckon with.
+That's why I don't believe the Bible promotes slavery as a moral good. It contains some very difficult laws that permitted slavery in the ancient world, and the New Testament does not give us an immediate political programme of abolition. Those are things we have to honestly reckon with.
 
-But the revolutionary vision of justice and human dignity running through the Bible challenges the very foundations of slavery. The person you regard as less than yourself bears the image of the same Creator. The person you might have regarded as your servant is your brother or sister. And the Lord you follow gave himself for others.
+But the revolutionary vision of justice and human dignity running through the Bible pulls the ground out from under slavery. The person you regard as less than yourself bears the image of the same Creator. The person you might have regarded as your servant is your brother or sister. And the Lord you follow gave himself for others.
 
 The question for Christians today isn't just whether we would have opposed slavery two hundred years ago. It's whether we are willing to confront the exploitation of people in our own world, including forced labour and human trafficking, and whether we see every human being as someone made in the image of God.
 

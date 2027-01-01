@@ -16,13 +16,13 @@ related:
   - /blog/why-does-god-allow-suffering/
 ---
 
-If you've read about Jesus healing the sick, welcoming outsiders and telling us to love our enemies, you might find it deeply jarring to turn back to parts of the Old Testament. What are we supposed to make of the conquest of Canaan, the destruction of Jericho, or God's judgement in the story of Noah?
+If you've read about Jesus healing the sick, welcoming outsiders and telling us to love our enemies, it can be a shock to turn back to parts of the Old Testament. What are we supposed to make of the conquest of Canaan, the destruction of Jericho, or God's judgement in the story of Noah?
 
-These are not imaginary problems created by people looking for reasons to reject Christianity. They are difficult passages in our own Bible. Christians should be prepared to wrestle with them.
+Nobody made these problems up to make Christians look bad. They're hard passages, they're in our own Bible and we should be prepared to wrestle with them.
 
 ## 1. Is the Bible describing something or approving it?
 
-A significant part of the Old Testament is a brutally honest account of the world as it is. Read the book of Judges and you'll discover people exploiting one another, seeking revenge and doing terrible things. The book portrays a society in moral collapse. It's certainly not suggesting we imitate everything its characters do.
+A lot of the Old Testament is a brutally honest account of the world as it is. Read the book of Judges and you'll discover people exploiting one another, seeking revenge and doing terrible things. The book portrays a society in moral collapse. It's certainly not suggesting we imitate everything its characters do.
 
 The Bible is unusual in its willingness to expose the failures of its own people. David, one of Israel's greatest kings, uses his power to take another man's wife and arrange his death. In 2 Samuel 12, the prophet Nathan confronts him.
 
@@ -60,7 +60,7 @@ The Bible describes God as the giver of life and the Judge of the whole earth. U
 
 But this distinction isn't a claim that suffering is evidence of personal guilt. Jesus rejects that conclusion in Luke 13:1–5 and John 9:1–3. Nor does God's authority give us the right to declare ourselves his agents of judgement.
 
-The flood in Genesis, for instance, is presented as God's response to a world filled with violence and corruption. Even there, the story moves towards preservation and a covenant promise rather than delight in destruction. We can understand the theological claim while still acknowledging how confronting the judgement is.
+The flood in Genesis, for instance, is presented as God's response to a world filled with violence and corruption. Even there, the story moves towards preservation and a covenant promise rather than delight in destruction. You can understand what the story is saying and still find it confronting. I do.
 
 ## 5. The story leads us to Jesus
 
@@ -76,11 +76,11 @@ The early church is not a nation called to conquer territory. Its mission is to 
 
 I do not think a faithful reading of the Bible requires us to switch off our moral concerns. We can recognise the limits of our historical knowledge and our understanding of God's purposes.
 
-Abraham himself asks whether the Judge of all the earth will do right (Genesis 18:25). The prophets complain to God about injustice, and the Psalms contain deeply honest questions about suffering. There is biblical permission to wrestle.
+Abraham himself asks whether the Judge of all the earth will do right (Genesis 18:25). The prophets complain to God about injustice, and the Psalms are full of honest questions about suffering. The Bible gives you permission to wrestle.
 
 We should resist the temptation to give a quick explanation that makes the pain of others disappear. I'd encourage you to read the difficult passages alongside the broader biblical story and the life of Jesus, and to read more than one careful perspective on them.
 
-The Christian conviction I ultimately come back to is that the God who judges the world is the God who gave himself for it. That's where I begin to learn to trust him, even when I don't understand everything he has done.
+What I keep coming back to is that the God who judges the world is the God who gave himself for it. That's where I begin to learn to trust him, even when I don't understand everything he has done.
 
 If you're exploring how the Bible speaks about justice, you might also like to read [Does the Bible promote slavery?](/blog/does-the-bible-promote-slavery/) or bring your questions along to [Alpha](/alpha/).
 

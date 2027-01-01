@@ -30,7 +30,7 @@ Ancient history involves making the best possible judgement from surviving writi
 
 We need to apply those same questions to Jesus, neither giving the Christian sources an automatic pass nor dismissing them simply because they are religious.
 
-## 2. Paul's letters were written remarkably early
+## 2. Paul's letters were written very early
 
 The earliest surviving Christian writings include letters by Paul, written from around the middle of the first century. In Galatians 1:18–19, Paul says he spent time with Peter and met James, whom he identifies as the Lord's brother.
 
@@ -60,13 +60,13 @@ These writers were not Christian apologists. Their references are brief and were
 
 Let's be clear. Showing that Jesus existed doesn't prove he was God. Showing that he was crucified doesn't prove he rose from the dead. Those are further questions requiring their own examination.
 
-But the claim that Jesus was invented from nothing has to explain Paul's connections with people known to Jesus, the early Christian writings and the external historical references. The existence of a Jewish teacher named Jesus who was executed under Pontius Pilate makes considerably more sense of that material.
+But the claim that Jesus was invented from nothing has to explain Paul's connections with people known to Jesus, the early Christian writings and the external historical references. The existence of a Jewish teacher named Jesus who was executed under Pontius Pilate makes a lot more sense of all that.
 
 ## The more important question
 
-Having established that Jesus was a real person, I think the fascinating question is who he actually was.
+So Jesus was a real person. Who was he?
 
-One thing that has always struck me in reading the Gospels is that Jesus doesn't fit the way we expect a religious leader to behave. He eats with people religious leaders avoid, challenges those who hold power and makes extraordinary claims about his relationship with God. He even invites us to entrust our lives to him.
+One thing that has always struck me in reading the Gospels is that Jesus doesn't fit the way we expect a religious leader to behave. He eats with people religious leaders avoid, challenges those who hold power and makes enormous claims about his relationship with God. He even invites us to entrust our lives to him.
 
 You don't need to decide what you think of Christianity based on what you've heard about Christians. Read one of the accounts of Jesus for yourself, beginning with [Mark on the Bible App](https://www.bible.com/bible/111/MRK.1.NIV). And then investigate the claim on which the whole Christian story stands or falls: [did Jesus rise from the dead?](/blog/did-jesus-rise-from-the-dead/).
 

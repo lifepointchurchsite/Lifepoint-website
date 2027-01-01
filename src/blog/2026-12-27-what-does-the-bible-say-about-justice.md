@@ -3,7 +3,7 @@ title: "What does the Bible say about justice?"
 date: 2026-11-07
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-28"
+modifiedDate: "2027-01-01"
 author: dan
 label: Questions about faith
 topic: "Life, ethics & culture"
@@ -38,17 +38,17 @@ But why do people matter? Not just to me, or to you, or to the majority of Austr
 
 Biological evolution can help explain how cooperation and empathy developed. Social customs and laws can help us understand why we adopt particular behaviours. But an account of how our moral intuitions arose is not, by itself, an account of why we *ought* to act on them.
 
-Some philosophers who don't believe in God argue that moral truths are objectively real. Others think morality is grounded in human flourishing or depends on the values of particular communities. These are serious views, and they're worth engaging with.
+Some philosophers who don't believe in God argue that moral truths are objectively real. Others think morality is grounded in human flourishing or depends on the values of particular communities. These are serious views held by thoughtful people.
 
 My question is which explanation makes the most sense of what we actually believe about human dignity.
 
-If justice is merely a matter of cultural preference, how can I say a culture that approves of exploitation is objectively wrong? I might dislike it, but the people benefiting from it might feel quite differently.
+If justice is only a matter of what a culture prefers, how can I say a culture that approves of exploitation is objectively wrong? I might dislike it, but the people benefiting from it might feel quite differently.
 
 C.S. Lewis makes a similar point in *Mere Christianity*: if we can say one society's morality is genuinely better than another's, we seem to be measuring both against a standard beyond either society.
 
 ## Every person bears God's image
 
-The very first chapter of the Bible offers a remarkable explanation for why people matter. [Genesis 1:26–27](https://www.bible.com/bible/111/GEN.1.26-27.NIV) says that human beings are made in the image of God.
+The very first chapter of the Bible tells us why people matter. [Genesis 1:26–27](https://www.bible.com/bible/111/GEN.1.26-27.NIV) says that human beings are made in the image of God.
 
 It doesn't matter whether someone is rich or poor, strong or vulnerable, someone we agree with or someone we don't. Their value doesn't come from their usefulness to us. It comes from the God who made them.
 
@@ -56,7 +56,7 @@ That means racism isn't wrong just because our culture has decided it is wrong. 
 
 That's why the Bible is so uncompromising about protecting those who are easily overlooked. In [Isaiah 58](https://www.bible.com/bible/111/ISA.58.NIV), God challenges people who maintain religious practices while ignoring the injustice around them.
 
-For me, the Christian understanding of human worth provides an extraordinarily compelling foundation for justice.
+For me, that's the best foundation for justice I've come across.
 
 But it's not the whole story.
 
@@ -82,7 +82,7 @@ Martin Luther King Jr understood this in his struggle against racial injustice. 
 
 ## The cross: where justice and love meet
 
-The most remarkable expression of these two convictions is the cross of Jesus.
+You see both of those most clearly at the cross of Jesus.
 
 If God simply ignored the evil in the world, he wouldn't be good. If he dealt with it without mercy, well, none of us would stand.
 
@@ -92,7 +92,7 @@ Jesus doesn't stand at a safe distance, ordering other people to pay the cost. H
 
 It means I can stand against injustice without believing I'm better than the person I'm confronting. I can speak the truth without hatred. I can recognise my own need for mercy while working to protect someone else.
 
-And it gives me hope that the pursuit of justice isn't ultimately dependent on my ability to put everything right. God will have the final word.
+And it gives me hope that justice doesn't depend on my ability to put everything right. God will have the final word.
 
 ## What does love require of you today?
 

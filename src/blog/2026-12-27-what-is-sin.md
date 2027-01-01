@@ -3,7 +3,7 @@ title: "What is sin in the Bible?"
 date: 2026-09-14
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-27"
+modifiedDate: "2027-01-01"
 seriesDay: 5
 author: dan
 label: Questions about faith
@@ -23,7 +23,7 @@ We have plenty of words for what's wrong with the world: greed, exploitation, in
 
 Imagine sitting in a doctor's office and being given a description of your symptoms without ever being told what the underlying illness is. You might be spared an uncomfortable conversation, but you haven't been given what you need to understand the treatment.
 
-That's why I think it's worth recovering the word sin. Naming the problem honestly isn't unloving, especially when there's good news about the solution.
+That's why I still use the word sin. It's kind to tell someone what's wrong, especially when there's good news about the cure.
 
 ## What is sin? Loving in the wrong order
 
@@ -114,7 +114,7 @@ Think about one of those patterns above. Where do you notice yourself reaching f
 
 Repentance means honestly acknowledging where we've gone wrong, turning towards God and making things right with people where we can. It's not the same as deciding that we're beyond love.
 
-The good news isn't just that Jesus forgives us. It's that God wants to be with us and transform us.
+Jesus forgives us. And then God wants to be with us and change us.
 
 If you'd like to understand more, read [what the gospel means](/blog/what-is-the-gospel/) or [how to become a Christian](/blog/how-to-become-a-christian/). You're also welcome to explore your questions at [Alpha](/alpha/) or ask someone to [pray with you](/prayer/).
 

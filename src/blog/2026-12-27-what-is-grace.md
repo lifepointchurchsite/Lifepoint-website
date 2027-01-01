@@ -22,7 +22,7 @@ It's hardly surprising that when people start thinking about God, they assume he
 
 How do I become good enough? What do I have to do to make sure I'm in?
 
-Grace is the extraordinary interruption to that way of thinking. Here are five things I think are worth understanding.
+Grace turns all of that upside down. Here are five things that have helped me understand it.
 
 ## 1. Grace is a gift, not a reward
 
@@ -30,7 +30,7 @@ The Bible teaches that our relationship with God has been broken by sin, and tha
 
 In [Ephesians 2:8–10](https://www.bible.com/bible/111/EPH.2.NIV), Paul explains that we're saved by grace through faith. Salvation is God's gift, not something we can earn and boast about.
 
-Notice the order. Paul then talks about the good works God has prepared for us to do. Good works are the result of grace rather than its purchase price.
+Notice the order. Paul then talks about the good works God has prepared for us to do. The good works come after the grace. They don't pay for it.
 
 We don't love our neighbours, give generously or serve God in the hope that he will eventually consider us worthy of his love. We do those things because he has loved us first.
 
@@ -66,7 +66,7 @@ In Luke 15, Jesus tells a story of two sons. The younger takes his inheritance a
 
 Both brothers have missed something about their father. One wants freedom from him; the other wants the benefits he believes he's earned. Both need to rediscover the father's love.
 
-This is a particularly important story for those of us who have been around church for a while. We can start to treat prayer, Bible reading and service as evidence of our superiority rather than opportunities to enjoy the God who loves us.
+Those of us who've been around church for a while need this story. We can start using our prayer, Bible reading and serving as proof that we're better than other people.
 
 Nobody is owed a place at God's table because they've been a Christian longer than somebody else. We're all recipients of grace.
 
@@ -80,7 +80,7 @@ Think about the way Jesus restored Peter after Peter denied him. Jesus doesn't d
 
 Grace creates a place where people with a past can have a future. It frees us to be honest about our wrongdoing, make amends where we can and become the people God created us to be.
 
-In Titus 2:11–14, Paul describes grace as something that teaches us to live differently. It's not permission to continue harming others. It's God's invitation to a new life.
+In Titus 2:11–14, Paul describes grace as something that teaches us to live differently. It never gives us permission to keep hurting people.
 
 ## What does it mean for you?
 

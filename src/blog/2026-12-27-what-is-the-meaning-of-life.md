@@ -3,7 +3,7 @@ title: "What is the meaning of life? A Christian perspective"
 date: 2026-09-08
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-28"
+modifiedDate: "2027-01-01"
 seriesDay: 2
 author: dan
 label: Questions about faith
@@ -19,25 +19,25 @@ ai: true
 
 It's possible to have a perfectly respectable life and still wonder what it's all for. You work hard, pay the bills, try to raise decent kids, finally get a little time off, and then on Monday it all starts again. Is that it?
 
-From a Christian perspective, our purpose begins not with what we achieve, but with the God who made us. We're made in his image (Genesis 1:26–27), which means every human life has value before we do anything impressive.
+Christians believe our purpose starts with the God who made us, before we've achieved anything. We're made in his image (Genesis 1:26–27), which means every human life has value before we do anything impressive.
 
 ## Purpose isn't the same as a career
 
 I reckon we sometimes put enormous pressure on ourselves to discover one grand thing we're supposed to do. If we could just find the right job, relationship or passion, perhaps we'd finally feel that our life mattered.
 
-Jesus offers something more enduring. In [Matthew 22:34–40](https://www.bible.com/bible/111/MAT.22.NIV), he sums up the law and prophets in loving God and loving our neighbour. This doesn't make ordinary work, relationships and creativity unimportant. It gives them a new centre.
+Jesus gives us something that lasts longer than a job. In [Matthew 22:34–40](https://www.bible.com/bible/111/MAT.22.NIV), he sums up the law and prophets in loving God and loving our neighbour. This doesn't make ordinary work, relationships and creativity unimportant. It gives them a new centre.
 
 A teacher, a parent, a retiree, a tradie and someone unable to work can all live a meaningful life of love. Your worth isn't measured by productivity.
 
 ## The limits of a life built around yourself
 
-We've never had more ways to reinvent ourselves. We can change careers, curate our online identity, move cities, optimise our routines. Yet there's a strange pressure in being told that you alone are responsible for finding something sufficiently meaningful to justify your existence.
+We've never had more ways to reinvent ourselves. We can change careers, curate our online identity, move cities, optimise our routines. But it's a lot of pressure, being told it's up to you to come up with a good enough reason to be here.
 
 What happens when your body no longer lets you do what you love? When the career you worked so hard for disappears? When your kids leave home? A purpose tied entirely to circumstances will always be fragile.
 
 In [Ecclesiastes 2–3](https://www.bible.com/bible/111/ECC.2.NIV), the biblical writer tests pleasure, achievement and wisdom, and discovers that none can bear the weight of ultimate meaning. He doesn't conclude that work or pleasure is worthless. Rather, ordinary things become gifts when they're received in relationship with their Creator. Jesus takes that further in Matthew 22:37–40: love God and love your neighbour.
 
-Augustine gave this restlessness a name: “our hearts are restless until they rest in You.” That observation is as relevant in the age of the smartphone as it was in his own time.
+Augustine gave this restlessness a name: “our hearts are restless until they rest in You.” He wrote that about sixteen hundred years ago. He'd never seen a phone.
 
 Imagine measuring a year not by how impressive your life looked, but by how deeply you loved, how faithfully you served and how much of yourself you entrusted to God. That's a different kind of freedom.
 
@@ -49,11 +49,11 @@ We all live in light of some account of what the world is and what a good life l
 
 Neither view means that someone who doesn't share it can't care for their family or lead a generous life. The deeper question is whether the commitments we treasure have a significance beyond the value we assign to them.
 
-Rather than looking for isolated answers, it's worth asking which account of reality best makes sense of our longing for meaning, justice, identity and hope.
+So which of those makes the most sense of how much we long for meaning, justice and hope?
 
 ## What if purpose is a relationship?
 
-Jesus describes eternal life as knowing God in John 17:3. Christianity isn't simply a collection of values which give you direction. It's an invitation to know the one who created you, and to become the kind of person who reflects his love in the world.
+Jesus describes eternal life as knowing God in John 17:3. You get to know the one who made you. And as you do, you start to love people the way he does.
 
 Start small. Ask where you could love someone well today. Take ten minutes to read a Gospel and consider what Jesus says about life. Notice the difference between being busy and being present.
 

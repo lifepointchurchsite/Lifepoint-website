@@ -40,9 +40,9 @@ In John 14, Jesus speaks of the Father sending another advocate to be with his f
 
 ## 3. Each is fully God
 
-The opening of John's Gospel is particularly significant. In John 1:1–18, the Word is with God and is God, and the Word becomes flesh. The passage is describing Jesus.
+Have a look at how John's Gospel opens. In John 1:1–18, the Word is with God and is God, and the Word becomes flesh. The passage is describing Jesus.
 
-He isn't presented merely as a good teacher commissioned to speak on behalf of God. In Colossians 2:9, Paul teaches that the fullness of deity dwells bodily in Christ.
+That's a lot more than a good teacher speaking on God's behalf. In Colossians 2:9, Paul teaches that the fullness of deity dwells bodily in Christ.
 
 The Spirit also isn't a created force or a kind of divine electricity. In Acts 5:3–4, Peter describes lying to the Holy Spirit as lying to God.
 
@@ -56,7 +56,7 @@ The word Trinity doesn't appear in the Bible. The language developed as Christia
 
 In the fourth century, the Council of Nicaea (325 AD) addressed major disagreements about whether the Son was fully divine or a created, lesser being. Later discussion, including the Council of Constantinople in 381, helped clarify the teaching about the Spirit.
 
-The councils didn't invent the biblical claims. Long before them, the earliest Christian writings already connect the Father, Son and Spirit and understand Jesus in extraordinary ways. Think of Paul's blessing in 2 Corinthians 13:14, or Jesus' instruction to baptise in the name of the Father, Son and Holy Spirit in Matthew 28:19.
+The councils didn't invent the biblical claims. Long before them, the earliest Christian writings already connect the Father, Son and Spirit and say things about Jesus you'd only say about God. Think of Paul's blessing in 2 Corinthians 13:14, or Jesus' instruction to baptise in the name of the Father, Son and Holy Spirit in Matthew 28:19.
 
 The doctrine is an attempt to hold together all that the Scriptures teach rather than choosing the parts we find easiest.
 
@@ -74,7 +74,7 @@ I don't expect to fully comprehend the Creator of the universe. But there's a di
 
 Think about what it means that God is eternally Father, Son and Spirit. God didn't need to create us because he was lonely or because there was nobody else to love. Love already existed within the life of God.
 
-The Christian faith is the astonishing claim that we have been invited into relationship with this God. The Father sends the Son. The Son gives himself to bring us home. Through the Holy Spirit, God comes to live in his people.
+And we've been invited into that love. The Father sends the Son. The Son gives himself to bring us home. Through the Holy Spirit, God comes to live in his people.
 
 Ephesians 2:18 brings it together: through Jesus, we have access to the Father by the Spirit.
 

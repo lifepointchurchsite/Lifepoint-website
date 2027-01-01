@@ -3,7 +3,7 @@ title: "How do I pray if I've never prayed before?"
 date: 2026-09-28
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-28"
+modifiedDate: "2027-01-01"
 seriesDay: 12
 author: dan
 label: Questions about faith
@@ -47,7 +47,7 @@ We live in a world designed to make silence feel uncomfortable. A free minute be
 
 C.S. Lewis describes a turning point: “To believe and to pray were the beginning of extroversion.” He was learning to look beyond himself rather than living entirely inside his own thoughts.
 
-In the Lord's Prayer, Jesus begins with God's name and kingdom before moving to bread, forgiveness and protection (Matthew 6:9–13). That order is helpful. Prayer gradually reorients us around God rather than simply recruiting him to help with our own plans.
+In the Lord's Prayer, Jesus begins with God's name and kingdom before moving to bread, forgiveness and protection (Matthew 6:9–13). That order is helpful. If I start with God's name and God's kingdom, I'm less likely to treat him as a helper for my own plans.
 
 Perhaps begin with a few minutes each morning. Put your phone away. Thank God for something specific. Tell him something you're struggling with. Pray for someone else by name. Read a few verses from a Gospel and sit quietly with them. There's no need to manufacture a particular emotion or fill every second with words. The Father knows what you need.
 

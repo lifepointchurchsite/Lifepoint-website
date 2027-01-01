@@ -3,7 +3,7 @@ title: "What is the Bible all about? From the garden to the city"
 date: 2026-10-16
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-27"
+modifiedDate: "2027-01-01"
 seriesDay: 21
 author: dan
 label: Questions about faith
@@ -19,15 +19,15 @@ ai: true
 
 If someone asked you what the Bible is all about, what would you say?
 
-Maybe you'd say it's a book of instructions on how to live, or the story of how we can go to heaven when we die. There are certainly instructions in the Bible, and it has a great deal to say about life after death. But neither quite captures the breathtaking story that begins on its first page and ends on its last.
+Maybe you'd say it's a book of instructions on how to live, or the story of how we can go to heaven when we die. There are certainly instructions in the Bible, and it has a great deal to say about life after death. But there's a bigger story running from the first page to the last.
 
-The Bible tells the story of a God who creates a world he loves, desires to dwell with the people he made, and goes to extraordinary lengths to restore what has been broken. Follow the theme of the garden and the temple through Scripture and you begin to see just how coherent that story is.
+The Bible tells the story of a God who creates a world he loves, desires to dwell with the people he made, and goes to enormous lengths to restore what has been broken. Follow the garden and the temple through the Bible and you start to see how well it all hangs together.
 
 ## 1. A garden: God with humanity
 
 In [Genesis 1–2](https://www.bible.com/bible/111/GEN.2.NIV), God creates a good world and makes human beings in his image. They are given the responsibility of cultivating and caring for creation. Eden is a place of beauty, abundance and communion with their Creator.
 
-Genesis doesn't explicitly call Eden a temple. But the parallels with the later tabernacle are striking: the divine presence, the tree imagery, the cherubim, and the human vocation to serve and guard.
+Genesis doesn't explicitly call Eden a temple. But it has a lot in common with the tabernacle that comes later: God's presence, the trees, the cherubim, and people given the job of serving and guarding.
 
 Then comes Genesis 3. Humanity grasps for independence from God, hides from him and is sent out of the garden. Cherubim stand guard at the way to the tree of life. Sin fractures our relationship with God, with one another and with the earth itself.
 
@@ -41,17 +41,17 @@ In [Exodus 25:8](https://www.bible.com/bible/111/EXO.25.NIV), God instructs the 
 
 Later, Solomon builds the temple in Jerusalem. It too contains carvings of plants, flowers and cherubim (1 Kings 6). When it's dedicated, God's glory fills the temple. Yet Solomon acknowledges that even the heavens cannot contain God (1 Kings 8:27).
 
-Here's the tension: God wants to be with his people, but a holy God's presence among a broken people is no small thing. The priests, sacrifices and sanctuary give visible expression to the seriousness of sin and to God's gracious provision. Israel's repeated rebellion eventually leads to exile. Ezekiel sees God's glory leave the temple (Ezekiel 10–11), but also envisions a day when life-giving water will flow from a restored temple (Ezekiel 47).
+Here's the tension: God wants to be with his people, but a holy God's presence among a broken people is no small thing. The priests, sacrifices and sanctuary show how serious sin is, and how kind God is in making a way. Israel's repeated rebellion eventually leads to exile. Ezekiel sees God's glory leave the temple (Ezekiel 10–11), but also envisions a day when life-giving water will flow from a restored temple (Ezekiel 47).
 
 ## 3. Jesus: God with us
 
-Then something remarkable happens. The opening chapter of John's Gospel describes the Word becoming flesh and living among us (John 1:14). The Greek verb evokes the dwelling in a tent, bringing to mind the tabernacle.
+Then everything changes. The opening chapter of John's Gospel describes the Word becoming flesh and living among us (John 1:14). The Greek verb evokes the dwelling in a tent, bringing to mind the tabernacle.
 
-In Jesus, the meeting place of heaven and earth is no longer primarily a building. It's a person.
+The place where heaven and earth meet used to be a building. Now it's a person.
 
-When Jesus speaks of raising the temple in three days, John explains that he means his body ([John 2:19–22](https://www.bible.com/bible/111/JHN.2.NIV)). At the cross the temple curtain is torn (Matthew 27:51). Jesus bears our sin, and in his resurrection begins the restoration of creation. In John's account, Mary encounters the risen Jesus in a garden and at first takes him for the gardener (John 20:15). What a remarkable echo of the beginning of the story.
+When Jesus speaks of raising the temple in three days, John explains that he means his body ([John 2:19–22](https://www.bible.com/bible/111/JHN.2.NIV)). At the cross the temple curtain is torn (Matthew 27:51). Jesus bears our sin, and in his resurrection begins the restoration of creation. In John's account, Mary encounters the risen Jesus in a garden and at first takes him for the gardener (John 20:15). We're back in a garden.
 
-The incredible thing about the Christian faith isn't just that we can reach God. It's that God came looking for us.
+What I love most about the Christian faith is that God came looking for us.
 
 ## 4. The Spirit: God in and among his people
 
@@ -61,7 +61,7 @@ That matters for your Monday morning. God's presence is not confined to the hour
 
 ## 5. A garden city: God with humanity forever
 
-Christian hope isn't ultimately an evacuation plan. As N.T. Wright puts it, God's plan is to “embrace his whole creation within that love”.
+Christian hope isn't an evacuation plan. As N.T. Wright puts it, God's plan is to “embrace his whole creation within that love”.
 
 In [Revelation 21–22](https://www.bible.com/bible/111/REV.21.NIV), the holy city comes down from heaven. God dwells with his people. Death, sorrow and pain are overcome. There is no separate temple building, because God and the Lamb are its temple. The river of life flows through the city, and there is the tree of life again, with leaves for the healing of the nations.
 

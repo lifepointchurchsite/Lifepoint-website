@@ -36,33 +36,33 @@ Every Christian will fail to live up to everything Jesus teaches. Christianity i
 
 But there's a difference between a person who acknowledges their failure, apologises and takes responsibility, and a person who uses their religious image to cover up wrongdoing. Saying we're all imperfect is not a sufficient response to somebody who continues to harm people.
 
-In the Bible, repentance means turning from what's wrong, not merely becoming better at explaining it away. Genuine repentance involves honesty and a willingness to change.
+In the Bible, repentance means turning away from what's wrong. Getting better at explaining it away doesn't count. You have to be honest, and you have to be willing to change.
 
-In the story of Zacchaeus (Luke 19:1–10), a man who has benefited from exploitation responds to Jesus by addressing the damage he has done. His response has practical consequences.
+In the story of Zacchaeus (Luke 19:1–10), a man who has benefited from exploitation responds to Jesus by addressing the damage he has done. It costs him a lot of money.
 
 ## 3. Real influence belongs to the trustworthy
 
-When I preached through 1 Timothy, I found the Apostle Paul's advice to a young church leader particularly striking. Read [1 Timothy 3:1–7](https://www.bible.com/bible/111/1TI.3.NIV). The qualifications for leadership are largely concerned with a person's character.
+When I preached through 1 Timothy, I kept noticing what the Apostle Paul looks for in a leader. Read [1 Timothy 3:1–7](https://www.bible.com/bible/111/1TI.3.NIV). Nearly everything on his list is about a person's character.
 
-Paul isn't looking for somebody with extraordinary charisma, influence or an impressive public profile. He's concerned about whether a person is self-controlled, gentle, faithful and has a good reputation with outsiders.
+Paul isn't looking for somebody with charisma or a big public profile. He's concerned about whether a person is self-controlled, gentle, faithful and has a good reputation with outsiders.
 
-God entrusts his people with something precious. Religious influence doesn't put anyone above accountability. If anything, it makes the responsibility greater.
+God entrusts his people with something precious. Being a leader in a church doesn't put anyone above being held to account. If anything, they should be held to a higher standard.
 
-We don't primarily need leaders who are good at getting people to trust them. We need leaders who actually are trustworthy. That requires the sort of character formed when no one is watching.
+Plenty of leaders are good at getting people to trust them. We need leaders who actually are trustworthy, and that kind of character gets formed when no one is watching.
 
 ## 4. Does the church's bad behaviour mean Christianity isn't true?
 
 A failure to live according to a belief doesn't automatically make that belief false. A corrupt doctor doesn't establish that medicine is false. But it gives us every reason to demand accountability from that doctor.
 
-The church's history contains both remarkable service and appalling injustice. Christians have built hospitals, cared for vulnerable people and worked to abolish slavery. Other Christians have supported exploitation and protected abusers. One history cannot erase the other.
+The church's history has some wonderful things in it and some appalling things. Christians have built hospitals, cared for vulnerable people and worked to abolish slavery. Other Christians have supported exploitation and protected abusers. The good doesn't cancel out the bad.
 
-The truth of Christianity rests ultimately on Jesus, not on the impressive behaviour of every person associated with him. But if we claim to represent him, the way we behave matters tremendously. It affects whether people can hear his invitation at all.
+Whether Christianity is true comes down to Jesus, and not to how well the rest of us behave. But if we claim to represent him, the way we behave matters enormously. It affects whether people can hear his invitation at all.
 
 ## 5. What does a healthy church response to harm look like?
 
 It starts by taking the person who has been hurt seriously.
 
-Churches should have appropriate safeguarding procedures, accessible ways to raise concerns, accountable leadership and independent oversight where necessary. Allegations of criminal conduct should be reported to and investigated by the appropriate authorities, not treated as merely an internal spiritual matter.
+Churches should have appropriate safeguarding procedures, accessible ways to raise concerns, accountable leadership and independent oversight where necessary. Allegations of criminal conduct should be reported to and investigated by the appropriate authorities, never handled quietly inside the church.
 
 Forgiveness is not the same as excusing somebody, dropping appropriate consequences or immediately restoring trust. It doesn't require returning to an unsafe environment or being reconciled to a person who continues to harm you.
 
@@ -76,7 +76,7 @@ If your experience of Christian people has made it hard to trust Jesus, I unders
 
 But I'd love you to consider whether Jesus might be very different from the people who have misrepresented him. Read his response to hypocrisy, the way he treats those who are overlooked, and the way he gives himself for others.
 
-At Lifepoint, we want to become people who can be trusted with the good news of Jesus, not simply people who talk about it. You're welcome to ask us questions about how we operate and what we believe. If you want to explore faith without having to pretend you've resolved every concern, [Alpha](/alpha/) is a place to start.
+At Lifepoint, we want to be people you can trust with the good news of Jesus, as well as people who talk about it. You're welcome to ask us questions about how we operate and what we believe. If you want to explore faith without having to pretend you've resolved every concern, [Alpha](/alpha/) is a place to start.
 
 Dan
 

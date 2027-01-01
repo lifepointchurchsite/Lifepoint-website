@@ -3,7 +3,7 @@ title: "Why doesn't God answer my prayers?"
 date: 2026-09-30
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-28"
+modifiedDate: "2027-01-01"
 seriesDay: 13
 author: dan
 label: Questions about faith
@@ -47,7 +47,7 @@ Keep asking for what is good. Invite someone trustworthy to pray alongside you. 
 
 ## Does God only answer if I have enough faith?
 
-In Mark 1:35–39, after healing many people, Jesus moves on to the surrounding villages to proclaim his message. Healing matters to him, but his mission goes deeper than curing illness in the present.
+In Mark 1:35–39, after healing many people, Jesus moves on to the surrounding villages to proclaim his message. Healing matters to him, but he's come to do even more than that.
 
 The Bible does not promise every faithful person freedom from illness now. God's ultimate promise is resurrection. That gives us a reason to pray boldly without blaming people when their circumstances don't change.
 

@@ -3,7 +3,7 @@ title: "What is the gospel? The good news of Jesus explained"
 date: 2026-09-12
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-27"
+modifiedDate: "2027-01-01"
 seriesDay: 4
 author: dan
 label: Questions about faith
@@ -17,7 +17,7 @@ related:
 ai: true
 ---
 
-The word gospel simply means good news. And the important thing to understand is that Christianity is first an announcement of something God has done, rather than a list of things you need to do to make God like you.
+The word gospel simply means good news. News is about something that's already happened. Christianity starts with what God has done, and that comes before anything you do.
 
 The good news is that Jesus Christ has died for our sins, risen from the dead and is Lord. In him, God has come to rescue us from sin and death, restore us to himself and put his broken world right.
 
@@ -35,7 +35,7 @@ The temple points to something far greater: God's intention to fill his creation
 
 ## What's gone wrong?
 
-The Bible begins with a good world made by God. But human beings turn away from him and seek to run life on our own terms. Scripture calls this sin. It's not just the especially awful things people do. It includes our self-centredness, our failure to love, and our refusal to trust God.
+The Bible begins with a good world made by God. But human beings turn away from him and seek to run life on our own terms. Scripture calls this sin. That covers the especially awful things people do. It also covers our selfishness, the times we fail to love people and our refusal to trust God.
 
 Left to ourselves, we can't repair that relationship by collecting enough impressive achievements. And the damage is bigger than any one of us. Sin has distorted our relationships, our communities and our relationship with the world God made. We need more than a bit of self-improvement. We need a rescue.
 
@@ -43,9 +43,9 @@ Left to ourselves, we can't repair that relationship by collecting enough impres
 
 Have a look at [1 Corinthians 15:1–8](https://www.bible.com/bible/111/1CO.15.NIV). Paul describes Jesus dying for our sins, being buried and rising again. Jesus takes our sin upon himself at the cross, and his resurrection announces that death has been defeated.
 
-In Jesus, God doesn't send help from a safe distance. He comes himself. John 1:14 describes the Word becoming flesh and dwelling among us. Jesus is called Immanuel, which means God with us (Matthew 1:23). He eats with people others have written off, touches the sick and announces God's kingdom. At the cross, he bears the sin that separates us from God. And through his resurrection, he opens the way to a life that death cannot ultimately destroy.
+In Jesus, God doesn't send help from a safe distance. He comes himself. John 1:14 describes the Word becoming flesh and dwelling among us. Jesus is called Immanuel, which means God with us (Matthew 1:23). He eats with people others have written off, touches the sick and announces God's kingdom. At the cross, he bears the sin that separates us from God. And through his resurrection, he opens the way to a life that death can't destroy.
 
-This is why Christians talk about grace. In Ephesians 2:8–10, Paul explains that we're saved through faith by God's gift, not because we've earned it. Good works become the fruit of God's love rather than our attempt to buy it.
+This is why Christians talk about grace. In Ephesians 2:8–10, Paul explains that we're saved through faith by God's gift, not because we've earned it. We do good because God loves us. We're not trying to buy it.
 
 ## Why did Jesus need to die?
 
@@ -57,15 +57,15 @@ The cross brings God's justice and mercy together. Jesus willingly lays down his
 
 There's a difference between a doctor handing you a list of lifestyle changes and a rescuer coming to get you out of a sinking car. Advice tells you what to do. News announces something that has happened.
 
-In Mark 1:14–15, Jesus announces the arrival of God's kingdom. Paul gives the gospel a concrete centre in 1 Corinthians 15:3–8: Jesus died, was buried, rose and appeared to witnesses. These aren't instructions for achieving spiritual success. They're claims about God acting in history.
+In Mark 1:14–15, Jesus announces the arrival of God's kingdom. Paul gives the gospel a concrete centre in 1 Corinthians 15:3–8: Jesus died, was buried, rose and appeared to witnesses. He's telling us what God did, and who saw it.
 
 The gospel announces that Jesus is King. His reign is good news because this King gives his life for his enemies. He doesn't establish his kingdom through coercion or violence. He defeats sin and death through his own death and resurrection. When we pray for God's kingdom to come and his will to be done on earth as in heaven (Matthew 6:10), we're praying for the world to become what God intended it to be.
 
-This changes the motivation behind a Christian life. You aren't trying to construct a record impressive enough for God to accept. You're learning to live in the freedom of his welcome and under the good reign of Jesus. Grace doesn't make obedience irrelevant. It changes why we obey.
+This changes the motivation behind a Christian life. You can stop trying to build a record impressive enough for God to accept. He's already welcomed you, and Jesus is a good King to live under. We still obey him. We just do it for a different reason.
 
 ## Where is the story headed?
 
-Sometimes we talk about Christianity as though its ultimate purpose is to get us to heaven when we die. There is real comfort in the promise of being with Christ after death. But that is not the whole of the Christian hope.
+Sometimes we talk about Christianity as though the whole point is to get us to heaven when we die. There is real comfort in the promise of being with Christ after death. But that is not the whole of the Christian hope.
 
 Read the final pages of the Bible. In [Revelation 21:1–5](https://www.bible.com/bible/111/REV.21.NIV), John sees a new heaven and a new earth. The holy city comes down from heaven, God makes his dwelling with humanity, and death, mourning and pain are brought to an end.
 
@@ -73,11 +73,11 @@ That is where this story has been heading all along. The God who walked in the g
 
 The bodily resurrection of Jesus is the beginning and guarantee of the renewal of creation. That means our relationships, our work, our bodies and the way we treat our neighbours matter. As we follow Jesus, we get to live in light of the future he has promised. We don't bring that future about by our own efforts; we get to participate in what God is doing.
 
-If I think of the gospel only as forgiveness, I can end up treating salvation as a transaction. But forgiveness is the way God brings me back into relationship with himself. The gift he wants me to receive is not merely a clean record. It's life with him.
+If I think of the gospel only as forgiveness, I can end up treating it like paying off a bill. But God forgives me so that I can come home. What he wants to give me is life with him.
 
 ## How do I respond?
 
-Jesus invites us to turn towards God, trust him and follow him. That doesn't mean suddenly becoming a flawless person. It means receiving forgiveness and beginning a new life with Jesus at the centre. Not just believing some things about God, but trusting the God who has come near to us and learning to live with him.
+Jesus invites us to turn towards God, trust him and follow him. You won't suddenly become a flawless person. You'll be forgiven, and you'll start a new life with Jesus at the centre, learning to trust him as you go.
 
 Perhaps you've always imagined Christianity as a religion for people who've got their act together. The gospel is actually good news for those who know they haven't.
 

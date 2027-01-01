@@ -18,31 +18,31 @@ related:
 
 A man walking on water. Somebody who was blind able to see. A dead man walking out of a tomb.
 
-If you grew up in a world that prizes science and evidence, there is every chance that these stories are among the hardest things about Christianity for you to accept.
+If you grew up in a world that prizes science and evidence, these stories might be the hardest thing about Christianity for you to accept.
 
 I don't think Christians should be offended by honest scepticism. If somebody told me something extraordinary had happened, I'd want to know what reason I had to believe them.
 
-But is believing that a miracle might happen necessarily unscientific or irrational?
+But do you have to switch off your brain to believe a miracle might happen?
 
 ## 1. What is a miracle?
 
-When the Bible describes a miracle, it is describing something extraordinary that God does. It isn't merely a lucky coincidence, an unusual natural occurrence or a trick designed to impress people.
+When the Bible describes a miracle, it's describing something God does that wouldn't have happened otherwise. That's different from a lucky coincidence, and it's different from a trick to impress people.
 
 In the Gospels, Jesus' miracles point to something about who he is and what his kingdom will be like. A healing points to a world made whole. The calming of the storm in Mark 4 leaves the disciples wondering about his authority. The resurrection points to God's defeat of death.
 
-The question Christians are asking isn't simply whether inexplicable things happen. It's whether the God who made and sustains creation can act within it in a special way.
+So the real question is whether the God who made the world can step in and act within it.
 
 ## 2. Has science ruled out the possibility?
 
-Science investigates the world by observing regularities, proposing explanations and testing them. The fact that ordinary events follow reliable patterns is at the heart of science. It's also precisely what makes a miracle recognisable as extraordinary.
+Science works by noticing patterns, coming up with explanations and testing them. It depends on the world behaving in a reliable way. So does recognising a miracle.
 
-If water didn't usually behave in a predictable way, the claim that somebody walked on it wouldn't be particularly interesting.
+If water didn't usually behave in a predictable way, nobody would have bothered writing down that Jesus walked on it.
 
-The philosopher David Hume famously argued that evidence for a miracle must be weighed against our experience of the natural world's regularity. That's a useful reminder that an extraordinary claim shouldn't be accepted merely because somebody says it happened.
+The philosopher David Hume famously argued that evidence for a miracle must be weighed against our experience of the natural world's regularity. He's got a point. You shouldn't believe something like that just because somebody says it happened.
 
-But if God exists, a description of how things normally occur isn't an argument that their Creator could never act in a different way. Scientific laws describe the regularities of the natural world. The question of whether there is a God who transcends that world involves philosophical and historical questions as well.
+But if God exists, a description of how things normally occur isn't an argument that their Creator could never act in a different way. Scientific laws tell us what normally happens. Whether there's a God behind it all is a question for philosophy and history as well.
 
-If Christianity is false and there is no God, divine miracles aren't an explanation. If there is a God, it would be premature to declare them impossible before examining the evidence.
+If Christianity is false and there is no God, divine miracles aren't an explanation. If there is a God, it's too early to call them impossible before we've looked at the evidence.
 
 ## 3. Does that mean we should believe every miracle story?
 
@@ -66,13 +66,13 @@ Christianity doesn't stand or fall on whether we can establish every miracle sto
 
 In [1 Corinthians 15](https://www.bible.com/bible/111/1CO.15.NIV), Paul points to Jesus' death, burial, resurrection and reported appearances. He even says that if Jesus hasn't been raised, the Christian faith is futile.
 
-That is a historical claim, not merely a feeling that the early disciples had about their teacher. It deserves to be investigated as such.
+Paul is talking about something he says happened, with people you could go and ask about it. So let's look into it that way.
 
 I've written a more detailed article on [whether Jesus really rose from the dead](/blog/did-jesus-rise-from-the-dead/) exploring the early testimony, other explanations and what is at stake.
 
 ## 5. Can scepticism become its own kind of assumption?
 
-When I was preaching through Mark 6, I was struck by Jesus' visit to his hometown. His neighbours had known him for years. They thought they knew exactly who he was, and their familiarity made it remarkably difficult for them to see him differently.
+When I was preaching through Mark 6, I was struck by Jesus' visit to his hometown. His neighbours had known him for years. They thought they knew exactly who he was, and they were so used to him that they couldn't see him any other way.
 
 Healthy scepticism asks questions. Cynicism decides the answer before the questions have been asked.
 

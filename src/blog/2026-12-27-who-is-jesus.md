@@ -3,7 +3,7 @@ title: "Who is Jesus and why does he matter?"
 date: 2026-09-10
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-27"
+modifiedDate: "2027-01-01"
 seriesDay: 3
 author: dan
 label: Questions about faith
@@ -25,7 +25,7 @@ Jesus was a Jewish man who lived in first-century Judea and Galilee. Christians 
 
 The question of Jesus' identity starts with history. Non-Christian historians, including the agnostic New Testament scholar Bart Ehrman, accept the existence of Jesus. Paul's letters and the Gospels are early Christian evidence, and ancient writers such as Josephus and Tacitus also mention Jesus or the movement associated with him. These sources have their own limitations; for instance, scholars dispute later additions to part of Josephus' account.
 
-Acknowledging that Jesus lived doesn't establish that he was divine or that every event in the Gospels occurred. It does mean we can investigate those claims as claims about a real person.
+Acknowledging that Jesus lived doesn't establish that he was divine or that every event in the Gospels occurred. But it does mean we're talking about a real person.
 
 ## What did Jesus actually do?
 
@@ -39,19 +39,19 @@ Christians believe that on the third day God raised Jesus from the dead. His dea
 
 It's tempting to keep Jesus in a comfortable category: a moral teacher whose best ideas we can borrow without letting him interfere with our lives. But read Mark 2. Jesus forgives a paralysed man's sins and provokes a debate about an authority that belongs to God. In John 11, standing in the middle of a grieving family, he doesn't only offer advice about death; he identifies himself as the resurrection and the life.
 
-C.S. Lewis puts the purpose of the incarnation remarkably clearly: “The Son of God became a man to enable men to become sons of God.”
+C.S. Lewis put it about as clearly as anyone has: “The Son of God became a man to enable men to become sons of God.”
 
-The claim is not merely that Jesus knows more about God than we do. It's that God came to us in Jesus. That matters in a culture where so many of us are trying to manufacture our own meaning and identity. If Jesus is who he says he is, you are invited into a relationship with the Creator, not just a better set of personal values.
+Plenty of people have claimed to know a lot about God. Christians are saying that in Jesus, God came to us. If that's right, you can actually know the one who made you.
 
-That is a claim worth investigating, even if you're not sure you believe it yet.
+I'd look into that, even if you're not sure you believe it yet.
 
 ## Did Jesus really rise from the dead?
 
-The resurrection is a claim about something that happened, not just an inspiring metaphor. In 1 Corinthians 15:3–8, Paul records an early tradition about Jesus' death, burial and appearances to individuals and groups. The Gospels report an empty tomb.
+Christians mean this literally. We believe it happened. In 1 Corinthians 15:3–8, Paul records an early tradition about Jesus' death, burial and appearances to individuals and groups. The Gospels report an empty tomb.
 
-Could his followers have invented the story, misunderstood their experiences, or encountered something real? Their sincerity alone wouldn't prove a miracle. But the accounts, the early proclamation and the sudden conviction that Jesus had been raised all deserve explanation.
+Could his followers have invented the story, misunderstood their experiences, or encountered something real? Their sincerity alone wouldn't prove a miracle. But the accounts, the early proclamation and how suddenly these people became sure of it all need explaining.
 
-If Jesus did rise, it changes far more than our opinion of an ancient teacher. His claims about God, forgiveness and the future deserve our attention.
+If Jesus did rise, it changes far more than our opinion of an ancient teacher. You'd want to listen very carefully to what he said about God, forgiveness and the future.
 
 ## Where can I start?
 

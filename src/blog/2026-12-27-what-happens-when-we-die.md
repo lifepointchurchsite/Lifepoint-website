@@ -3,7 +3,7 @@ title: "What happens when we die? The Christian hope after death"
 date: 2026-09-24
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-28"
+modifiedDate: "2027-01-01"
 seriesDay: 10
 author: dan
 label: Questions about faith
@@ -39,13 +39,13 @@ I reckon you’re a lot closer to the biblical picture than you might think.
 
 That means God cares about your whole life. The body that gets older, the garden you tend, the work you do, the people you love: creation is important to him. And the promise is not that these things can never be lost in the present. It's that death will not finally have the last word.
 
-As Tim Keller observes, “Belief or nonbelief in the resurrection is never merely an intellectual process.” It addresses our deepest fears as well as our questions. Christians place their confidence in what happened to Jesus. His resurrection is the foundation of their hope, not simply a comforting idea about what might happen next.
+As Tim Keller observes, “Belief or nonbelief in the resurrection is never merely an intellectual process.” It addresses our deepest fears as well as our questions. As Christians, our hope rests on what happened to Jesus.
 
 ## What makes the Christian hope credible?
 
 It's reasonable to ask whether resurrection is anything more than wishful thinking. I want the people I love to live forever, but wanting something to be true doesn't make it true.
 
-In 1 Corinthians 15:14–17, Paul makes the entire Christian claim depend on Jesus actually rising. If he didn't, Christian faith has lost its foundation. The early testimony to Jesus' resurrection is therefore worth examining rather than dismissing it as a story told purely for comfort.
+In 1 Corinthians 15:14–17, Paul makes the entire Christian claim depend on Jesus actually rising. If he didn't, Christian faith has lost its foundation. The early testimony to Jesus' resurrection deserves a proper look before you write it off as a comforting story.
 
 The Christian conviction is that Jesus' victory over death is the beginning of what God has promised for his people.
 
