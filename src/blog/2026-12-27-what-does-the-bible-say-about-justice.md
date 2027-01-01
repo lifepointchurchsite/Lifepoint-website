@@ -7,7 +7,7 @@ modifiedDate: "2026-12-28"
 author: dan
 label: Questions about faith
 topic: "Life, ethics & culture"
-img: lp-next-steps-05
+img: blog-what-does-the-bible-say-about-justice
 excerpt: "Where do right and wrong come from? Discover why the Bible grounds justice in human dignity, and how the cross of Jesus joins absolute morality with radical love."
 evergreen: true
 related:
