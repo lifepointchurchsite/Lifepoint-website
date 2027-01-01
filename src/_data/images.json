@@ -336,7 +336,7 @@
     "alt": "Lifepoint Kids leaders chatting"
   },
   "home-faith-steps": {
-    "file": "home-faith-steps.jpg",
+    "file": "pages/care/02.webp",
     "alt": "Women praying together",
     "pos": "center 18%"
   },
@@ -547,7 +547,7 @@
     "alt": "People chatting after church"
   },
   "lp-care-05": {
-    "file": "lp/lp-care-05.jpg",
+    "file": "home-serving-world.jpg",
     "alt": "Two men talking over a coffee"
   },
   "lp-connect-01": {
@@ -670,7 +670,7 @@
     "alt": "People praying with hands raised"
   },
   "lp-care-02": {
-    "file": "lp/lp-care-02.jpg",
+    "file": "pages/care/02.webp",
     "alt": "Women praying together",
     "pos": "center 8%"
   },
@@ -1353,5 +1353,10 @@
     "alt": "A sheep looking up from the flock",
     "credit": "Unsplash",
     "creditUrl": "https://images.unsplash.com/photo-1484557985045-edf25e08da73"
+  },
+  "messages-hero": {
+    "file": "home-messages.jpg",
+    "alt": "Dan Sweetman preaching at Lifepoint",
+    "pos": "center 34%"
   }
 }
