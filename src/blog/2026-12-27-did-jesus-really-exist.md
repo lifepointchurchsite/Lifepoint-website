@@ -8,7 +8,7 @@ author: dan
 label: Questions about faith
 topic: "Jesus & the gospel"
 img: blog-did-jesus-really-exist
-excerpt: "Examine the historical evidence that Jesus of Nazareth existed, including ancient non-Christian sources and the limits of historical inquiry."
+excerpt: "Was there really a Jesus of Nazareth? What Paul, the Gospels and two ancient writers who weren’t Christians can tell us, and what they can’t."
 evergreen: true
 related:
   - /blog/who-is-jesus/

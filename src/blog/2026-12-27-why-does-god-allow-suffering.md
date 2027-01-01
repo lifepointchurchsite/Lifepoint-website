@@ -8,7 +8,7 @@ seriesDay: 9
 author: dan
 label: Questions about faith
 img: blog-storm-clouds
-excerpt: "Why does a good God allow evil and suffering? Explore human freedom, a broken creation, justice, the cross of Jesus and the hope of resurrection."
+excerpt: "If God is good, why doesn’t he stop evil and suffering? I can’t give you a neat answer, but here are eight things that help me keep trusting him."
 evergreen: true
 related:
   - /blog/why-doesnt-god-answer-prayer/

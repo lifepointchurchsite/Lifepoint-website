@@ -8,7 +8,7 @@ seriesDay: 10
 author: dan
 label: Questions about faith
 img: blog-woodland-sunrise
-excerpt: "Christians hope to be with Christ after death and ultimately to experience bodily resurrection in God’s renewed creation. Explore the biblical basis."
+excerpt: "What happens the day after you die, and what happens in the end? The Bible gives two answers, and the second one is better than most of us expect."
 evergreen: true
 related:
   - /blog/what-is-the-bible-all-about/

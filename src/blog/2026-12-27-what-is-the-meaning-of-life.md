@@ -8,7 +8,7 @@ seriesDay: 2
 author: dan
 label: Questions about faith
 img: blog-what-is-the-meaning-of-life
-excerpt: "Christianity sees life’s meaning in knowing God, becoming like Jesus and loving our neighbours, rather than achievement or status alone."
+excerpt: "You work hard, pay the bills, and on Monday it all starts again. Is that it? Here’s what Christians believe we’re here for."
 evergreen: true
 related:
   - /blog/does-god-exist/

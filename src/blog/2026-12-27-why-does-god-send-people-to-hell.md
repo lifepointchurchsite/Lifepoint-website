@@ -8,7 +8,7 @@ author: dan
 label: Questions about faith
 topic: "God, science & reason"
 img: blog-why-does-god-send-people-to-hell
-excerpt: "Explore the Christian teaching about hell, God's love and justice, human choices and the hope offered through Jesus."
+excerpt: "It’s one of the hardest things Christians believe. What the Bible says about hell, what Christians disagree on, and what God did to bring us home."
 evergreen: true
 related:
   - /blog/what-happens-when-we-die/

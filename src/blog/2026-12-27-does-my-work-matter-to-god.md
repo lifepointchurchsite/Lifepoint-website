@@ -8,7 +8,7 @@ author: dan
 label: Questions about faith
 topic: "Life, ethics & culture"
 img: home-serve
-excerpt: "Discover why ordinary work matters to God, how Christian faith reshapes ambition and what it means to serve others through your vocation."
+excerpt: "God cares about your ordinary Monday as well as your Sunday. Why work matters, why it can’t tell you who you are, and why you’re allowed to stop."
 evergreen: true
 related:
   - /blog/what-is-the-meaning-of-life/

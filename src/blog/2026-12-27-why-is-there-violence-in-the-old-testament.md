@@ -8,7 +8,7 @@ author: dan
 label: Questions about faith
 topic: "Bible & difficult passages"
 img: blog-why-is-there-violence-in-the-old-testament
-excerpt: "Explore how Christians approach violent Old Testament passages, historical context, divine judgement and the teaching of Jesus."
+excerpt: "What do we do with Jericho, the flood and the conquest of Canaan? They’re hard passages. Here’s how I read them, and what I still wrestle with."
 evergreen: true
 related:
   - /blog/what-is-the-bible-all-about/

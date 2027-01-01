@@ -8,7 +8,7 @@ seriesDay: 18
 author: dan
 label: Questions about faith
 img: venue-rothwell
-excerpt: "Looking for a Christian church in Moreton Bay, Queensland? Learn how to choose a welcoming church and explore Lifepoint Rothwell and Caboolture West."
+excerpt: "Looking for a church in Moreton Bay, Queensland? What to look for, what to ask, and how to visit Lifepoint at Rothwell or Caboolture West."
 evergreen: true
 related:
   - /blog/what-to-expect-at-church/

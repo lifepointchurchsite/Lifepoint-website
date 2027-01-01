@@ -3,12 +3,12 @@ title: "Is Christian faith reasonable? Do you have to switch off your brain?"
 date: 2026-12-11
 seriesDate: true
 publishedDate: "2026-12-28"
-modifiedDate: "2026-12-28"
+modifiedDate: "2027-01-01"
 author: dan
 label: Questions about faith
 topic: "God, science & reason"
 img: pg-youngadults-09
-excerpt: "Is Christian faith blind belief or reasonable trust? Explore what Hebrews 11 says about faith, the evidence for Jesus, and why honest questions can lead to committed action."
+excerpt: "Is faith believing something without a good reason? I don’t think so. What the Bible means by faith, and why you can keep asking questions."
 evergreen: true
 related:
   - /blog/can-science-and-christianity-coexist/

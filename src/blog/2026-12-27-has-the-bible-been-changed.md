@@ -8,7 +8,7 @@ author: dan
 label: Questions about faith
 topic: "Bible & difficult passages"
 img: blog-has-the-bible-been-changed
-excerpt: "Explore how biblical manuscripts are compared, what textual variations mean and whether the original message can be recovered."
+excerpt: "Hasn’t the Bible been copied and translated so many times that nobody knows what it said? Here’s how we got our Bibles, and what was added along the way."
 evergreen: true
 related:
   - /blog/is-the-bible-reliable/

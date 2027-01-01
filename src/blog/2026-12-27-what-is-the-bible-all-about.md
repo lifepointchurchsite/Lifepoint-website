@@ -8,7 +8,7 @@ seriesDay: 21
 author: dan
 label: Questions about faith
 img: blog-garden-path
-excerpt: "The Bible tells the story of God dwelling with humanity, from Eden through Israel’s tabernacle and temple, Jesus and the Spirit to the renewed creation."
+excerpt: "It starts in a garden and ends in a garden city. The Bible is the story of a God who wants to live with his people, and how far he’ll go to do it."
 evergreen: true
 related:
   - /blog/how-to-read-the-bible/

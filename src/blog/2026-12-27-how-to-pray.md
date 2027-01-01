@@ -8,7 +8,7 @@ seriesDay: 12
 author: dan
 label: Questions about faith
 img: lp-prayer-03
-excerpt: "Prayer is talking with God. Begin with a few honest words of thanks, confession and request, following Jesus’ example in the Lord’s Prayer."
+excerpt: "You don’t need a special voice or the right words. Here’s how Jesus taught his friends to pray, and a simple prayer you can use today."
 evergreen: true
 related:
   - /blog/why-doesnt-god-answer-prayer/

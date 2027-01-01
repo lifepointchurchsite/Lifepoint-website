@@ -4,7 +4,7 @@ date: 2026-12-24
 author: dan
 label: Sermon
 img: blog-christmas-night-sky
-excerpt: "In a world of shifting powers, economic uncertainty and the rapid rise of AI, Christmas offers us something deeper than certainty about the future: God wants to be with us."
+excerpt: "I don’t know what the world will look like in five years. But one of the most repeated lines in the Christmas story is “Do not be afraid”."
 series: Christmas Eve 2026
 passage: "Luke 1:26–38; Matthew 1:18–24; Luke 2:8–14"
 ai: true

@@ -3,12 +3,12 @@ title: "What is baptism and why do Christians get baptised?"
 date: 2026-10-14
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-27"
+modifiedDate: "2027-01-01"
 seriesDay: 20
 author: dan
 label: Questions about faith
 img: v2030-multiplying
-excerpt: "Christian baptism is a public expression of faith in Jesus. Discover what baptism means, why believers are baptised and how to take that step at Lifepoint Church."
+excerpt: "Why would a grown adult get dunked in front of a crowd? What baptism means, whether you need it, and how to get baptised at Lifepoint Church."
 evergreen: true
 related:
   - /blog/how-to-become-a-christian/

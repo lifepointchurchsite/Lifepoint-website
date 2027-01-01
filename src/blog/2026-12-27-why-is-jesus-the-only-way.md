@@ -8,7 +8,7 @@ author: dan
 label: Questions about faith
 topic: "God, science & reason"
 img: pg-alpha-05
-excerpt: "Consider religious diversity, Christian claims about Jesus and how to hold convictions with humility and respect."
+excerpt: "Do all religions lead to God? What Jesus said about himself, and how to believe it without thinking you’re better than anyone else."
 evergreen: true
 related:
   - /blog/who-is-jesus/

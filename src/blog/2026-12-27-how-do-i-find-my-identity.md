@@ -8,7 +8,7 @@ author: dan
 label: Questions about faith
 topic: "Life, ethics & culture"
 img: blog-how-do-i-find-my-identity
-excerpt: "Who am I, and what makes me valuable? Explore why neither other people's expectations nor a self-made identity can give us what we need, and how Jesus offers a secure identity as God's child."
+excerpt: "Who am I, and how do I know I’m valuable? You can let other people tell you, or try to work it out yourself. There’s a third way."
 evergreen: true
 related:
   - /blog/what-is-the-meaning-of-life/

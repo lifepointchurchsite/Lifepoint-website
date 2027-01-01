@@ -8,7 +8,7 @@ seriesDay: 14
 author: dan
 label: Questions about faith
 img: blog-how-to-find-peace-with-god
-excerpt: "Christian peace with God comes through trusting Jesus and receiving grace, not managing every circumstance. Explore prayer, hope and practical next steps."
+excerpt: "Peace with God is different from feeling calm. Here’s where it comes from, and something to try for five minutes tomorrow before you look at your phone."
 evergreen: true
 related:
   - /blog/what-is-the-gospel/

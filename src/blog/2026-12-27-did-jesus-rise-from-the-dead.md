@@ -8,7 +8,7 @@ author: dan
 label: Questions about faith
 topic: "Jesus & the gospel"
 img: blog-did-jesus-rise-from-the-dead
-excerpt: "What historical evidence is there for the resurrection of Jesus? Explore the early testimony, alternative explanations and why Easter matters."
+excerpt: "Did Jesus really rise from the dead? A look at the evidence, the other explanations people have suggested, and why so much depends on the answer."
 evergreen: true
 related:
   - /blog/who-is-jesus/

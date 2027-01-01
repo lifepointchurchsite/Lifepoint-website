@@ -8,7 +8,7 @@ author: dan
 label: Questions about faith
 topic: "Bible & difficult passages"
 img: blog-does-the-bible-promote-slavery
-excerpt: "Why does the Bible contain laws about slavery? Explore difficult passages, Jesus’ revolutionary vision of human dignity and the Christian case for abolition."
+excerpt: "Why does the Bible have laws about slavery? We’ll look at the hardest passages, what Jesus changed, and why Christians fought to end the slave trade."
 evergreen: true
 related:
   - /blog/what-is-the-bible-all-about/

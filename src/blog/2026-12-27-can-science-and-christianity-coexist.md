@@ -8,7 +8,7 @@ author: dan
 label: Questions about faith
 topic: "God, science & reason"
 img: blog-can-science-and-christianity-coexist
-excerpt: "Has science disproved God? Dan Sweetman explores why scientific discovery and Christian faith belong together, why God is not a god of the gaps, and how the order of the universe points to a Creator."
+excerpt: "Has science disproved God? I loved dinosaurs as a kid and I’ve never wanted to leave my brain at the church door. Here’s why I don’t think you have to choose."
 evergreen: true
 related:
   - /blog/does-god-exist/

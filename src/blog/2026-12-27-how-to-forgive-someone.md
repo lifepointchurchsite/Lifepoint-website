@@ -8,7 +8,7 @@ seriesDay: 15
 author: dan
 label: Questions about faith
 img: lp-care-02
-excerpt: "Christian forgiveness means releasing retaliation without denying harm or abandoning safety and accountability. Explore grace, boundaries and first steps."
+excerpt: "Forgiving someone doesn’t mean pretending it didn’t happen or going back to somewhere unsafe. What it does mean, and where to start."
 evergreen: true
 related:
   - /blog/what-is-the-gospel/

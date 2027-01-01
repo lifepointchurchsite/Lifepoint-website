@@ -8,7 +8,7 @@ seriesDay: 5
 author: dan
 label: Questions about faith
 img: blog-salt-flat
-excerpt: "What is sin? In Romans, sin is loving things in the wrong order, turning from our Creator. Discover how Jesus forgives us and the Spirit transforms our hearts."
+excerpt: "Sin is loving things in the wrong order. Here’s what that does to us, and what Jesus and the Holy Spirit do about it."
 evergreen: true
 related:
   - /blog/what-is-the-gospel/

@@ -8,7 +8,7 @@ author: dan
 label: Questions about faith
 topic: "Following Jesus"
 img: lp-prayer-04
-excerpt: "Explore what Jesus teaches about healing, why unanswered prayer is not a sign of inadequate faith and how Christians can support people who suffer."
+excerpt: "If you’re still sick, it isn’t because you didn’t have enough faith. What Jesus teaches about healing, and how to keep praying while you wait."
 evergreen: true
 related:
   - /blog/why-doesnt-god-answer-prayer/

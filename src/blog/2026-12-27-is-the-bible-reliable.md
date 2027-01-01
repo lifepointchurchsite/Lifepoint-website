@@ -8,7 +8,7 @@ seriesDay: 6
 author: dan
 label: Questions about faith
 img: blog-is-the-bible-reliable
-excerpt: "Can you trust the Bible? Explore its ancient manuscripts, literary genres, historical claims about Jesus and how to investigate Scripture honestly."
+excerpt: "Can you trust the Bible? You’re allowed to ask. Here’s how it was written and copied, what to do with the hard bits, and a good place to start."
 evergreen: true
 related:
   - /blog/how-to-read-the-bible/

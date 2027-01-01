@@ -8,7 +8,7 @@ seriesDay: 16
 author: dan
 label: Questions about faith
 img: v2030-healthy
-excerpt: "Church is a community of people following Jesus together through worship, teaching, prayer, friendship and service, not simply a building or Sunday event."
+excerpt: "Church is a family of people following Jesus together. Here’s what the first Christians did, and what to do if church hasn’t been good to you."
 evergreen: true
 related:
   - /blog/how-to-find-a-church-near-me/

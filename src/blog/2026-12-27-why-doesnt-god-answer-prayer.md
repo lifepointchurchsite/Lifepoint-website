@@ -8,7 +8,7 @@ seriesDay: 13
 author: dan
 label: Questions about faith
 img: p-stage-prayer
-excerpt: "When prayer seems unanswered, Christians can bring disappointment honestly to God, as Jesus and the Psalms model, without blaming themselves."
+excerpt: "It’s hard when you pray for something that matters and nothing changes. Jesus and Paul both know what that’s like, and it isn’t because you didn’t pray hard enough."
 evergreen: true
 related:
   - /blog/why-does-god-allow-suffering/

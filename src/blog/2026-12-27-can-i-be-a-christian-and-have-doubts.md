@@ -8,7 +8,7 @@ seriesDay: 8
 author: dan
 label: Questions about faith
 img: pg-alpha-08
-excerpt: "Yes, Christians can have doubts. Faith is trust in Jesus, not certainty about every question; Scripture makes room for honest exploration."
+excerpt: "Yes, you can. Thomas had doubts and Jacob wrestled with God. Here’s what to do with your questions, and why Jesus isn’t afraid of them."
 evergreen: true
 related:
   - /blog/does-god-exist/

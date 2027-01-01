@@ -8,7 +8,7 @@ author: dan
 label: Questions about faith
 topic: "Jesus & the gospel"
 img: blog-why-did-jesus-have-to-die
-excerpt: "Understand why the cross is at the heart of Christianity, how Jesus deals with sin and evil, and what his death means for reconciliation."
+excerpt: "Why couldn’t God just forgive everybody and skip the cross? What it cost Jesus to forgive us, and what “It is finished” means for your Monday."
 evergreen: true
 related:
   - /blog/what-is-sin/

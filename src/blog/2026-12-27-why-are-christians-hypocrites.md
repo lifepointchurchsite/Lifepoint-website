@@ -8,7 +8,7 @@ author: dan
 label: Questions about faith
 topic: "Life, ethics & culture"
 img: blog-why-are-christians-hypocrites
-excerpt: "How should Christians respond to hypocrisy, religious abuse and failures in the church? Explore Jesus' own critique and the need for accountability."
+excerpt: "If Christians or a church have hurt you, I’m sorry. Jesus had strong words for religious hypocrites, and churches need to be held to account."
 evergreen: true
 related:
   - /blog/what-is-church/

@@ -8,7 +8,7 @@ author: dan
 label: Questions about faith
 topic: "God, science & reason"
 img: blog-can-christians-believe-in-evolution
-excerpt: "Explore how Christians understand creation, Genesis and biological evolution, including areas where faithful believers disagree."
+excerpt: "Some Christians accept evolution and some don’t. Here’s what Genesis is telling us, what evolution explains, and why I’d start with Jesus."
 evergreen: true
 related:
   - /blog/can-science-and-christianity-coexist/

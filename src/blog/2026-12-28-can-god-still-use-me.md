@@ -3,12 +3,12 @@ title: "Can God still use me after I’ve messed up?"
 date: 2026-11-27
 seriesDate: true
 publishedDate: "2026-12-28"
-modifiedDate: "2026-12-28"
+modifiedDate: "2027-01-01"
 author: dan
 label: Questions about faith
 topic: "Following Jesus"
 img: blog-can-god-still-use-me
-excerpt: "Peter’s breakfast with Jesus shows how forgiveness, accountability and a fresh start can belong together."
+excerpt: "Peter let Jesus down badly, and Jesus cooked him breakfast. What that means if you think you’ve ruined your chances with God."
 evergreen: true
 related:
   - /blog/what-is-grace/

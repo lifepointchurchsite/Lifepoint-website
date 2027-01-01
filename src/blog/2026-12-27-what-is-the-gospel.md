@@ -8,7 +8,7 @@ seriesDay: 4
 author: dan
 label: Questions about faith
 img: blog-what-is-the-gospel
-excerpt: "The gospel is the good news that Jesus died for our sins and rose as King to reconcile us to God, renew creation and make his home with us."
+excerpt: "The gospel is good news: Jesus died for our sins and rose again so we can come home to God. And God wants to do more than forgive you. He wants to be with you."
 evergreen: true
 related:
   - /blog/who-is-jesus/

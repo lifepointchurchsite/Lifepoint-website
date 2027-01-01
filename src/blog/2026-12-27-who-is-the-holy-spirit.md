@@ -8,7 +8,7 @@ author: dan
 label: Questions about faith
 topic: "Jesus & the gospel"
 img: lp-prayer-05
-excerpt: "Discover the Holy Spirit as God present with us, how the Spirit helps Christians follow Jesus and what spiritual transformation looks like."
+excerpt: "The Holy Spirit is God himself, living in the people who trust Jesus. Here are five things he does, and how to ask him to fill you."
 evergreen: true
 related:
   - /blog/what-is-the-trinity/

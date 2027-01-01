@@ -8,7 +8,7 @@ author: dan
 label: Questions about faith
 topic: "God, science & reason"
 img: blog-are-miracles-possible
-excerpt: "Can a rational person believe in miracles? Consider natural laws, evidence and the Christian claim that God acts in history."
+excerpt: "Can you take science seriously and still believe in miracles? I think so. Here’s how I think about the evidence, and why I don’t believe every miracle story."
 evergreen: true
 related:
   - /blog/can-science-and-christianity-coexist/

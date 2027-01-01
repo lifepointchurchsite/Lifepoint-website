@@ -8,7 +8,7 @@ author: dan
 label: Questions about faith
 topic: "Following Jesus"
 img: blog-can-a-christian-lose-their-salvation
-excerpt: "Explore Christian assurance, biblical promises and warnings, and why struggling believers can keep turning towards Jesus."
+excerpt: "Worried you’ve messed up too badly or drifted too far? What Jesus promises, what the Bible’s warnings mean, and what to do if you’re afraid."
 evergreen: true
 related:
   - /blog/what-is-grace/

@@ -8,7 +8,7 @@ seriesDay: 11
 author: dan
 label: Questions about faith
 img: pg-baptism-02
-excerpt: "To become a Christian, turn towards God and trust Jesus Christ for forgiveness and new life. Learn what repentance, faith and following Jesus mean."
+excerpt: "You don’t have to be good enough, and you don’t need every question answered. What it means to turn to God and trust Jesus, and a prayer to get you started."
 evergreen: true
 related:
   - /blog/how-to-pray/

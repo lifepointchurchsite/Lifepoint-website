@@ -3,12 +3,12 @@ title: "What is the Alpha course and who is it for?"
 date: 2026-10-12
 seriesDate: true
 publishedDate: "2026-12-27"
-modifiedDate: "2026-12-27"
+modifiedDate: "2027-01-01"
 seriesDay: 19
 author: dan
 label: Questions about faith
 img: pg-alpha-03
-excerpt: "Alpha is a relaxed series of meals, talks and open discussions about Jesus and life’s big questions. Explore the Alpha course at Lifepoint in Moreton Bay."
+excerpt: "Alpha is dinner, a short talk and a good conversation about life and Jesus. Here’s what happens, who it’s for, and how to try it in Moreton Bay."
 evergreen: true
 related:
   - /blog/does-god-exist/

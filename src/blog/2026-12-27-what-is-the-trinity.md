@@ -8,7 +8,7 @@ author: dan
 label: Questions about faith
 topic: "Jesus & the gospel"
 img: blog-what-is-the-trinity
-excerpt: "A plain-English explanation of the Christian belief in one God: Father, Son and Holy Spirit, and why it matters for everyday faith."
+excerpt: "How can God be three and one? A plain-English look at the Father, Son and Holy Spirit, and why it matters on an ordinary day."
 evergreen: true
 related:
   - /blog/who-is-jesus/

@@ -8,7 +8,7 @@ seriesDay: 1
 author: dan
 label: Questions about faith
 img: blog-milky-way
-excerpt: "Explore the evidence for God’s existence, the relationship between science and faith, and why Christians believe Jesus reveals the Creator."
+excerpt: "Is there a God? A few good reasons to take the question seriously, from the universe we live in to the person of Jesus, and one honest step you can try."
 evergreen: true
 related:
   - /blog/what-is-the-meaning-of-life/

@@ -8,7 +8,7 @@ author: dan
 label: Questions about faith
 topic: "Following Jesus"
 img: blog-what-is-grace
-excerpt: "Discover what Christians mean by grace, why good deeds cannot earn salvation and how God's undeserved love transforms the way we live."
+excerpt: "Most of life teaches us to earn things. God doesn’t work like that. Five things that help me understand grace."
 evergreen: true
 related:
   - /blog/what-is-the-gospel/
