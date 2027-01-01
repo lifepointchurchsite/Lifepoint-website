@@ -7,17 +7,19 @@ heroHeader: true
 ogImage: pg-alpha-07
 ---
 {% import "macros.njk" as m with context %}
-<section class="hero hero--simple">
+<section class="hero hero--simple faith-hero">
   {{ m.photo("pg-alpha-07", "hero__img", true) }}
   <div class="hero__inner">
     <h1 class="hero__title">Big questions.</h1>
-    <div class="hero__foot"><p class="hero__intro">You don't need to have all the answers to start exploring faith.</p></div>
+    <div class="hero__foot">
+      <p class="hero__intro">You don't need to have all the answers to start exploring faith.</p>
+      <div class="hero__actions"><div class="btns">{{ m.pill("Got more questions? Try Alpha", "/alpha/", "alpha") }}</div></div>
+    </div>
   </div>
 </section>
 <section class="sec faith-library" aria-labelledby="library-title">
   <div class="faith-intro">
     <h2 id="library-title">What are you wondering about?</h2>
-    {{ m.pill("Got more questions? Try Alpha", "/alpha/", "alpha") }}
   </div>
   <div class="faith-search" id="faith-controls" hidden>
     <div><label for="question-search">Search questions</label><input id="question-search" type="search" placeholder="Try resurrection, prayer, science, doubt…" autocomplete="off"></div>
@@ -69,9 +71,9 @@ ogImage: pg-alpha-07
 .faith-question__excerpt{display:block;font-size:.95rem;line-height:1.45;margin-top:.45rem;color:#515151;overflow-wrap:break-word}
 @media(max-width:650px){.faith-question .faith-question__link{gap:.75rem;padding:.7rem}.faith-question .faith-question__link--photo{grid-template-columns:88px minmax(0,1fr)}.faith-question__title{font-size:1rem}.faith-question__excerpt{font-size:.9rem}}
 @media(max-width:355px){.faith-question .faith-question__link--photo{grid-template-columns:72px minmax(0,1fr)}}.faith-next{border-top:1px solid #71806d;margin-top:2.5rem;padding-top:2rem;max-width:760px}.faith-library [hidden]{display:none!important}@media(max-width:650px){.faith-search,.faith-list{grid-template-columns:1fr}.faith-next .arrow-link{display:block;margin:1rem 0 0}}
-.faith-intro .pill--alpha { background: #d71920; color: #fff; text-decoration: none; font-size: .9rem; padding: .4rem .55rem .4rem 1rem; gap: .55rem; min-height: 44px; box-sizing: border-box; }
-.faith-intro .pill--alpha .pill__arrow { background: #fff; color: #d71920; width: 1.45rem; height: 1.45rem; }
-.faith-intro .pill--alpha:hover { background: #b31017; }
+.faith-hero .pill--alpha { background: #d71920; color: #fff; text-decoration: none; font-size: .9rem; padding: .4rem .55rem .4rem 1rem; gap: .55rem; min-height: 44px; box-sizing: border-box; }
+.faith-hero .pill--alpha .pill__arrow { background: #fff; color: #d71920; width: 1.45rem; height: 1.45rem; }
+.faith-hero .pill--alpha:hover { background: #b31017; }
 </style>
 <script>
 (function(){
