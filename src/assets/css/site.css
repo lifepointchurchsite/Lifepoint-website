@@ -434,7 +434,14 @@ blockquote { margin: 0 0 1.4rem; font-family: Georgia, "Times New Roman", serif;
 .hhero .times { justify-content: flex-start; }
 .hhero .btns { margin: 0; }
 .pill--blue { background: var(--deep-blue); color: var(--white); }
-@media (min-width: 900px) { .hhero__inner { padding: 8rem 1rem 3rem; } .hhero__foot { grid-template-columns: 1fr auto; align-items: end; } }
+/* Match the homepage content gutter to the navigation on desktop. */
+@media (min-width: 900px) {
+  .hhero__inner { padding: 8rem 1.25rem 3rem; }
+  .hhero__foot { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
+}
+@media (min-width: 1024px) {
+  .hhero__inner { padding-inline: 2rem; }
+}
 
 .hloc { padding-top: 2.5rem; padding-bottom: 2.5rem; }
 .hloc__grid { display: grid; gap: 1.25rem; max-width: 1400px; margin: 0 auto; }
