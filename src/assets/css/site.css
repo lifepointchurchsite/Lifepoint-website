@@ -1393,3 +1393,35 @@ html:not(.launched) .post-launch { display: none !important; }
   .groups-page .hero--simple .hero__inner { padding-top:clamp(11rem,15vw,15rem); padding-bottom:3.5rem; }
 }
 #welcome-gallery img[src$="/carols-family.webp"] { object-position:center 35%; }
+
+
+/* Carols photography: keep people in frame on narrow screens. */
+@media (max-width: 480px) {
+  .groups-page .hero--simple {
+    min-height: calc(4.5rem + 66.65vw);
+    align-items: flex-end;
+  }
+  .groups-page .hero--simple .hero__img {
+    top: 4.5rem;
+    bottom: auto;
+    height: auto;
+    aspect-ratio: 1280 / 853;
+    object-fit: contain;
+    object-position: center top !important;
+    -webkit-mask-image: linear-gradient(#000 68%, transparent 100%);
+    mask-image: linear-gradient(#000 68%, transparent 100%);
+  }
+  .groups-page .hero--simple::after {
+    background: linear-gradient(180deg, transparent 50%, rgba(51,51,51,.16) 65%, var(--charcoal) 100%);
+  }
+  .groups-page .hero--simple .hero__inner {
+    padding: 0 1.25rem 1.5rem;
+  }
+}
+@media (max-width: 899.98px) {
+  #welcome-gallery .livegallery__grid img[src$="/carols-family.webp"],
+  #welcome-gallery .livegallery__grid img[src$="/carols-congregation.webp"] {
+    aspect-ratio: 1280 / 853;
+    object-position: center;
+  }
+}
