@@ -142,7 +142,7 @@ rocks: [Incorporation, Charity Care Arm with Branding, "Stage 2, Rothwell: space
 </section>
 
 {% for mk in markers %}
-<section class="sec v vmarker" id="marker-{{ loop.index }}">
+<section class="sec v vmarker{% if loop.index % 2 == 0 %} sec--linen{% endif %}" id="marker-{{ loop.index }}">
   <div class="vcol"{% if mk.anchor %} id="{{ mk.anchor }}"{% endif %}>
     <p class="vmarker__head"><span class="vnum">{{ loop.index }}</span>Marker {{ loop.index }} of 6</p>
     <h2>{{ mk.title }}</h2>

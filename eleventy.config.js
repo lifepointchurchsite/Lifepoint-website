@@ -51,17 +51,39 @@ module.exports = function (eleventyConfig) {
       .sort((a, b) => a.data.title.localeCompare(b.data.title, "en-AU")));
 
   eleventyConfig.addFilter("withBg", (sections = []) => {
-    let prevDark = false;
-    let prevFade = false;
-    return sections.map((s) => {
-      let bg = s.bg || "";
-      // A photo header that fades (fade: true) always melts into charcoal, so the block below it is charcoal too
-      if (prevFade) bg = "dark";
-      prevFade = s.type === "hero" && !!s.fade;
-      const cardType = ["cards", "csgroups", "csevents"].includes(s.type);
-      if (cardType && bg !== "nextgen" && !s.light) bg = prevDark ? "" : "dark";
-      prevDark = bg === "dark";
-      return { ...s, _bg: bg ? " sec--" + bg : "" };
+    // Match the rendered backgrounds, honour explicit colours, and keep
+    // adjacent full-width sections (including a charcoal hero/footer) distinct.
+    let previous = null;
+    const cards = new Set(["cards", "csgroups", "csevents"]);
+    const blueSafe = new Set(["text", "split", "cta", "quote", "gallery", "socials"]);
+    return sections.map((s, index) => {
+      if (s.type === "hero" || s.type === "givehero") {
+        previous = "dark";
+        return { ...s, _bg: "" };
+      }
+      if (s.type === "include") {
+        // The embedded listings supply their own full-width backgrounds.
+        previous = s.file === "embeds/groups-map.html" || s.file === "team-directory.njk" ? "white" : "linen";
+        return { ...s, _bg: "" };
+      }
+      if (s.type === "sermons" || s.bgImg) {
+        previous = s.bgImg ? "photo" : "sage";
+        return { ...s, _bg: s.bgImg ? " sec--dark" : "" };
+      }
+      let bg = s.bg || (cards.has(s.type) && !s.light
+        ? (previous === "dark" ? "linen" : "dark")
+        : (["faq", "quote"].includes(s.type) ? "linen" : "white"));
+      if (bg === previous) {
+        if (bg === "dark") bg = s.type === "socials" || s.id === "leaders-strip" ? "blue" : "linen";
+        else if (bg === "white" || bg === "linen") bg = blueSafe.has(s.type) ? "blue" : (bg === "white" ? "linen" : "white");
+        else bg = "linen";
+      }
+      if (index === sections.length - 1 && bg === "dark") {
+        // The footer is charcoal, so finish in a different colour.
+        bg = previous === "blue" ? "linen" : "blue";
+      }
+      previous = bg;
+      return { ...s, _bg: bg === "blue" ? " sec--dark sec--blue" : " sec--" + bg };
     });
   });
 

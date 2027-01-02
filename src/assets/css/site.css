@@ -1425,3 +1425,32 @@ html:not(.launched) .post-launch { display: none !important; }
     object-position: center;
   }
 }
+
+
+/* Distinct full-width sections, using the existing Lifepoint palette. */
+.sec--white { background: var(--white); color: var(--charcoal); }
+.sec--dark.sec--blue { background: var(--deep-blue); }
+.sec--blue .closing__text, .sec--blue .closing__line { color: rgba(255,255,255,.9); }
+.sec--blue .btns > .pill--dark { background: var(--white); color: var(--charcoal); }
+.sec--blue .btns > .pill--dark .pill__arrow { background: var(--charcoal); color: var(--white); }
+.sec--blue .btns > .pill--dark:hover { background: var(--linen); }
+#main #lifepoint-groups-map { background: var(--white); }
+
+/* Keep filtered team categories alternating even when a category is hidden. */
+@supports selector(:nth-child(1 of .team-section:not([hidden]))) {
+  .team-finder > .team-section:nth-child(odd of .team-section:not([hidden])) { background: var(--white); }
+  .team-finder > .team-section:nth-child(even of .team-section:not([hidden])) { background: var(--linen); }
+}
+
+/* Social links also work on light sections. */
+.social-links:not(.sec--dark) .social-links__buttons a {
+  color: var(--charcoal);
+  border-color: var(--charcoal);
+}
+.social-links:not(.sec--dark) .social-links__buttons a:hover {
+  background: var(--charcoal);
+  color: var(--white);
+}
+.social-links:not(.sec--dark) .social-links__buttons a:focus-visible {
+  outline-color: var(--deep-blue);
+}

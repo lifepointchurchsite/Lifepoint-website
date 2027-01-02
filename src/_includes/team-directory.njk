@@ -44,7 +44,7 @@
 <p role="status"></p><button type="button" class="team-reset" hidden>Clear filters</button>
 </section>
 {% for group in teamDirectory %}
-<section class="sec team-section{% if loop.index == 2 %} sec--linen{% endif %}">
+<section class="sec team-section{% if loop.index % 2 == 0 %} sec--linen{% endif %}">
 <div class="centre-head">{{ td.eyebrow(group.label) }}<h2>{{ group.title }}</h2></div>
 <div class="gcards gcards--3">
 {% for role in group.roles %}
