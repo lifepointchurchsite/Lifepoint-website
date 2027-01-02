@@ -250,5 +250,37 @@
         "width": 960
       }
     ]
+  },
+  "next-steps-community-1920.webp": {
+    "width": 1920,
+    "height": 1280,
+    "variants": [
+      {
+        "file": "next-steps-community-768.webp",
+        "width": 768
+      },
+      {
+        "file": "next-steps-community-1280.webp",
+        "width": 1280
+      },
+      {
+        "file": "next-steps-community-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "home-kids-inflatable-960.webp": {
+    "width": 960,
+    "height": 640,
+    "variants": [
+      {
+        "file": "home-kids-inflatable-480.webp",
+        "width": 480
+      },
+      {
+        "file": "home-kids-inflatable-960.webp",
+        "width": 960
+      }
+    ]
   }
 }

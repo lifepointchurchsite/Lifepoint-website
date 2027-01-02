@@ -1429,5 +1429,15 @@
     "file": "carols-family.webp",
     "alt": "A dad sitting on the lawn with his children at a Lifepoint event",
     "pos": "center 35%"
+  },
+  "next-steps-community": {
+    "file": "next-steps-community-1920.webp",
+    "alt": "People chatting together outdoors at Lifepoint Church",
+    "pos": "center 22%"
+  },
+  "home-kids-inflatable": {
+    "file": "home-kids-inflatable-960.webp",
+    "alt": "Two smiling children playing on an inflatable at Lifepoint",
+    "pos": "center center"
   }
 }

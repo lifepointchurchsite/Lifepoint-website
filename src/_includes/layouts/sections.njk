@@ -33,7 +33,7 @@ layout: layouts/base.njk
 <section class="hero{% if s.big %}{% if s.short %} hero--short{% endif %}{% else %} hero--simple{% endif %}{% if s.fade %} hero--fade{% endif %}"{% if s.fade and s.imgPos %} style="--pos: {{ s.imgPos }}"{% endif %}>
   {% if s.video %}<video class="hero__img hero__video" autoplay muted loop playsinline preload="metadata" poster="{{ ('/assets/img/' + images[s.img].file) | url }}"><source src="{{ s.video }}" type="video/mp4"></video>
   <button class="hero__pause" type="button" aria-label="Pause video" data-video-toggle>❚❚</button>
-  {% else %}{{ m.photo(s.img, "hero__img", true) }}{% endif %}
+  {% else %}{{ m.photo(s.img, "hero__img", true, "", s.imgSizes or "") }}{% endif %}
   <div class="hero__inner">
     {% if s.logo %}<img class="hero__logo" src="{{ ('/assets/img/' + images[s.logo].file) | url }}" alt="{{ images[s.logo].alt }}">{% endif %}
     {% if s.eyebrow and s.big %}{{ m.eyebrow(s.eyebrow) }}{% endif %}
