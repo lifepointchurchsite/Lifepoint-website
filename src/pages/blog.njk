@@ -23,7 +23,7 @@ ogImage: pg-youngadults-13
     {% for l in labels %}<button type="button" class="blog__filter" data-filter="{{ l[0] | slugify }}" aria-pressed="false">{{ l[1] }}</button>{% endfor %}
   </div>
   <div class="bgrid" id="posts">
-    {% for p in collections.posts | withFeaturedQuestion(questionRotation) %}{{ m.postCard(p) }}{% endfor %}
+    {% for p in collections.posts %}{{ m.postCard(p) }}{% endfor %}
   </div>
   <p class="blog__empty" hidden>No posts here yet.</p>
 </section>

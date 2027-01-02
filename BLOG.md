@@ -53,7 +53,7 @@ Your article goes here. Leave a blank line between paragraphs.
 | `ai: true` | Add this to AI-assisted sermon summaries. The disclosure is displayed only on sermons. |
 | `evergreen: true` | Mark Questions about faith articles as evergreen resources so they do not displace time-sensitive homepage updates. They still appear chronologically with all other articles on the regular blog. |
 | `related` | Optional list of up to three existing article URLs (e.g. `/blog/who-is-jesus/`). Choose genuinely related articles for the recommendations below each post. |
-| `publishedDate`, `modifiedDate`, `seriesDay` | For editorial series, keep accurate original publication and modification dates (ISO format quoted as strings), with series date in `date` and its day in `seriesDay`. |
+| `publishedDate`, `modifiedDate`, `seriesDay` | For editorial series, keep accurate original publication and modification dates (ISO format quoted as strings), with series date in `date` and its day in `seriesDay`. Posts are listed by `publishedDate` when there is one, otherwise by `date`. |
 
 ## 3. Copying from the weekly email
 

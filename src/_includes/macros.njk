@@ -22,7 +22,7 @@
 {%- set a = authors[p.data.author] -%}
 <a class="bcard" href="{{ p.url | url }}" data-label="{{ p.data.label | slugify }}">
   <div class="bcard__body">
-    <p class="bcard__meta"><span class="bcard__label">{% if p.featuredQuestion %}Featured · Big Questions{% else %}{{ p.data.label }}{% endif %}</span>{% if p.data.seriesDay %}<span>Reading series · Day {{ p.data.seriesDay }}</span>{% else %}{% set shownDate = p.data.publishedDate or p.date %}<time datetime="{{ shownDate | isoDate }}">{{ shownDate | readableDate }}</time>{% endif %}</p>
+    <p class="bcard__meta"><span class="bcard__label">{{ p.data.label }}</span>{% if p.data.seriesDay %}<span>Reading series · Day {{ p.data.seriesDay }}</span>{% else %}{% set shownDate = p.data.publishedDate or p.date %}<time datetime="{{ shownDate | isoDate }}">{{ shownDate | readableDate }}</time>{% endif %}</p>
     <h3>{{ p.data.title }}</h3>
     <p class="bcard__excerpt">{{ p.data.excerpt }}</p>
     {% if a %}<p class="bcard__by">{{ photo(a.img, "bcard__avatar") }}<span>{{ a.name }}</span></p>{% endif %}
