@@ -92,6 +92,22 @@ steps:
     .latest-dots button:focus-visible { outline:2px solid white }
     @media(prefers-reduced-motion:no-preference) { .latest-track { scroll-behavior:smooth } }
   }
+  /* Desktop experiment: the Latest cards straddle the lower edge of the video.
+     Leave the mobile carousel and its spacing unchanged. */
+  @media(min-width:1024px) {
+    .home-page #main { --latest-overlap:clamp(4.5rem,7vw,6rem) }
+    .home-page .hhero:has(+ #latest) .hhero__inner {
+      padding-bottom:calc(2rem + var(--latest-overlap));
+    }
+    .home-page .hhero + #latest {
+      position:relative;
+      z-index:2;
+      margin-top:calc(-1 * var(--latest-overlap));
+      background:linear-gradient(to bottom,transparent var(--latest-overlap),var(--charcoal) var(--latest-overlap));
+    }
+    .home-page #latest .latest-inner { padding-top:0; padding-bottom:1.5rem }
+    .home-page #latest .latest-item { box-shadow:0 6px 18px rgba(0,0,0,.18) }
+  }
 </style>
 
 <section class="hhero">
