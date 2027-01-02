@@ -7,8 +7,8 @@ heroHeader: true
 bodyClass: home-page
 firstSunday:
   - { title: Arrive, img: sundays-step-arrive, text: "Aim for about 10 minutes early. Our welcome team will meet you at the door and help you find your way." }
-  - { title: If you have kids, img: sundays-step-kids, text: "Our Lifepoint Kids team will check your children in, get them settled and show you where to pick them up." }
-  - { title: Gather, img: sundays-step-gather, text: "We sing, pray and hear a message from the Bible. The whole service runs for about 65 minutes." }
+  - { title: If you have kids, img: carols-family, pos: '32% 35%', text: "Our Lifepoint Kids team will check your children in, get them settled and show you where to pick them up." }
+  - { title: Gather, img: carols-rothwell-worship, pos: '12% 35%', text: "We sing, pray and hear a message from the Bible. The whole service runs for about 65 minutes." }
   - { title: Stay for a coffee, img: sundays-step-coffee, text: "Stick around afterwards for a coffee. It's the easiest way to meet a few people." }
 videos:
   - { video: jqyPt60bXZ0, title: "A message from Dan", text: "Full, But Starving" }
@@ -174,7 +174,7 @@ steps:
   <ol class="steps steps--compact">
     {% for s in firstSunday %}
     <li class="step">
-      <div class="step__media">{{ m.photo(s.img, "step__img", false, "", "(max-width: 640px) 46vw, 25vw") }}</div>
+      <div class="step__media">{{ m.photo(s.img, "step__img", false, s.pos or "", "(max-width: 640px) 46vw, 25vw") }}</div>
       <h3>{{ s.title }}</h3>
       <p>{{ s.text }}</p>
     </li>
