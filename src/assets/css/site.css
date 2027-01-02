@@ -1372,3 +1372,24 @@ html:not(.launched) .post-launch { display: none !important; }
   .cw-community__img:first-child { grid-column: 1/-1; aspect-ratio: 16/10; }
   .steps--local-guide { grid-template-columns: 1fr; }
 }
+
+/* Fresh Lifepoint event imagery: preserve faces in the two short page heroes. */
+.contact-page .hero--simple .hero__img { object-position:center 25% !important; }
+.contact-page .hero--simple::after {
+  background:linear-gradient(180deg,rgba(0,0,0,.45),transparent 23%,rgba(0,0,0,.08) 40%,rgba(0,0,0,.85) 82%);
+}
+.contact-page .hero--simple .hero__inner { padding-top:clamp(14rem,62vw,20rem); padding-bottom:2rem; }
+.groups-page .hero--simple .hero__img { object-position:center 9% !important; }
+.groups-page .hero--simple::after {
+  background:linear-gradient(180deg,rgba(0,0,0,.4),rgba(0,0,0,.06) 36%,rgba(0,0,0,.68) 78%);
+}
+.groups-page .hero--simple .hero__inner { padding-top:12rem; padding-bottom:2.5rem; }
+@media(min-width:900px) {
+  .contact-page .hero--simple .hero__img { width:60%; left:auto; right:0; object-position:center 22% !important; }
+  .contact-page .hero--simple::after {
+    background:linear-gradient(90deg,var(--charcoal) 34%,rgba(51,51,51,.94) 40%,transparent 63%),linear-gradient(rgba(0,0,0,.4),transparent 28%);
+  }
+  .contact-page .hero--simple .hero__inner { width:46%; margin-right:auto; padding:8.5rem clamp(1.25rem,3vw,3.5rem) 3.5rem; }
+  .groups-page .hero--simple .hero__inner { padding-top:clamp(11rem,15vw,15rem); padding-bottom:3.5rem; }
+}
+#welcome-gallery img[src$="/carols-family.webp"] { object-position:center 35%; }

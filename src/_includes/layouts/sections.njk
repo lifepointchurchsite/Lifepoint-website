@@ -163,7 +163,7 @@ layout: layouts/base.njk
   <div class="gcards gcards--3">
     {% for v in values.pillars %}
     <article class="gcard gcard--img gcard--value">
-      <div class="gcard__media">{{ m.photo(v.img, "gcard__img") }}</div>
+      <div class="gcard__media">{{ m.photo(s.pillarImgs[v.name] if s.pillarImgs and s.pillarImgs[v.name] else v.img, "gcard__img") }}</div>
       <div class="gcard__body">
         <h3>{{ v.name }}</h3>
         <p class="gcard__meta">{{ v.line }}</p>

@@ -1394,5 +1394,40 @@
     "alt": "A church steeple lit by the evening sun beyond a field",
     "credit": "Nathan Wrigley, WordPress Photo Directory",
     "creditUrl": "https://wordpress.org/photos/photo/49065e930e/"
+  },
+  "carols-worship-prayer": {
+    "file": "carols-worship-prayer.webp",
+    "alt": "Worship leaders singing at Lifepoint",
+    "pos": "center 33%"
+  },
+  "carols-rothwell-worship": {
+    "file": "carols-rothwell-worship.webp",
+    "alt": "A smiling worship leader singing with the band at Lifepoint",
+    "pos": "center 35%"
+  },
+  "carols-congregation": {
+    "file": "carols-congregation.webp",
+    "alt": "People smiling and listening together at Lifepoint",
+    "pos": "center 42%"
+  },
+  "carols-welcome-family": {
+    "file": "carols-welcome-family.webp",
+    "alt": "Dan Sweetman chatting with a family at Lifepoint",
+    "pos": "center 37%"
+  },
+  "carols-alpha-team": {
+    "file": "carols-alpha-team.webp",
+    "alt": "Two smiling Alpha team members at Lifepoint",
+    "pos": "center 22%"
+  },
+  "carols-groups": {
+    "file": "carols-groups.webp",
+    "alt": "Men of different ages chatting together outside Lifepoint",
+    "pos": "center 10%"
+  },
+  "carols-family": {
+    "file": "carols-family.webp",
+    "alt": "A dad sitting on the lawn with his children at a Lifepoint event",
+    "pos": "center 35%"
   }
 }
