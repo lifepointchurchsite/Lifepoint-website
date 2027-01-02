@@ -24,7 +24,7 @@ What about your ordinary Monday morning? The meeting you've got to attend, the f
 
 I think the Bible has a much bigger view of our work than we sometimes realise.
 
-## 1. Work was God's idea before anything went wrong
+## Work was God's idea before anything went wrong
 
 The first thing we see God doing in Genesis is creating. He makes a world full of potential, brings human beings into it and gives them responsibility for it.
 
@@ -36,7 +36,7 @@ We're dust, and God has trusted us with his world.
 
 That means there is dignity in work that cultivates creation, serves others and contributes to human flourishing. You don't need to be a paid pastor to do something that matters to God.
 
-## 2. The work you do is an opportunity to love your neighbour
+## The work you do is an opportunity to love your neighbour
 
 Imagine a community where nobody repaired the roads, cleaned the hospitals, delivered food, cared for children or taught the next generation.
 
@@ -46,7 +46,7 @@ If you're a tradesperson, it might look like charging fairly and doing a job wel
 
 It doesn't need a salary or an impressive title to count.
 
-## 3. Work matters, but it isn't your identity
+## Work matters, but it isn't your identity
 
 There are two opposite mistakes we can make. One is to believe that our work has no lasting significance. The other is to turn work into the thing that gives our lives significance.
 
@@ -56,7 +56,7 @@ The gospel offers something different. Through Jesus, your identity is received 
 
 That frees you to work well without asking your work to save you. It also means that unemployment, illness, disability or retirement doesn't take away your dignity. God's image isn't something you lose when you're no longer working.
 
-## 4. Following Jesus changes how you work
+## Following Jesus changes how you work
 
 In Colossians 3:23–24, Paul encourages people to work wholeheartedly for the Lord. He is speaking to people within a society where many workers had very little control over their circumstances. His teaching does not justify abusive conditions. It reminds believers that their service is seen by someone beyond their earthly authority.
 
@@ -69,7 +69,7 @@ Consider a few questions as you go about your work.
 
 Not all work is equally good. Some ways of making money harm others, and following Jesus may require changing the way we work or refusing an unethical practice.
 
-## 5. God also calls us to rest
+## God also calls us to rest
 
 In Genesis, God's work of creation is followed by rest. In the Ten Commandments, the Sabbath extends rest to the whole household, including its servants.
 

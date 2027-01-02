@@ -20,7 +20,7 @@ There are few things about Christianity that are more difficult for people than 
 
 For many people, this isn't just an intellectual problem. You're thinking about somebody you love. Perhaps someone who died, or someone whose beliefs are different from yours. So I want to be careful with this one.
 
-## 1. Why does God's love involve judgement?
+## Why does God's love involve judgement?
 
 We are passionate about justice. We want people who abuse their power to be held responsible, and we want a world where the weak are protected. We would be rightly horrified by a judge who simply decided that violence, exploitation and cruelty didn't matter.
 
@@ -30,7 +30,7 @@ In Revelation 21:1–5, the Christian hope is a world where death, mourning and 
 
 But that raises another uncomfortable question: where exactly is the boundary between the good people and the bad people?
 
-## 2. What is sin, and why is it so serious?
+## What is sin, and why is it so serious?
 
 We often think of sin as a list of especially bad things religious people aren't supposed to do. The Bible presents something deeper. Sin is the rejection of God himself and our attempt to find life apart from him.
 
@@ -38,7 +38,7 @@ Imagine spending your life building your identity on success, approval or being 
 
 Romans 3 describes this as a problem that affects all of us. Christians have no special category of moral superiority. We are people in need of rescue, just like everybody else.
 
-## 3. What does the Bible actually mean by hell?
+## What does the Bible actually mean by hell?
 
 Jesus takes final judgement seriously. In Matthew 25:31–46, he describes a judgement that exposes the truth of people's lives. Elsewhere the Bible uses images of darkness, fire, exclusion and destruction. They're all ways of telling us how terrible it would be to be cut off from the life God offers.
 
@@ -46,7 +46,7 @@ Christians agree that God's final judgement is real and just, but they differ in
 
 It is also important not to turn hell into a cartoon picture of God gleefully inflicting pain. Ezekiel 18:23 portrays God as desiring that people turn from their ways and live, and 2 Peter 3:9 describes his patience and desire for people to repent.
 
-## 4. Wouldn't a loving God force everyone to be saved?
+## Wouldn't a loving God force everyone to be saved?
 
 Love can't be reduced to forcing somebody to behave the way you want. One way Christians understand hell is as God finally allowing people to experience the terrible consequences of rejecting him.
 
@@ -54,7 +54,7 @@ Romans 1:24–28 speaks of God giving people over to the path they have chosen. 
 
 And this isn't a simple answer to every situation. People have vastly different experiences, opportunities and understanding. A loving, perfectly just God knows things about every person that we don't.
 
-## 5. What about the people I love who've never believed?
+## What about the people I love who've never believed?
 
 I don't think the Bible gives me the right to declare the eternal destination of every person I know. What it does give us are important convictions: every one of us needs salvation; Jesus makes salvation possible; and God judges people justly, knowing the light and understanding available to them (Romans 2:12–16).
 
@@ -62,7 +62,7 @@ In [Genesis 18:25](https://www.bible.com/bible/111/GEN.18.NIV), Abraham appeals 
 
 I've written more about [whether all religions lead to God](/blog/why-is-jesus-the-only-way/) if this is something you're wrestling with.
 
-## 6. Look at what God did to bring you home
+## Look at what God did to bring you home
 
 Christianity isn't the message that a distant God stands on the other side of a great divide, waiting to see whether you can make it across.
 

@@ -22,7 +22,7 @@ How can God be three and one? What do Christians actually mean when they say tha
 
 Let's take this slowly.
 
-## 1. Christians believe there is one God
+## Christians believe there is one God
 
 The Bible's insistence on the uniqueness of God is at the heart of the Christian faith. Deuteronomy 6:4 declares that the Lord is one. Jesus reaffirms that in Mark 12:29.
 
@@ -30,7 +30,7 @@ Christianity doesn't teach that there are three separate gods who have got toget
 
 There is one God.
 
-## 2. The Father, Son and Spirit are distinct
+## The Father, Son and Spirit are distinct
 
 In [Matthew 3:13–17](https://www.bible.com/bible/111/MAT.3.NIV), Jesus is baptised. The Spirit descends upon him and the Father's voice is heard from heaven.
 
@@ -38,7 +38,7 @@ Notice that we've got three distinct persons in the same scene. Jesus is not tal
 
 In John 14, Jesus speaks of the Father sending another advocate to be with his followers. The Father, Son and Spirit relate to each other personally.
 
-## 3. Each is fully God
+## Each is fully God
 
 Have a look at how John's Gospel opens. In John 1:1–18, the Word is with God and is God, and the Word becomes flesh. The passage is describing Jesus.
 
@@ -50,7 +50,7 @@ The Father is God. The Son is God. The Holy Spirit is God. Yet there is one God,
 
 This explains why Christians use the language of one divine being in three distinct persons. We're not saying God is one person and three persons in the same sense. Nor are the persons three parts that add up to make God.
 
-## 4. Did Christians invent this at the Council of Nicaea?
+## Did Christians invent this at the Council of Nicaea?
 
 The word Trinity doesn't appear in the Bible. The language developed as Christians reflected on the things Scripture actually says about the Father, Son and Spirit.
 
@@ -60,7 +60,7 @@ The councils didn't invent the biblical claims. Long before them, the earliest C
 
 The doctrine is an attempt to hold together all that the Scriptures teach rather than choosing the parts we find easiest.
 
-## 5. Is there a good illustration?
+## Is there a good illustration?
 
 There are some famous attempts. Water can be liquid, ice or steam. A person can be a parent, a child and a colleague.
 
@@ -70,7 +70,7 @@ Illustrations can be helpful for a moment, but we need to be careful not to let 
 
 I don't expect to fully comprehend the Creator of the universe. But there's a difference between something being beyond the limits of my understanding and something being logically contradictory.
 
-## 6. Why does the Trinity matter in real life?
+## Why does the Trinity matter in real life?
 
 Think about what it means that God is eternally Father, Son and Spirit. God didn't need to create us because he was lonely or because there was nobody else to love. Love already existed within the life of God.
 

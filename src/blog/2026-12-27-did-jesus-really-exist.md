@@ -22,7 +22,7 @@ Those are different questions. It's possible to establish that a historical pers
 
 Here are some of the reasons why.
 
-## 1. How do historians investigate the ancient world?
+## How do historians investigate the ancient world?
 
 Imagine trying to establish what happened in Australia two thousand years ago. You wouldn't expect to find film footage, birth certificates in a government database or interviews with eyewitnesses.
 
@@ -30,7 +30,7 @@ Ancient history involves making the best possible judgement from surviving writi
 
 We need to apply those same questions to Jesus, neither giving the Christian sources an automatic pass nor dismissing them simply because they are religious.
 
-## 2. Paul's letters were written very early
+## Paul's letters were written very early
 
 The earliest surviving Christian writings include letters by Paul, written from around the middle of the first century. In Galatians 1:18–19, Paul says he spent time with Peter and met James, whom he identifies as the Lord's brother.
 
@@ -38,7 +38,7 @@ Paul wasn't writing an account of the whole life of Jesus. He was addressing rea
 
 In [1 Corinthians 15:3–8](https://www.bible.com/bible/111/1CO.15.NIV), Paul passes on an earlier tradition about Jesus' death and the appearances his followers reported. Even if someone rejects the resurrection, that is evidence of an early movement built around a man believed to have lived and died recently.
 
-## 3. The four Gospels tell us about a particular person
+## The four Gospels tell us about a particular person
 
 Matthew, Mark, Luke and John locate Jesus in first-century Jewish life, in real places and within the political world of the Roman Empire. They describe the things he taught, the people who followed him, debates with religious leaders and eventually his death.
 
@@ -46,7 +46,7 @@ The Gospels were written to communicate convictions about Jesus. They're not mod
 
 But an author having a point of view doesn't make a document historically useless. In [Luke 1:1–4](https://www.bible.com/bible/111/LUK.1.NIV), the author explains that he is drawing on earlier testimony to write an account. Historians examine sources like these rather than rejecting them because they have a purpose.
 
-## 4. Non-Christian writers mention Jesus
+## Non-Christian writers mention Jesus
 
 Two of the most significant are Josephus and Tacitus.
 
@@ -56,7 +56,7 @@ Two of the most significant are Josephus and Tacitus.
 
 These writers were not Christian apologists. Their references are brief and were written decades after Jesus, rather than by people who saw his ministry. They nevertheless support the historical reality of Jesus and the early movement associated with him.
 
-## 5. What does this evidence establish, and what doesn't it?
+## What does this evidence establish, and what doesn't it?
 
 Let's be clear. Showing that Jesus existed doesn't prove he was God. Showing that he was crucified doesn't prove he rose from the dead. Those are further questions requiring their own examination.
 

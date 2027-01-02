@@ -20,7 +20,7 @@ If you've read about Jesus healing the sick, welcoming outsiders and telling us 
 
 Nobody made these problems up to make Christians look bad. They're hard passages, they're in our own Bible and we should be prepared to wrestle with them.
 
-## 1. Is the Bible describing something or approving it?
+## Is the Bible describing something or approving it?
 
 A lot of the Old Testament is a brutally honest account of the world as it is. Read the book of Judges and you'll discover people exploiting one another, seeking revenge and doing terrible things. The book portrays a society in moral collapse. It's certainly not suggesting we imitate everything its characters do.
 
@@ -30,7 +30,7 @@ The fact that a story appears in the Bible doesn't mean the behaviour in it is a
 
 But what about passages where violence really is presented as an act of divine judgement? That's a harder question.
 
-## 2. What is happening in the conquest narratives?
+## What is happening in the conquest narratives?
 
 When God calls Abraham in Genesis 12, he promises him land, a family and a blessing that will reach all the nations. Hundreds of years later, Israel enters the land of Canaan.
 
@@ -42,7 +42,7 @@ The judgement described in these texts is tied to a particular historical moment
 
 That doesn't make the fate of people caught in the violence easy to understand. It's important not to speak casually about their lives.
 
-## 3. How should we read the language of ancient warfare?
+## How should we read the language of ancient warfare?
 
 Joshua's accounts sometimes use sweeping language of annihilation. Yet later chapters describe some of the same peoples continuing to live in the land. Compare Joshua 10–11 with Joshua 13:1–6 and Judges 1.
 
@@ -52,7 +52,7 @@ Understanding how ancient authors wrote is important. It doesn't make war harmle
 
 Notice, too, that Rahab, a Canaanite woman, is welcomed into the people of Israel in Joshua 2 and 6. She's even named in Jesus' family line in Matthew 1. Ethnicity isn't what determines whether a person belongs to God's people.
 
-## 4. Can God be just and judge evil?
+## Can God be just and judge evil?
 
 We want God to oppose evil when it affects the people we love. We long for justice for victims of oppression. A God who ignored wrongdoing wouldn't be worthy of our worship.
 
@@ -62,7 +62,7 @@ But this distinction isn't a claim that suffering is evidence of personal guilt.
 
 The flood in Genesis, for instance, is presented as God's response to a world filled with violence and corruption. Even there, the story moves towards preservation and a covenant promise rather than delight in destruction. You can understand what the story is saying and still find it confronting. I do.
 
-## 5. The story leads us to Jesus
+## The story leads us to Jesus
 
 It's sometimes suggested that the God of the Old Testament is angry and the God of the New Testament is loving. But the Old Testament repeatedly describes God as merciful and patient (Exodus 34:6–7), and Jesus speaks seriously about judgement. Christians believe we are dealing with the same God. I've written more about [why God can seem so angry in the Old Testament](/blog/why-does-god-seem-angry-in-the-old-testament/).
 
@@ -72,7 +72,7 @@ That doesn't mean the Old Testament becomes irrelevant. It means Christians unde
 
 The early church is not a nation called to conquer territory. Its mission is to make disciples through the good news, love and service. There is no biblical permission for Christians to invoke the conquest of Canaan as a justification for violence against people because of their religion or ethnicity.
 
-## 6. What if I still find these passages hard?
+## What if I still find these passages hard?
 
 I do not think a faithful reading of the Bible requires us to switch off our moral concerns. We can recognise the limits of our historical knowledge and our understanding of God's purposes.
 

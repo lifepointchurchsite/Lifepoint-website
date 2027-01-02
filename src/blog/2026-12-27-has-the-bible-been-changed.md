@@ -20,7 +20,7 @@ Sometimes people tell me the Bible has been translated so many times that nobody
 
 The good news is that the way modern Bible translations are produced is nothing like a message being whispered around a circle.
 
-## 1. Where did our Bibles come from?
+## Where did our Bibles come from?
 
 The Old Testament was written mostly in Hebrew, with some Aramaic, and the New Testament in Greek. Neither was originally written in English.
 
@@ -30,7 +30,7 @@ When you open a modern translation such as the NIV, you are not reading a transl
 
 That doesn't mean translating is easy. There are words whose meanings and nuances need careful consideration. But we're not relying on one long chain of English copies.
 
-## 2. What is the evidence for the Old Testament?
+## What is the evidence for the Old Testament?
 
 For centuries Jewish scribes carefully transmitted the Hebrew Scriptures. One particularly important tradition is represented in the Masoretic Text, preserved in manuscripts such as the medieval Leningrad Codex.
 
@@ -40,7 +40,7 @@ Suddenly researchers could compare copies made centuries apart. Many passages ar
 
 These discoveries don't tell us that every letter was transmitted identically. They give us direct evidence against the idea that the Hebrew Bible was suddenly invented or entirely rewritten in the Middle Ages.
 
-## 3. What about the New Testament?
+## What about the New Testament?
 
 Thousands of handwritten Greek New Testament manuscripts survive, ranging from small fragments to substantial collections. Early translations and quotations add further evidence.
 
@@ -50,7 +50,7 @@ That's a simplified illustration of textual criticism. Scholars study the age, r
 
 The large amount of evidence means we can investigate differences rather than having to guess whether they exist.
 
-## 4. Are there parts of the Bible that were added later?
+## Are there parts of the Bible that were added later?
 
 Yes. If you read Mark 16 in many modern Bibles, you'll find a note indicating that some of the earliest manuscripts end at verse 8. There is also a note around the account of the woman caught in adultery in John 7:53–8:11, because that passage is absent from early witnesses and appears in different locations in some manuscripts.
 
@@ -60,7 +60,7 @@ Those notes are important. Rather than hiding the uncertainties, responsible tra
 
 The main Christian claims about the identity of Jesus, his death and his resurrection don't depend on establishing the authenticity of Mark's longer ending or any single disputed passage. They're expressed across numerous early writings, including Paul's letters.
 
-## 5. Could someone have deliberately corrupted the whole Bible?
+## Could someone have deliberately corrupted the whole Bible?
 
 The surviving manuscripts come from different periods and communities. Early Christian writings spread across regions, and translations were made into several languages. There was no one copy in a vault that could simply be altered to change every other copy already in circulation.
 
@@ -68,7 +68,7 @@ Individual scribes did sometimes make intentional changes, and that's one of the
 
 You can always imagine a conspiracy. What matters is what the manuscripts show.
 
-## 6. Does this prove the Bible is true?
+## Does this prove the Bible is true?
 
 Not by itself. Knowing what an author wrote is one question. Whether it's true is another. Whether the Bible is God's Word is another again.
 

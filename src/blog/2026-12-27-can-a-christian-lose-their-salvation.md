@@ -20,7 +20,7 @@ Have you ever wondered whether you've messed up so badly that God might finally 
 
 Let's begin with the question behind the question. How secure am I with God?
 
-## 1. Your salvation isn't something you earned
+## Your salvation isn't something you earned
 
 One of the most important things to remember about the Christian life is how it began.
 
@@ -30,7 +30,7 @@ If your relationship with God began because you were exceptionally good, it woul
 
 Your confidence isn't meant to rest on how impressively you are following Jesus today. It rests on what he has done for you.
 
-## 2. Jesus is committed to keeping his people
+## Jesus is committed to keeping his people
 
 In [John 10:27–29](https://www.bible.com/bible/111/JHN.10.NIV), Jesus describes his followers as sheep in his care. He promises them eternal life and says that no one can snatch them out of his hand.
 
@@ -38,7 +38,7 @@ In Romans 8:31–39, Paul goes through just about everything he can think of, in
 
 There are days when your grip on God might not feel particularly strong. What I love about these passages is that they're all about God's grip on you.
 
-## 3. What about the warnings in the Bible?
+## What about the warnings in the Bible?
 
 We also need to reckon with some passages that sound very serious. Hebrews 3:12–14 warns against an unbelieving heart that turns away from God. Hebrews 6:4–6 speaks about people falling away. In John 15:1–8, Jesus calls his disciples to remain in him.
 
@@ -50,7 +50,7 @@ Both approaches affirm that salvation is by grace, that Jesus is faithful and th
 
 Whatever conclusion you come to, don't use a slogan to avoid listening to the passages that make you uncomfortable.
 
-## 4. Is struggling with faith the same as walking away?
+## Is struggling with faith the same as walking away?
 
 No. There is a difference between struggling to understand or obey Jesus and deliberately rejecting him.
 
@@ -64,7 +64,7 @@ Grace creates a place where people who have a past can have a future.
 
 If you've failed and feel ashamed, Jesus' invitation is to come towards him, not to hide until you've managed to fix yourself.
 
-## 5. How can I grow in assurance?
+## How can I grow in assurance?
 
 Here are a few practical things I'd suggest if you're afraid you've lost your salvation.
 

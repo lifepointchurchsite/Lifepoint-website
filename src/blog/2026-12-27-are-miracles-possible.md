@@ -24,7 +24,7 @@ I don't think Christians should be offended by honest scepticism. If somebody to
 
 But do you have to switch off your brain to believe a miracle might happen?
 
-## 1. What is a miracle?
+## What is a miracle?
 
 When the Bible describes a miracle, it's describing something God does that wouldn't have happened otherwise. That's different from a lucky coincidence, and it's different from a trick to impress people.
 
@@ -32,7 +32,7 @@ In the Gospels, Jesus' miracles point to something about who he is and what his 
 
 So the real question is whether the God who made the world can step in and act within it.
 
-## 2. Has science ruled out the possibility?
+## Has science ruled out the possibility?
 
 Science works by noticing patterns, coming up with explanations and testing them. It depends on the world behaving in a reliable way. So does recognising a miracle.
 
@@ -44,7 +44,7 @@ But if God exists, a description of how things normally occur isn't an argument 
 
 If Christianity is false and there is no God, divine miracles aren't an explanation. If there is a God, it's too early to call them impossible before we've looked at the evidence.
 
-## 3. Does that mean we should believe every miracle story?
+## Does that mean we should believe every miracle story?
 
 Absolutely not. There are stories of miracles in many religious cultures, and the fact that somebody sincerely believes a report doesn't establish that it happened in the way they think.
 
@@ -60,7 +60,7 @@ Sometimes the most honest answer is that we don't know. We don't have to pretend
 
 In the case of claimed healing, appropriate medical assessment matters. Nobody should be pressured to abandon treatment or declare themselves healed on the basis of somebody else's conviction.
 
-## 4. What about the miracles of Jesus?
+## What about the miracles of Jesus?
 
 Christianity doesn't stand or fall on whether we can establish every miracle story ever told. It rests particularly on the claim that Jesus was raised from the dead.
 
@@ -70,7 +70,7 @@ Paul is talking about something he says happened, with people you could go and a
 
 I've written a more detailed article on [whether Jesus really rose from the dead](/blog/did-jesus-rise-from-the-dead/) exploring the early testimony, other explanations and what is at stake.
 
-## 5. Can scepticism become its own kind of assumption?
+## Can scepticism become its own kind of assumption?
 
 When I was preaching through Mark 6, I was struck by Jesus' visit to his hometown. His neighbours had known him for years. They thought they knew exactly who he was, and they were so used to him that they couldn't see him any other way.
 

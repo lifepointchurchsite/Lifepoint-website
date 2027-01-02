@@ -26,7 +26,7 @@ But the Bible speaking into a world full of slavery is one thing. The Bible tell
 
 To see why, we need to start a long way back.
 
-## 1. What did slavery look like in the ancient world?
+## What did slavery look like in the ancient world?
 
 When we hear the word slavery, many of us immediately think of Europeans enslaving Africans and transporting them across the Atlantic to work on plantations. That particular system of slavery was racialised, hereditary and extraordinarily brutal.
 
@@ -36,7 +36,7 @@ There were differences between these systems, but let's not romanticise ancient 
 
 The world in which the Bible was written was one where slavery was an established part of many societies' economic and social structures. The question is what God's people were being taught to believe and do within that world.
 
-## 2. What about the disturbing laws in the Old Testament?
+## What about the disturbing laws in the Old Testament?
 
 We need to address these passages directly.
 
@@ -56,7 +56,7 @@ These protections didn't amount to abolition. They didn't apply equally in every
 
 But they raise an important question. Is the purpose of a law to describe God's ultimate moral ideal, or is it sometimes to restrain the harm of an institution that already exists?
 
-## 3. Does regulating something mean God approves of it?
+## Does regulating something mean God approves of it?
 
 There's a fascinating conversation in [Matthew 19:3–8](https://www.bible.com/bible/111/MAT.19.NIV). Some religious leaders ask Jesus about divorce. They point out that Moses had permitted it.
 
@@ -70,7 +70,7 @@ This doesn't immediately answer every difficult question about the Old Testament
 
 But there is an important difference between God's accommodation of a broken human institution and God's approval of it as a timeless moral ideal. A Christian defence of the Bible rests not on explaining away these uncomfortable texts, but on reading them in the context of the whole story.
 
-## 4. What is the direction of the biblical story?
+## What is the direction of the biblical story?
 
 The first pages of the Bible give us the foundation for everything that follows.
 
@@ -86,7 +86,7 @@ The Old Testament prophets keep calling God's people back to this vision. In Isa
 
 Israel didn't always live up to that vision. The tension between these teachings and the permission of slavery is real. But from the beginning, the Bible gives us a moral foundation from which the exploitation of human beings can be challenged.
 
-## 5. Jesus turns the world's understanding of power upside down
+## Jesus turns the world's understanding of power upside down
 
 Then we come to Jesus.
 
@@ -100,7 +100,7 @@ Jesus also calls his followers to love their neighbours as themselves (Matthew 2
 
 Jesus doesn't give an explicit command abolishing slavery in the Gospels. But take his teaching seriously for a moment. If I really believe the person standing in front of me is made in God's image, that Jesus gave his life for them, and that I'm called to love them as myself, how can I justify treating them as my property?
 
-## 6. Submit to one another
+## Submit to one another
 
 This is where the New Testament becomes particularly interesting.
 
@@ -125,7 +125,7 @@ And in 1 Corinthians 7:21–23, Paul encourages enslaved believers to take their
 
 None of these verses constitute a formal abolition law. But neither do they present the preservation of human ownership as a Christian ideal.
 
-## 7. The slave is your brother
+## The slave is your brother
 
 My favourite example of what the gospel does to slavery is in a little letter in the New Testament called [Philemon](https://www.bible.com/bible/111/PHM.1.NIV). It's only one chapter long.
 
@@ -148,7 +148,7 @@ Think about a church where an enslaved person and their owner sit together at th
 
 If the person you enslave is your brother, what becomes of your supposed right to own them?
 
-## 8. The Overton window and revolutionary ideas
+## The Overton window and revolutionary ideas
 
 There's a concept in modern politics called the Overton window. It's essentially the range of ideas a society considers acceptable or realistic enough to become public policy at a particular moment.
 
@@ -162,7 +162,7 @@ Christianity didn't immediately end slavery. In fact, many Christians resisted t
 
 I'm not claiming every law in the Bible was against slavery. I'm saying the story is heading somewhere, and when you get to Jesus you can see where.
 
-## 9. William Wilberforce and the Christian fight to abolish slavery
+## William Wilberforce and the Christian fight to abolish slavery
 
 That brings us to William Wilberforce, a British politician who became a committed evangelical Christian in the 1780s. His faith shaped everything he did in public life, including his fight against the slave trade.
 
@@ -178,7 +178,7 @@ Nor should Christians conveniently forget those who went in the opposite directi
 
 But Wilberforce and his fellow Christian abolitionists didn't have to abandon their faith to fight this injustice. They drew on it. They recognised that the logic of the gospel calls us to defend the dignity and freedom of our neighbour, particularly when doing so comes at a cost to ourselves.
 
-## 10. Where does the Bible take us in the end?
+## Where does the Bible take us in the end?
 
 The final book of the Bible gives us a picture of God's future. Revelation 7:9–10 describes people from every nation and language worshipping together before the throne of God. Revelation 18:11–13 pictures the collapse of a corrupt and exploitative empire whose commerce even includes trafficking in human beings.
 

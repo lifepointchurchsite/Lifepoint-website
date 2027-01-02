@@ -26,7 +26,7 @@ Why?
 
 I think Christianity gives us something beautiful and deeply needed: **a morality that remains absolute, and a justice that remains loving.**
 
-## 1. A morality that remains absolute
+## A morality that remains absolute
 
 Can someone be a good person without believing in God? Absolutely. I know people who don't believe in God who are wonderfully kind and generous. I know Christians who have behaved terribly.
 
@@ -60,7 +60,7 @@ For me, that's the best foundation for justice I've come across.
 
 But it's not the whole story.
 
-## 2. A justice that remains loving
+## A justice that remains loving
 
 Have you ever seen someone who was absolutely convinced they were right use that conviction to justify treating other people terribly?
 

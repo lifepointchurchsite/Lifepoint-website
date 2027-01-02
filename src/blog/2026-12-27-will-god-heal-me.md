@@ -20,7 +20,7 @@ If you're living with illness, or praying for somebody you love, this question p
 
 I want to be careful here. If you're in pain, the last thing you need is someone telling you it's your fault for not being spiritual enough.
 
-## 1. Jesus really does care about our suffering
+## Jesus really does care about our suffering
 
 Read the Gospels and you'll see how often Jesus stops for somebody who is hurting. He doesn't treat people as interruptions in his schedule. He sees them, listens and responds with compassion.
 
@@ -28,7 +28,7 @@ In Mark 1:40–42, a man with a skin disease asks Jesus whether he is willing to
 
 His healings are signs of God's kingdom. They point to the future God intends for his creation, a world made whole. Christians have every reason to pray for people who are sick.
 
-## 2. What role does faith play?
+## What role does faith play?
 
 There are stories where Jesus commends a person's faith. In Mark 5:25–34, a woman who has suffered for twelve years comes to him and is healed. In Mark 6:1–6, Jesus' own hometown responds to him with unbelief.
 
@@ -38,7 +38,7 @@ But notice something important. Even in that resistant town, Jesus heals some pe
 
 Faith matters. But turning faith into a measurement of how likely we are to get what we want misses the nature of faith. Faith is trust in the person of Jesus, not a spiritual technique for controlling him.
 
-## 3. What about faithful people who aren't healed?
+## What about faithful people who aren't healed?
 
 Think about the Apostle Paul.
 
@@ -52,7 +52,7 @@ In 2 Timothy 4:20, Paul also mentions leaving a coworker sick, and in 1 Timothy 
 
 The New Testament has room for people who are miraculously healed. It also has room for faithful people who are still waiting.
 
-## 4. Why doesn't God heal everyone now?
+## Why doesn't God heal everyone now?
 
 Jesus has started something that isn't finished yet. Christians still experience the ageing, sickness and grief that belong to this present world.
 
@@ -62,7 +62,7 @@ We live between those realities. God is able to heal now, and we should pray exp
 
 Sometimes we have no satisfying explanation for why a specific prayer hasn't been answered. It's better to say we don't know than to blame somebody who is already suffering.
 
-## 5. How can I respond while I'm waiting?
+## How can I respond while I'm waiting?
 
 Let me suggest a few things.
 
